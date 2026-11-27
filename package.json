@@ -1,0 +1,91 @@
+{
+  "name": "studydesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离线课程学习与刷题桌面应用",
+  "author": "StudyDesk",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run typecheck && vite build",
+    "start": "electron .",
+    "dist": "npm run build && electron-builder --win nsis portable",
+    "dist:personal": "node scripts/check-personal-seed.mjs && npm run build && electron-builder --config electron-builder.personal.json --win nsis portable",
+    "typecheck": "tsc -p tsconfig.electron.json && tsc --noEmit --strict --jsx react-jsx --esModuleInterop --moduleResolution bundler --module esnext --target es2022 --skipLibCheck src/main.tsx",
+    "test": "npm run typecheck && node scripts/check-storage.cjs && node scripts/check-migrations.cjs && node scripts/check-grading.mjs && node scripts/check-data.mjs",
+    "test:electron": "npm run build && node scripts/check-electron.cjs",
+    "test:packaged": "node scripts/check-packaged.cjs",
+    "test:ai": "node scripts/check-ai.cjs",
+    "bank:build": "node scripts/build-marxism.mjs",
+    "delivery": "node scripts/prepare-delivery.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "prettier": "^3.8.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "build": {
+    "appId": "local.studydesk.app",
+    "productName": "StudyDesk",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "seed",
+        "to": "seed",
+        "filter": [
+          "questions.json",
+          "knowledge_outlines.json",
+          "outlines/*.docx"
+        ]
+      },
+      {
+        "from": "data",
+        "to": "data"
+      },
+      {
+        "from": "assets/icon.png",
+        "to": "icon.png"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "signAndEditExecutable": true,
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "artifactName": "StudyDesk-${version}-Setup.${ext}"
+    },
+    "portable": {
+      "artifactName": "StudyDesk-${version}-Portable.${ext}"
+    },
+    "electronDist": "node_modules/electron/dist"
+  },
+  "overrides": {
+    "minimatch@>=7": "11.0.1"
+  }
+}

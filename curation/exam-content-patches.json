@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "marxism-c3c23d89df955a36aecd",
+    "question": "社会主义实现由空想到科学发展的标志是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "《共产党宣言》的发表"
+      },
+      {
+        "key": "B",
+        "text": "“共产主义者同盟”的建立"
+      },
+      {
+        "key": "C",
+        "text": "空想社会主义理想的破灭"
+      },
+      {
+        "key": "D",
+        "text": "无产阶级革命的胜利"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷1_231214_194607.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-6a22d4c66be1df003690",
+    "question": "划分唯物史观与唯心史观的根本标准是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "是否承认阶级斗争"
+      },
+      {
+        "key": "B",
+        "text": "是否承认社会历史的规律性"
+      },
+      {
+        "key": "C",
+        "text": "是否承认社会意识的能动作用"
+      },
+      {
+        "key": "D",
+        "text": "是否承认社会存在决定社会意识"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷2_231214_194620.pdf",
+      "page": 1,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-17c4c53672011a07831b",
+    "question": "商品的本质属性是:()",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用价值"
+      },
+      {
+        "key": "B",
+        "text": "交换价值"
+      },
+      {
+        "key": "C",
+        "text": "价值"
+      },
+      {
+        "key": "D",
+        "text": "价格"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷2_231214_194620.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-8967aa65452e8d65f14c",
+    "question": "辩证的否定是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "事物的外在否定"
+      },
+      {
+        "key": "B",
+        "text": "对旧事物的全盘否定"
+      },
+      {
+        "key": "C",
+        "text": "主观任意的否定"
+      },
+      {
+        "key": "D",
+        "text": "既克服又保留"
+      },
+      {
+        "key": "E",
+        "text": "事物的发展环节和联系环节的统一"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷2_231214_194620.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-2d4b46f25ebe6b424424",
+    "question": "“肯定和否定相互渗透,在一定意义上,肯定就是否定。”这是(D)",
+    "options": [
+      {
+        "key": "A",
+        "text": "相对主义诡辩论的观点"
+      },
+      {
+        "key": "B",
+        "text": "形而上学的观点"
+      },
+      {
+        "key": "C",
+        "text": "主观唯心主义的观点"
+      },
+      {
+        "key": "D",
+        "text": "唯物辩证法的观点"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 7,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-af962d5b20d6ade2fa05",
+    "question": "“肯定和否定相互渗透,在一定意义上,肯定就是否定。”这是(B)",
+    "options": [
+      {
+        "key": "A",
+        "text": "相对主义诡辩论的观点"
+      },
+      {
+        "key": "B",
+        "text": "形而上学的观点"
+      },
+      {
+        "key": "C",
+        "text": "主观唯心主义的观点"
+      },
+      {
+        "key": "D",
+        "text": "唯物辩证法的观点"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 13,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-274fe2c4958d49e4488e",
+    "question": "马克思主义认为,物质的唯一特性是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "实物性"
+      },
+      {
+        "key": "B",
+        "text": "客观的规律性"
+      },
+      {
+        "key": "C",
+        "text": "内部的矛盾性"
+      },
+      {
+        "key": "D",
+        "text": "客观实在性"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 1,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-68afdc76feba81699708",
+    "question": "社会历史观的基本问题是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "人类社会发展的总趋势是什么的问题"
+      },
+      {
+        "key": "B",
+        "text": "社会存在和社会意识的关系问题"
+      },
+      {
+        "key": "C",
+        "text": "人类社会发展的根本动力是什么的问题"
+      },
+      {
+        "key": "D",
+        "text": "物质资料生产与人口自身生产的关系问题"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 1,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-23bc9ce7242c9190f4b3",
+    "question": "“人都是自私的”的观点错误在于它()",
+    "options": [
+      {
+        "key": "A",
+        "text": "不符合“人之初,性本善”的观点"
+      },
+      {
+        "key": "B",
+        "text": "违背人有追求自由、平等、幸福权利的观点"
+      },
+      {
+        "key": "C",
+        "text": "把人的自然属性当作人的本质"
+      },
+      {
+        "key": "D",
+        "text": "违背了马克思主义人的本质观"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 1,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-1201a3784a6e2fd5dbb3",
+    "question": "矛盾问题的精髓是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "矛盾同一性和斗争性的关系问题"
+      },
+      {
+        "key": "B",
+        "text": "矛盾的普遍性和特殊性的关系问题"
+      },
+      {
+        "key": "C",
+        "text": "主要矛盾和次要矛盾的关系问题"
+      },
+      {
+        "key": "D",
+        "text": "矛盾的主要方面和次要方面的关系问题"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-171876409be3eb5a08eb",
+    "question": "《共产党宣言》的作者是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "马克思"
+      },
+      {
+        "key": "B",
+        "text": "恩格斯"
+      },
+      {
+        "key": "C",
+        "text": "列宁"
+      },
+      {
+        "key": "D",
+        "text": "欧文"
+      },
+      {
+        "key": "E",
+        "text": "圣西门"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 3,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-d264d17297d1f71921f4",
+    "question": "生产力中最活跃的因素是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "劳动资料"
+      },
+      {
+        "key": "B",
+        "text": "劳动对象"
+      },
+      {
+        "key": "C",
+        "text": "劳动者"
+      },
+      {
+        "key": "D",
+        "text": "科学技术"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 10,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-1a2da5e281020fc593e0",
+    "question": "关于《共产党宣言》的七篇序言,下列表述正确的是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "阐明了贯穿《宣言》的基本思想是唯物史观"
+      },
+      {
+        "key": "B",
+        "text": "强调了《宣言》的任务就是宣告现代资产阶级所有制必然灭亡"
+      },
+      {
+        "key": "C",
+        "text": "结合各个国家的不同条件,指明了无产阶级革命和民族解放运动的前进方向"
+      },
+      {
+        "key": "D",
+        "text": "指出不管情况发生多大的变化,《宣言》所阐述的一般原理整个说来是完全正确的,而这些原理的实际运用,随时随地都要以受时的历史条件为转移"
+      },
+      {
+        "key": "E",
+        "text": "这七篇序言对于我们全面深刻地把握《宣言》的理论精髓具有极其重要的意义"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\2019年马原期末卷.pdf",
+      "page": 11,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-87ef79e8b1a067a9874f",
+    "question": "一种认识是不是真理,要看它()",
+    "options": [
+      {
+        "key": "A",
+        "text": "能否满足人的需要"
+      },
+      {
+        "key": "B",
+        "text": "能否被多数人认可"
+      },
+      {
+        "key": "C",
+        "text": "能否付诸实践"
+      },
+      {
+        "key": "D",
+        "text": "能否在实践中最终取得预期效果"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷1_231214_194607.pdf",
+      "page": 1,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-ff9c8b827458e5d55793",
+    "question": "下列态度中,违背辩证法的否定观的有()",
+    "options": [
+      {
+        "key": "A",
+        "text": "对传统文化批判地继承的态度"
+      },
+      {
+        "key": "B",
+        "text": "对传统文化全盘继承的态度"
+      },
+      {
+        "key": "C",
+        "text": "对外国文化有分析,有批判的借鉴和吸收的态度"
+      },
+      {
+        "key": "D",
+        "text": "对外国文化照搬照抄的态度"
+      },
+      {
+        "key": "E",
+        "text": "对传统文化和外国文化全盘抛弃的态度"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷1_231214_194607.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-280bf5ce67187bc31ed7",
+    "question": "商品的本质属性是:()",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用价值"
+      },
+      {
+        "key": "B",
+        "text": "交换价值"
+      },
+      {
+        "key": "C",
+        "text": "价值"
+      },
+      {
+        "key": "D",
+        "text": "价格"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷2_231214_194620.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-48984c77cdef8d3058bc",
+    "question": "辩证的否定是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "事物的外在否定"
+      },
+      {
+        "key": "B",
+        "text": "对旧事物的全盘否定"
+      },
+      {
+        "key": "C",
+        "text": "主观任意的否定"
+      },
+      {
+        "key": "D",
+        "text": "既克服又保留"
+      },
+      {
+        "key": "E",
+        "text": "事物的发展环节和联系环节的统一"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷2_231214_194620.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-3eaea5a8559d767a4f5d",
+    "question": "所谓意识是“客观存在的主观映像”是指()",
+    "options": [
+      {
+        "key": "A",
+        "text": "意识是客观精神和主观感觉的产物"
+      },
+      {
+        "key": "B",
+        "text": "意识是沟通客观和主观的桥梁"
+      },
+      {
+        "key": "C",
+        "text": "意识的形式是客观的,而它的内容和源泉是主观的"
+      },
+      {
+        "key": "D",
+        "text": "意识的内容和源泉是客观的,而它的形式是主观的"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷3_231214_194633.pdf",
+      "page": 1,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-397bb58e55ed14b7ddae",
+    "question": "社会发展的一般规律有()",
+    "options": [
+      {
+        "key": "A",
+        "text": "社会存在决定社会意识的规律"
+      },
+      {
+        "key": "B",
+        "text": "阶级斗争推动社会发展的规律"
+      },
+      {
+        "key": "C",
+        "text": "生产关系适合生产力状况的规律"
+      },
+      {
+        "key": "D",
+        "text": "地理环境决定社会发展的规律"
+      },
+      {
+        "key": "E",
+        "text": "上层建筑适合经济基础变革要求的规律"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷3_231214_194633.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-31b2d7512809d7ccad01",
+    "question": "当代垄断资本主义国家的生产和技术,在一定时期内仍能迅速发展的原因有()",
+    "options": [
+      {
+        "key": "A",
+        "text": "垄断的统治并没有消除竞争"
+      },
+      {
+        "key": "B",
+        "text": "新科技革命的推动"
+      },
+      {
+        "key": "C",
+        "text": "垄断价格作用的加强"
+      },
+      {
+        "key": "D",
+        "text": "对第三世界国家的不等价交换"
+      },
+      {
+        "key": "E",
+        "text": "生产关系的局部调整"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 2,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-4250119aaa20690912c7",
+    "question": "社会主义必然代替资本主义的主要依据是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "无产阶级与资产阶级斗争尖锐化"
+      },
+      {
+        "key": "B",
+        "text": "个别企业有组织生产与整个社会生产无政府状态之间的矛盾"
+      },
+      {
+        "key": "C",
+        "text": "现代无产阶级的日益壮大"
+      },
+      {
+        "key": "D",
+        "text": "生产的社会化与资本主义私人占有制之间的矛盾"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 8,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-71f1e0168cb47bbaafa5",
+    "question": "社会主义建设的几种主要模式是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "苏联模式"
+      },
+      {
+        "key": "B",
+        "text": "南斯拉夫模式"
+      },
+      {
+        "key": "C",
+        "text": "中国特色的社会主义道路"
+      },
+      {
+        "key": "D",
+        "text": "民主社会主义模式"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 8,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-11a58af3365185bf938c",
+    "question": "无产阶级解放斗争的最终目标是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "建立社会主义国家"
+      },
+      {
+        "key": "B",
+        "text": "实现共产主义"
+      },
+      {
+        "key": "C",
+        "text": "消灭剥削"
+      },
+      {
+        "key": "D",
+        "text": "消除贫困"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 14,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-0aa64db1468325cb0bba",
+    "question": "无产阶级政党的领导主要是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "政治领导"
+      },
+      {
+        "key": "B",
+        "text": "组织领导"
+      },
+      {
+        "key": "C",
+        "text": "思想领导"
+      },
+      {
+        "key": "D",
+        "text": "集体领导"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 20,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-66e189f82fdff23dc313",
+    "question": "世界上本没有鬼,可是人们能画出牛头马面人身等各种各样的鬼的图形来,这仍然表明()",
+    "options": [
+      {
+        "key": "A",
+        "text": "意识的内容来自人脑"
+      },
+      {
+        "key": "B",
+        "text": "意识的内容来自主观能动性"
+      },
+      {
+        "key": "C",
+        "text": "意识的内容来自外部世界"
+      },
+      {
+        "key": "D",
+        "text": "意识的内容来自人的思维活动"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 25,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-5bd25fc1700dd2870c2b",
+    "question": "下列说法中,观点错误的是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "国际共产主义运动当今正处在低潮时期"
+      },
+      {
+        "key": "B",
+        "text": "社会主义必然取代资本主义"
+      },
+      {
+        "key": "C",
+        "text": "社会主义取代资本主义是一个长期的曲折的过程"
+      },
+      {
+        "key": "D",
+        "text": "社会主义在若干国家的严重挫折改变了资本主义必然灭亡的命运"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 26,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-8ca5b7e8e77976401fae",
+    "question": "在资本主义世界,经济文化不发达国家首先进入社会主义是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "帝国主义时代历史发展的必然"
+      },
+      {
+        "key": "B",
+        "text": "帝国主义时代生产关系一定要适合生产力状况的必然表现"
+      },
+      {
+        "key": "C",
+        "text": "资本主义新变化带来的必然结果"
+      },
+      {
+        "key": "D",
+        "text": "资本主义生产社会化与生产资料私人占有矛盾在新的历史条件下发生作用的必然结果"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 32,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-78460ec7c341149ce551",
+    "question": "科学社会主义的直接理论来源是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "空想社会主义的学说"
+      },
+      {
+        "key": "B",
+        "text": "19世纪初期以圣西门、傅立叶、欧文为代表的空想社会主义"
+      },
+      {
+        "key": "C",
+        "text": "空想平均共产主义"
+      },
+      {
+        "key": "D",
+        "text": "唯物史观和剩余价值学"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 37,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-1a0c55344ff1ffe4d347",
+    "question": "列宁指出的具备革命形势的主要特征是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "被压迫阶级的贫苦和灾难超乎寻常的加剧"
+      },
+      {
+        "key": "B",
+        "text": "统治阶级遭受危机,不可能照旧不变地维持自己的统治"
+      },
+      {
+        "key": "C",
+        "text": "多数工人充分认识到革命的必要性,并且抱有为革命牺牲的决心"
+      },
+      {
+        "key": "D",
+        "text": "建立了无产阶级政党"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 38,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-95fe64e4fde294d0de20",
+    "question": "马克思主义哲学创立之后,开始出现了()",
+    "options": [
+      {
+        "key": "A",
+        "text": "唯物论与唯心论的对立"
+      },
+      {
+        "key": "B",
+        "text": "可知论与不可知论的对立"
+      },
+      {
+        "key": "C",
+        "text": "辩证法与形而上学的对立"
+      },
+      {
+        "key": "D",
+        "text": "唯物史观与唯心史观的对立"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 43,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-35a60733cb1b1b9b040d",
+    "question": "在社会发展过程中,人民群众是历史的“剧中人”,英雄人物是历史的“剧作者”,这个观点是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "唯物史观"
+      },
+      {
+        "key": "B",
+        "text": "英雄史观"
+      },
+      {
+        "key": "C",
+        "text": "二元论历史观"
+      },
+      {
+        "key": "D",
+        "text": "不可知论的观点"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 43,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-7a65789d269d6fb4d38f",
+    "question": "共产主义的实现是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "必然的"
+      },
+      {
+        "key": "B",
+        "text": "不可能的"
+      },
+      {
+        "key": "C",
+        "text": "乌托邦式的理想"
+      },
+      {
+        "key": "D",
+        "text": "长期的"
+      },
+      {
+        "key": "E",
+        "text": "一帆风顺的"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 44,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-b47fa0364307c13a99c3",
+    "question": "“观念的东西不外是移入人的头脑并在人的头脑中改造过的物质的东西而已。”这个命题表明()",
+    "options": [
+      {
+        "key": "A",
+        "text": "观念的东西和物质的东西没有本质的区别"
+      },
+      {
+        "key": "B",
+        "text": "人脑是意识的源泉"
+      },
+      {
+        "key": "C",
+        "text": "意识是客观存在的主观映像"
+      },
+      {
+        "key": "D",
+        "text": "意识是人脑特有的物质"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 49,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-8c735bae28c8b7a82560",
+    "question": "列宁得出社会主义可能在一国或数国首先取得胜利的结论依据是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "资本主义必然灭亡、社会主义和共产主义必然胜利的规律"
+      },
+      {
+        "key": "B",
+        "text": "帝国主义时代资本主义政治经济发展不平衡的规律"
+      },
+      {
+        "key": "C",
+        "text": "资本主义国家无产阶级与资产阶级斗争的规律"
+      },
+      {
+        "key": "D",
+        "text": "无产阶级是最先进、最革命的阶级的原理"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 49,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-8f752f0be90ffd1e1b85",
+    "question": "《共产党宣言》提出的无产阶级取得政治统治以后的任务是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "用革命的暴力镇压资产阶级的反抗"
+      },
+      {
+        "key": "B",
+        "text": "一步步地夺取资产阶级的全部资本,彻底消灭私有制"
+      },
+      {
+        "key": "C",
+        "text": "把全部生产资料集中在国家手中,使国家有计划地组织生产"
+      },
+      {
+        "key": "D",
+        "text": "大力发展生产力,尽快增加生产力的总量"
+      }
+    ],
+    "evidence": {
+      "file": "马原题\\马原卷4_231214_194652.pdf",
+      "page": 50,
+      "method": "PDF layout text and page boundary inspection"
+    },
+    "reason": "移除装订标记、得分框、页码及页脚"
+  },
+  {
+    "id": "marxism-exam-85452d3bb58c20c90811",
+    "question": "“防微杜渐”的哲学依据是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "对立统一规律"
+      },
+      {
+        "key": "B",
+        "text": "否定之否定规律"
+      },
+      {
+        "key": "C",
+        "text": "质量互变规律"
+      },
+      {
+        "key": "D",
+        "text": "矛盾普遍性和特殊性辨证关系原理"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "13"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "13"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-e512663f0c4aed0e5284",
+    "question": "劳动力商品的使用价值的特点是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "能够转移自身价值"
+      },
+      {
+        "key": "B",
+        "text": "能够创造比自身价值更大的价值"
+      },
+      {
+        "key": "C",
+        "text": "随使用价值消失,价值也消失"
+      },
+      {
+        "key": "D",
+        "text": "只是生产商品的使用价值"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "12"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "12"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-ae316eca66309d582ce7",
+    "question": "资本主义的生产过程是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "劳动过程和价值增殖过程的统一"
+      },
+      {
+        "key": "B",
+        "text": "劳动过程和价值形成过程的统一"
+      },
+      {
+        "key": "C",
+        "text": "价值形成过程和价值增殖过程的统一"
+      },
+      {
+        "key": "D",
+        "text": "价值转移过程和价值形成过程的统一"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "14"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "14"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-be41b7a490a0241eb815",
+    "question": "荀子说：“天行有常，不为尧存，不为桀亡。”这是一种()观点",
+    "options": [
+      {
+        "key": "A",
+        "text": "宿命论"
+      },
+      {
+        "key": "B",
+        "text": "唯意志论"
+      },
+      {
+        "key": "C",
+        "text": "机械唯物论"
+      },
+      {
+        "key": "D",
+        "text": "朴素唯物论"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\2019年马原期末卷.pdf",
+          "page": 10,
+          "number": "9"
+        },
+        {
+          "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+          "page": 10,
+          "number": "9",
+          "mappedBy": "15页顺序文本比对及客观题页逐题图像核对"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-0ec92d83f6df7344ffaf",
+    "question": "劳动力商品的使用价值的特点是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "能够转移自身价值"
+      },
+      {
+        "key": "B",
+        "text": "能够创造比自身价值更大的价值"
+      },
+      {
+        "key": "C",
+        "text": "随使用价值消失,价值也消失"
+      },
+      {
+        "key": "D",
+        "text": "只是生产商品的使用价值"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\2019年马原期末卷.pdf",
+          "page": 9,
+          "number": "8"
+        },
+        {
+          "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+          "page": 9,
+          "number": "8",
+          "mappedBy": "15页顺序文本比对及客观题页逐题图像核对"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-9ddfa7a440d3407b7d36",
+    "question": "西周史伯有句名言:“和实生物,同则不继”,这句话反映的是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "矛盾的普遍性和特殊性的辩证关系"
+      },
+      {
+        "key": "B",
+        "text": "矛盾的同一性和斗争性的辩证关系"
+      },
+      {
+        "key": "C",
+        "text": "矛盾的地位和作用不平衡"
+      },
+      {
+        "key": "D",
+        "text": "两点论和重点论的统一"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\2019年马原期末卷.pdf",
+          "page": 9,
+          "number": "4"
+        },
+        {
+          "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+          "page": 9,
+          "number": "4",
+          "mappedBy": "15页顺序文本比对及客观题页逐题图像核对"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-73fbd19a2238f7c4e9da",
+    "question": "马克思恩格斯在谈到空想社会主义的时代局限性时指出：空想社会主义的不成熟的理论，“是同不成熟的资本主义生产状况、不成熟的阶级状况相适应的。解决问题的办法还隐藏在不发达的经济关系中，所以只能从头脑中产生出来。”这一分析主要运用了()",
+    "options": [
+      {
+        "key": "A",
+        "text": "阶级分析法"
+      },
+      {
+        "key": "B",
+        "text": "历史分析法"
+      },
+      {
+        "key": "C",
+        "text": "矛盾分析法"
+      },
+      {
+        "key": "D",
+        "text": "群众路线的方法"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\2019年马原期末卷.pdf",
+          "page": 9,
+          "number": "5"
+        },
+        {
+          "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+          "page": 9,
+          "number": "5",
+          "mappedBy": "15页顺序文本比对及客观题页逐题图像核对"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-cbae9d47093b46116843",
+    "question": "马克思在《哲学的贫困》中提出：每个历史阶段和历史事变中的主要人物，既是历史剧的“剧作者”，又是历史剧的“剧中人”。作为“剧作者”，他们可以按照自己的意志和能力去从事历史活动，影响历史发展进程；而作为“剧中人”，他们又只能随着历史剧情的发展和安排去扮演某种特定的角色，直到这幕历史剧的结束为止。这一比喻是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "诡辩论的观点"
+      },
+      {
+        "key": "B",
+        "text": "实用主义的观点"
+      },
+      {
+        "key": "C",
+        "text": "对人民群众的历史地位及其社会制约性的生动揭示"
+      },
+      {
+        "key": "D",
+        "text": "形而上学的观点"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\2019年马原期末卷.pdf",
+          "page": 2,
+          "number": "12"
+        },
+        {
+          "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+          "page": 2,
+          "number": "12",
+          "mappedBy": "15页顺序文本比对及客观题页逐题图像核对"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-84962d0ec50722f4f3f7",
+    "question": "在实践和认识的关系中()",
+    "options": [
+      {
+        "key": "A",
+        "text": "实践是认识的基础"
+      },
+      {
+        "key": "B",
+        "text": "实践是认识的归宿"
+      },
+      {
+        "key": "C",
+        "text": "实践对认识起指导作用"
+      },
+      {
+        "key": "D",
+        "text": "实践对认识起决定作用"
+      },
+      {
+        "key": "E",
+        "text": "认识对实践有指导作用"
+      },
+      {
+        "key": "F",
+        "text": "英雄都有其历史的局限性"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷4_231214_194652.pdf",
+          "page": 20,
+          "number": "3"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷4_231214_194652.pdf",
+          "page": 20,
+          "number": "3"
+        }
+      ]
+    },
+    "reason": "原卷4第20页明确印有F选项，原样保留，拆开误拼入E的文本"
+  },
+  {
+    "id": "marxism-a441fd1d8785414317b0",
+    "question": "社会历史观的基本问题是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "人类社会发展的总趋势是什么的问题"
+      },
+      {
+        "key": "B",
+        "text": "社会存在和社会意识的关系问题"
+      },
+      {
+        "key": "C",
+        "text": "人类社会发展的根本动力是什么的问题"
+      },
+      {
+        "key": "D",
+        "text": "物质资料生产与人口自身生产关系问题"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷1_231214_194607.pdf",
+          "page": 1,
+          "number": "4"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷1_231214_194607.pdf",
+          "page": 1,
+          "number": "4"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-51c686c0b8de3befc4c0",
+    "question": "一种认识是不是真理,要看它()",
+    "options": [
+      {
+        "key": "A",
+        "text": "能否满足人的需要"
+      },
+      {
+        "key": "B",
+        "text": "能否被多数人认可"
+      },
+      {
+        "key": "C",
+        "text": "能否付诸实践"
+      },
+      {
+        "key": "D",
+        "text": "能否在实践中最终取得预期效果"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷1_231214_194607.pdf",
+          "page": 1,
+          "number": "6"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷1_231214_194607.pdf",
+          "page": 1,
+          "number": "6"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-a24e64bb4bcafa1f0cba",
+    "question": "马克思恩格斯最重要的理论贡献是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "辩证法"
+      },
+      {
+        "key": "B",
+        "text": "劳动价值论"
+      },
+      {
+        "key": "C",
+        "text": "唯物史观"
+      },
+      {
+        "key": "D",
+        "text": "剩余价值学说"
+      },
+      {
+        "key": "E",
+        "text": "唯心史观"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷1_231214_194607.pdf",
+          "page": 2,
+          "number": "3"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷1_231214_194607.pdf",
+          "page": 2,
+          "number": "3"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-cf3569d347b53808a05e",
+    "question": "资本主义社会生产剩余价值最基本的方法是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "绝对剩余价值生产"
+      },
+      {
+        "key": "B",
+        "text": "一般剩余价值生产"
+      },
+      {
+        "key": "C",
+        "text": "相对剩余价值生产"
+      },
+      {
+        "key": "D",
+        "text": "超额剩余价值生产"
+      },
+      {
+        "key": "E",
+        "text": "劳动力价值的生产"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷1_231214_194607.pdf",
+          "page": 2,
+          "number": "4"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷1_231214_194607.pdf",
+          "page": 2,
+          "number": "4"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-73d1d0a1f5b239ac3971",
+    "question": "在商品经济运行中,价值、价格和供求三者之间的关系是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "价格受购求关系影响,围绕价格上下波动"
+      },
+      {
+        "key": "B",
+        "text": "价格受价值影响,随供求关系变化而变化"
+      },
+      {
+        "key": "C",
+        "text": "价格由价值决定,反映价值并反映供求关系"
+      },
+      {
+        "key": "D",
+        "text": "价格由价值决定,反映价值,但不反映供求关系"
+      },
+      {
+        "key": "E",
+        "text": "价格由价值决定,受供求关系影响并制约供求关系"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "1"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "1"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-51b19757c448acac4d8a",
+    "question": "资本主义社会生产剩余价值的最基本的方法是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "绝对剩余价值生产"
+      },
+      {
+        "key": "B",
+        "text": "一般剩余价值生产"
+      },
+      {
+        "key": "C",
+        "text": "相对剩余价值生产"
+      },
+      {
+        "key": "D",
+        "text": "超额剩余价值生产"
+      },
+      {
+        "key": "E",
+        "text": "劳动力价值的生产"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "2"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷2_231214_194620.pdf",
+          "page": 2,
+          "number": "2"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-28a19e79eebe9c09de83",
+    "question": "国家垄断资本主义的产生和发展,从根本上说是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "国内市场竞争的结果"
+      },
+      {
+        "key": "B",
+        "text": "国际竞争激烈化的结果"
+      },
+      {
+        "key": "C",
+        "text": "垄断统治加强的结果"
+      },
+      {
+        "key": "D",
+        "text": "生产社会化和资本主义私人占有制之间的矛盾发展的结果"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷2_231214_194620.pdf",
+          "page": 1,
+          "number": "9"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷2_231214_194620.pdf",
+          "page": 1,
+          "number": "9"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-exam-004b564d48ce8e2aff3b",
+    "question": "资本主义经济危机呈现出周期性的原因在于()",
+    "options": [
+      {
+        "key": "A",
+        "text": "资本主义基本矛盾"
+      },
+      {
+        "key": "B",
+        "text": "资本主义基本矛盾运动的特点"
+      },
+      {
+        "key": "C",
+        "text": "资本主义基本矛盾的不断加深"
+      },
+      {
+        "key": "D",
+        "text": "资本主义再生产的周期性"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\2019年马原期末卷.pdf",
+          "page": 1,
+          "number": "10"
+        },
+        {
+          "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+          "page": 1,
+          "number": "10",
+          "mappedBy": "15页顺序文本比对及客观题页逐题图像核对"
+        }
+      ]
+    },
+    "reason": "原PDF图像逐句恢复"
+  },
+  {
+    "id": "marxism-5585c207a7c02e89bb44",
+    "question": "我国社会主义初级阶段的含义是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "我国还处在社会主义过渡的新时期"
+      },
+      {
+        "key": "B",
+        "text": "我国已经是社会主义社会"
+      },
+      {
+        "key": "C",
+        "text": "我国正处于向共产主义过渡的新时期"
+      },
+      {
+        "key": "D",
+        "text": "我国的社会主义还处在初级阶段"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷4_231214_194652.pdf",
+          "page": 20,
+          "number": "14"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷4_231214_194652.pdf",
+          "page": 20,
+          "number": "14"
+        }
+      ]
+    },
+    "reason": "核原卷图像恢复选项"
+  },
+  {
+    "id": "marxism-exam-159c875c55b3ea01ca5d",
+    "question": "资本家普遍获得相对剩余价值是()",
+    "options": [
+      {
+        "key": "A",
+        "text": "单个资本家采用先进技术降低商品个别价值的结果"
+      },
+      {
+        "key": "B",
+        "text": "单个资本家压低劳动力价值缩短工人必要劳动时间的结果"
+      },
+      {
+        "key": "C",
+        "text": "资本家延长工人劳动时间增加工人剩余劳动时间的结果"
+      },
+      {
+        "key": "D",
+        "text": "各个资本家追求超额剩余价值的结果"
+      }
+    ],
+    "evidence": {
+      "sources": [
+        {
+          "file": "马原题\\马原卷4_231214_194652.pdf",
+          "page": 49,
+          "number": "8"
+        },
+        {
+          "file": "马原题库\\马原\\马原卷4_231214_194652.pdf",
+          "page": 49,
+          "number": "8"
+        }
+      ]
+    },
+    "reason": "核原卷图像恢复选项"
+  }
+]

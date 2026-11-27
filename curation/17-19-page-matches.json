@@ -1,0 +1,77 @@
+[
+  {
+    "scanPage": 1,
+    "textPage": 1,
+    "similarity": 0.69
+  },
+  {
+    "scanPage": 2,
+    "textPage": 2,
+    "similarity": 0.734
+  },
+  {
+    "scanPage": 3,
+    "textPage": 3,
+    "similarity": 0.598
+  },
+  {
+    "scanPage": 4,
+    "textPage": 4,
+    "similarity": 0.809
+  },
+  {
+    "scanPage": 5,
+    "textPage": 5,
+    "similarity": 0.772
+  },
+  {
+    "scanPage": 6,
+    "textPage": 6,
+    "similarity": 0.83
+  },
+  {
+    "scanPage": 7,
+    "textPage": 7,
+    "similarity": 0.82
+  },
+  {
+    "scanPage": 8,
+    "textPage": 8,
+    "similarity": 0.918
+  },
+  {
+    "scanPage": 9,
+    "textPage": 9,
+    "similarity": 0.657
+  },
+  {
+    "scanPage": 10,
+    "textPage": 10,
+    "similarity": 0.691
+  },
+  {
+    "scanPage": 11,
+    "textPage": 11,
+    "similarity": 0.765
+  },
+  {
+    "scanPage": 12,
+    "textPage": 12,
+    "similarity": 0.803
+  },
+  {
+    "scanPage": 13,
+    "textPage": 13,
+    "similarity": 0.787
+  },
+  {
+    "scanPage": 14,
+    "textPage": 14,
+    "similarity": 0.793
+  },
+  {
+    "scanPage": 15,
+    "textPage": 15,
+    "similarity": 0.863
+  }
+]

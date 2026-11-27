@@ -1,0 +1,238 @@
+{
+  "sources": [
+    {
+      "source": "2_马原小蓝本题库(1) (2) (2).pdf",
+      "objectiveOccurrences": 501,
+      "coveredOccurrences": 501,
+      "independentQuestions": 488,
+      "unresolvedQuestions": 20,
+      "missingOccurrences": 0,
+      "method": "481分章选择题+20附录；全部题文原图校对，答案表和52典型答案独立核对；扫描副本逐页映射"
+    },
+    {
+      "source": "知识点/马原小蓝本(1).pdf",
+      "objectiveOccurrences": 501,
+      "coveredOccurrences": 501,
+      "independentQuestions": 488,
+      "unresolvedQuestions": 20,
+      "missingOccurrences": 0,
+      "method": "481分章选择题+20附录；全部题文原图校对，答案表和52典型答案独立核对；扫描副本逐页映射"
+    },
+    {
+      "source": "马原考试题库（选择，多选，判断）.pdf",
+      "objectiveOccurrences": 401,
+      "coveredOccurrences": 401,
+      "independentQuestions": 401,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "401题按章、题型及独立答案表核销；相同版本逐页正文比较"
+    },
+    {
+      "source": "马原题/2019年马原期末卷.pdf",
+      "objectiveOccurrences": 60,
+      "coveredOccurrences": 60,
+      "independentQuestions": 60,
+      "unresolvedQuestions": 2,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原2022年期末题.pdf",
+      "objectiveOccurrences": 30,
+      "coveredOccurrences": 30,
+      "independentQuestions": 30,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+      "objectiveOccurrences": 985,
+      "coveredOccurrences": 985,
+      "independentQuestions": 362,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "985个标准答案标记逐一映射，括号学生作答已清除；保留每次出现的occurrenceId"
+    },
+    {
+      "source": "马原题/马原卷1_231214_194607.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原卷2_231214_194620.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原卷3_231214_194633.pdf",
+      "objectiveOccurrences": 15,
+      "coveredOccurrences": 15,
+      "independentQuestions": 15,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原卷4_231214_194652.pdf",
+      "objectiveOccurrences": 170,
+      "coveredOccurrences": 170,
+      "independentQuestions": 135,
+      "unresolvedQuestions": 9,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原试卷2011.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原试卷2016.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原试卷2020.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题/马原试卷2021.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题库 (1).pdf",
+      "objectiveOccurrences": 401,
+      "coveredOccurrences": 401,
+      "independentQuestions": 401,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "401题按章、题型及独立答案表核销；相同版本逐页正文比较"
+    },
+    {
+      "source": "马原题库/毛概马原选择题刷题小助手V1.1版.exe",
+      "objectiveOccurrences": 1329,
+      "coveredOccurrences": 1329,
+      "independentQuestions": 1229,
+      "unresolvedQuestions": 4,
+      "missingOccurrences": 0,
+      "method": "静态恢复sto2全部题记录和答案，不执行原EXE"
+    },
+    {
+      "source": "马原题库/马原/马原卷1_231214_194607.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题库/马原/马原卷2_231214_194620.pdf",
+      "objectiveOccurrences": 20,
+      "coveredOccurrences": 20,
+      "independentQuestions": 20,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题库/马原/马原卷3_231214_194633.pdf",
+      "objectiveOccurrences": 15,
+      "coveredOccurrences": 15,
+      "independentQuestions": 15,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题库/马原/马原卷4_231214_194652.pdf",
+      "objectiveOccurrences": 170,
+      "coveredOccurrences": 170,
+      "independentQuestions": 135,
+      "unresolvedQuestions": 9,
+      "missingOccurrences": 0,
+      "method": "按原卷客观题分节逐题核销；原图与评分标准复核；保留真实原卷答案冲突"
+    },
+    {
+      "source": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+      "objectiveOccurrences": 60,
+      "coveredOccurrences": 60,
+      "independentQuestions": 60,
+      "unresolvedQuestions": 2,
+      "missingOccurrences": 0,
+      "method": "401题按章、题型及独立答案表核销；相同版本逐页正文比较"
+    },
+    {
+      "source": "马原题库/马原/马原资料/马原资料/马原小蓝本(有目录可复制).pdf",
+      "objectiveOccurrences": 501,
+      "coveredOccurrences": 501,
+      "independentQuestions": 488,
+      "unresolvedQuestions": 20,
+      "missingOccurrences": 0,
+      "method": "481分章选择题+20附录；全部题文原图校对，答案表和52典型答案独立核对；扫描副本逐页映射"
+    }
+  ],
+  "stats": {
+    "questions": 2514,
+    "withAnswer": 2514,
+    "needsReview": 39,
+    "scorable": 2475,
+    "answerConflictGroups": 12,
+    "byChapter": {
+      "导论": 53,
+      "第一章": 190,
+      "第二章": 147,
+      "第三章": 154,
+      "第四章": 185,
+      "第五章": 51,
+      "第六章": 52,
+      "第七章": 36,
+      "综合套卷": 1646
+    },
+    "ocrPages": 344,
+    "bluebookMainObjectiveOccurrences": 481,
+    "bluebookAppendixObjectiveOccurrences": 20,
+    "bluebookObjectiveOccurrences": 501,
+    "bluebookTextVisualReview": 501
+  },
+  "excludedSources": [
+    {
+      "source": "老蔡版笔记",
+      "objectiveOccurrences": 0,
+      "method": "18页逐图检查，无独立客观题"
+    },
+    {
+      "source": "知识点/划重点/期末问答/Word归纳与读后感",
+      "objectiveOccurrences": 0,
+      "method": "提纲与主观题不纳入客观刷题"
+    }
+  ],
+  "reviewPolicy": "仅确定同题干、题型、完整选项内容、答案语义一致的记录合并；保留来源和legacyIds。疑似重复与源答案冲突保留。"
+}

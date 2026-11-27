@@ -1,0 +1,23 @@
+{
+  "questions": 2514,
+  "withAnswer": 2514,
+  "needsReview": 39,
+  "scorable": 2475,
+  "answerConflictGroups": 12,
+  "byChapter": {
+    "导论": 53,
+    "第一章": 190,
+    "第二章": 147,
+    "第三章": 154,
+    "第四章": 185,
+    "第五章": 51,
+    "第六章": 52,
+    "第七章": 36,
+    "综合套卷": 1646
+  },
+  "ocrPages": 344,
+  "bluebookMainObjectiveOccurrences": 481,
+  "bluebookAppendixObjectiveOccurrences": 20,
+  "bluebookObjectiveOccurrences": 501,
+  "bluebookTextVisualReview": 501
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.11.27-final",
+  "questionCount": 2514,
+  "sha256": "b80c5224793d5c68a88fcf0fef860f818397d22bb966b7953896923fed20ad16",
+  "sourceOccurrenceCoverage": {
+    "complete": true,
+    "missing": 0
+  },
+  "sources": [
+    {
+      "file": "curation/2011_verified.json",
+      "sha256": "7dceb3ad199a677a5dd047300a70b22968a1bb5d68c97e698a82d1725b477996",
+      "originalSha256": "90640b887a26d49056e4490ec1e694d1a6f81b4505a57bcc8dd4f3cee6786f0d"
+    },
+    {
+      "file": "curation/2016_verified.json",
+      "sha256": "1b2aa230a3ad3f2e9e039ae0e47b63e92fde3d25920a76311d7431f06f7bcc04",
+      "originalSha256": "633409277152ab7a7e5f950d7907c797d2c3d5edf017d4998b378b16d9112b55"
+    },
+    {
+      "file": "curation/2019_choices_verified.json",
+      "sha256": "3a8a79dd77ea0a74467385157547984c4f651a5c9849b7753665989765890f98"
+    },
+    {
+      "file": "curation/2019_judgments_verified.json",
+      "sha256": "d06d533fff94dbf7561903fb0d02ebe3fa865a7b3acfa4fefc3e00d3ab860a83",
+      "originalSha256": "3ae5e54a082ab73e1e34fc08ddf67c4e0c56b24650b1996c611f20b3841b29bd"
+    },
+    {
+      "file": "curation/2020_verified.json",
+      "sha256": "81cdfe8ae3f7b7a9590d280ed3a39bc6af21489ba1d0ef016fc361c56606b7ed",
+      "originalSha256": "1a47fe36360cf1be4fd7209d8fd52966cc1c840b0d2c5cc5a7f84722be38663e"
+    },
+    {
+      "file": "curation/2021_verified.json",
+      "sha256": "3b4dd3cc805661cf8ec76434dea086419d9d5359b348c2373df7f3c922a17b0b",
+      "originalSha256": "c23f4b1ac7f6dc23e2c51e981f55821ef61be1e4feafe74690914ea80f551297"
+    },
+    {
+      "file": "curation/2022_verified.json",
+      "sha256": "0885e4cb55e68b36b6e5033fe5e86217c2d404b081efd31b933bce45ba84a122",
+      "originalSha256": "7ba4e4d153a92382f61f1cc2af091c5faa092ceee6e843d72123afe5d5e845e2"
+    },
+    {
+      "file": "curation/23-sample-verified.json",
+      "sha256": "f658b76d263218612b2b9d858b72a9eb6c604990821d01cd16a8779f7a4b484d",
+      "originalSha256": "30cf7523f974d9775437943944001032a7ec3ed7ec568359b17b5f3684e21cae"
+    },
+    {
+      "file": "curation/blue-appendix-verified.json",
+      "sha256": "bce51638db6143c99b55d7127079e54b678c9fff0077ec7e92ad86cbafad6e01",
+      "originalSha256": "58c4452894935dcb0ff81f7bf81a14e793a46e33535230afb9463bdae84e258a"
+    },
+    {
+      "file": "curation/vol12_verified.json",
+      "sha256": "69b80080726508d02d1b780f4458754a52502b9b5f5087c66294165e827a4bbb",
+      "originalSha256": "2770509647bf920807604063ecce7a9faf2fcfaa5f4e42f59f827e1871fc05b1"
+    }
+  ],
+  "sourceHashFormat": "SHA256 of repository file bytes; text files use LF. originalSha256 records the pre-normalization evidence hash when different."
+}

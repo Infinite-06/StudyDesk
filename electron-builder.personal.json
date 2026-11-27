@@ -1,0 +1,52 @@
+{
+  "appId": "local.studydesk.app",
+  "productName": "StudyDesk",
+  "directories": {
+    "output": "release-personal"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "seed",
+      "to": "seed",
+      "filter": [
+        "questions.json",
+        "knowledge_outlines.json",
+        "question_notes.json",
+        "wrong_records.json",
+        "test_progress.json",
+        "outlines/*.docx"
+      ]
+    },
+    {
+      "from": "data",
+      "to": "data"
+    },
+    {
+      "from": "assets/icon.png",
+      "to": "icon.png"
+    }
+  ],
+  "win": {
+    "target": [
+      "nsis",
+      "portable"
+    ],
+    "signAndEditExecutable": true,
+    "icon": "assets/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "artifactName": "StudyDesk-${version}-Setup.${ext}"
+  },
+  "portable": {
+    "artifactName": "StudyDesk-${version}-Portable.${ext}"
+  },
+  "electronDist": "node_modules/electron/dist"
+}

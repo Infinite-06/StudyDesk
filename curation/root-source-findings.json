@@ -1,0 +1,13 @@
+{
+  "examConflicts": [
+    {"question":"客观唯心主义者认为","sources":[{"file":"马原卷3","page":2,"answer":"ABCE"},{"file":"马原卷4","page":8,"answer":"BCE"}],"finding":"题干和选项同序同文，原卷印刷答案确实不同，保留冲突"},
+    {"question":"肯定和否定相互渗透，在一定意义上，肯定就是否定","sources":[{"file":"马原卷4","page":7,"answer":"D"},{"file":"马原卷4","page":13,"answer":"B"}],"finding":"选项A相对主义诡辩论、B形而上学、C主观唯心主义、D唯物辩证法；同序同文，原卷冲突"},
+    {"question":"商品经济运行中价值、价格和供求三者的关系","sources":[{"file":"马原卷4","page":44,"answer":"AE"},{"file":"马原试卷2021","page":2,"answerPage":7,"answer":"CE"}],"finding":"五选项同序同文，A两卷都印为围绕价格上下波动，原卷标准答案不同"}
+  ],
+  "answeredExport": {
+    "source":"马原23版期末考试题库",
+    "visuallyCheckedPhysicalPages":[78,80,84,87],
+    "finding":"这些页面是已经作答的测试导出。题干括号中的选项或对错为作答记录，标准答案字段是判分依据；错误作答整题标红。括号作答需从练习题干剥离，不能误认成标准答案冲突。",
+    "examples":[{"page":80,"number":19,"submitted":"ABD","standard":"CD"},{"page":87,"number":10,"submitted":"A","standard":"D"}]
+  }
+}

@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {judge} from '../src/questions.ts';
+assert.equal(judge({type:'多选题',answer:'AC'},['C','A']),true);
+assert.equal(judge({type:'多选题',answer:'AC'},['A']),false);
+assert.equal(judge({type:'判断题',answer:'正确'},'√'),true);
+assert.equal(judge({type:'判断题',answer:'×'},'√'),false);
+assert.equal(judge({type:'单选题',answer:''},'A'),null);
+assert.equal(judge({type:'单选题',answer:'A',needsReview:true},'A'),null);
+assert.equal(judge({type:'填空题',answer:'人类反馈强化学习（RLHF）'},'rlhf'),true);
+assert.equal(judge({type:'填空题',answer:'甲乙'},'甲'),false);
+assert.equal(judge({type:'填空题',answer:'不确定'},'其他'),null);
+assert.equal(judge({type:'单选题',answer:'A',answerStatus:'conflict'},'A'),null);
+assert.equal(judge({type:'单选题',answer:'A',answer_status:'unverified'},'A'),null);
+console.log('11 grading regressions passed');

@@ -1,0 +1,178 @@
+[
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 92,
+    "index": 0,
+    "question": "马克思主义理论从狭义上说是()。",
+    "answer": "C",
+    "answerPage": 92,
+    "evidenceImage": "ocr/copy_92.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-d500205e94188e6ada38",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 92,
+    "index": 1,
+    "question": "全部马克思主义学说的理论结论是()。",
+    "answer": "A",
+    "answerPage": 92,
+    "evidenceImage": "ocr/copy_92.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-bdb2c50e591b3b0d1266",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 103,
+    "index": 93,
+    "question": "矛盾同一性在事物发展中的作用表现为()。",
+    "answer": "ABD",
+    "answerPage": 103,
+    "evidenceImage": "ocr/copy_103.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-b857d06318c3a9e4924c",
+        "answer": "ABD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 113,
+    "index": 165,
+    "question": "同一棵大树今在木匠的眼中是木材,画家看到的是色彩和色涸,植物学家看到的是它的形态特征,这是巾于(),",
+    "answer": "ABD",
+    "answerPage": 113,
+    "evidenceImage": "ocr/copy_113.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "AB",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-2496669b7a2dd0125797",
+        "answer": "ABD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 119,
+    "index": 189,
+    "question": "大众心理影响经济走势,能正确解释这一现象的观点是()。",
+    "answer": "D",
+    "answerPage": 119,
+    "evidenceImage": "ocr/copy_119.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-5e3c0bcd8c257226f0ff",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 119,
+    "index": 190,
+    "question": "\"手推磨产生的是封建主为首的社会,蒸汽机产生的是工业资本家为首的社会”,这旬话揭示了()。",
+    "answer": "D",
+    "answerPage": 119,
+    "evidenceImage": "ocr/copy_119.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-86f42f6162c17bbcc571",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 119,
+    "index": 191,
+    "question": "社会存在是指社会的物质生活条件,它有多方面的内容,其中最能集中体现人类社会物质性的是()。",
+    "answer": "D",
+    "answerPage": 119,
+    "evidenceImage": "ocr/copy_119.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-fc37a139083bfa744016",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 5,
+    "page": 120,
+    "index": 193,
+    "question": "卢梭在《论人类不平等的起源和基础》中说道:“我认为,在人类的一切知识中,最有用但也最不完善的知识就是关于人的知识。“马克思的唯物史观破解了人是什么这一“斯芬克斯之谜\",马克思在《关千费尔巴哈的提纲》中指出,人的本质在其现实性上是()。",
+    "answer": "C",
+    "answerPage": 120,
+    "evidenceImage": "ocr/copy_120.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-525f41663081876db81e",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  }
+]

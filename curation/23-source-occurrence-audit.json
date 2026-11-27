@@ -1,0 +1,6897 @@
+[
+  {
+    "occurrenceId": "23-standard-1",
+    "page": 1,
+    "number": "1",
+    "questionId": "marxism-0baf062e21ad9e414085",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-2",
+    "page": 1,
+    "number": "2",
+    "questionId": "marxism-b642a5e61d100105cbc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-3",
+    "page": 1,
+    "number": "3",
+    "questionId": "marxism-a866ec80c1d55e9b7f37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-4",
+    "page": 1,
+    "number": "4",
+    "questionId": "marxism-9f4dd6879d21df442c2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-5",
+    "page": 1,
+    "number": "5",
+    "questionId": "marxism-239653cc9cd623b9093a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-6",
+    "page": 1,
+    "number": "6",
+    "questionId": "marxism-c48686145696bc8705d4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-7",
+    "page": 1,
+    "number": "7",
+    "questionId": "marxism-3b53530ed1176a686623",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-8",
+    "page": 1,
+    "number": "8",
+    "questionId": "marxism-e6c4e89e79a3ac8a13a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-9",
+    "page": 1,
+    "number": "9",
+    "questionId": "marxism-f4f16fc6b2c9643c1da4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-10",
+    "page": 2,
+    "number": "10",
+    "questionId": "marxism-blue-v2-08bd5f46e0b92815d25b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-11",
+    "page": 2,
+    "number": "11",
+    "questionId": "marxism-0f21f68955dd5174dd5b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-12",
+    "page": 2,
+    "number": "12",
+    "questionId": "marxism-4661347ea7213b4d8a67",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-13",
+    "page": 2,
+    "number": "13",
+    "questionId": "marxism-4554db02dbcc233b86b8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-14",
+    "page": 2,
+    "number": "14",
+    "questionId": "marxism-6640bdb3ef8cc46335a9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-15",
+    "page": 2,
+    "number": "15",
+    "questionId": "marxism-4a0ec86097c6e5597444",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-16",
+    "page": 3,
+    "number": "16",
+    "questionId": "marxism-4a35428e0740698fd9db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-17",
+    "page": 3,
+    "number": "17",
+    "questionId": "marxism-8ce2363fc820dd269679",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-18",
+    "page": 3,
+    "number": "18",
+    "questionId": "marxism-dfc3e8a47b108e23b26d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-19",
+    "page": 3,
+    "number": "19",
+    "questionId": "marxism-9c96a937b5728d9808f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-20",
+    "page": 3,
+    "number": "20",
+    "questionId": "marxism-b09ddbd081c52c19c909",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-21",
+    "page": 3,
+    "number": "21",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-22",
+    "page": 3,
+    "number": "22",
+    "questionId": "marxism-c07fc10866eeb88137ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-23",
+    "page": 3,
+    "number": "23",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-24",
+    "page": 4,
+    "number": "1",
+    "questionId": "marxism-631150f786d0495f599b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-25",
+    "page": 4,
+    "number": "2",
+    "questionId": "marxism-91999eec3ae95a1a6f7b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-26",
+    "page": 4,
+    "number": "3",
+    "questionId": "marxism-948836eda95c1ea5124c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-27",
+    "page": 4,
+    "number": "4",
+    "questionId": "marxism-324c61b1990a29d05944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-28",
+    "page": 4,
+    "number": "5",
+    "questionId": "marxism-b7aec52be3482872070b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-29",
+    "page": 4,
+    "number": "6",
+    "questionId": "marxism-83a002ad75961a175538",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-30",
+    "page": 4,
+    "number": "7",
+    "questionId": "marxism-4ac88ab24a913f991cd3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-31",
+    "page": 4,
+    "number": "8",
+    "questionId": "marxism-c3241664877d0ae9434f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-32",
+    "page": 4,
+    "number": "9",
+    "questionId": "marxism-1b8ae935d5a4538b02f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-33",
+    "page": 4,
+    "number": "10",
+    "questionId": "marxism-6ea584daeeadf7e3d7cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-34",
+    "page": 4,
+    "number": "11",
+    "questionId": "marxism-bc29161563e7ec7cc612",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-35",
+    "page": 4,
+    "number": "12",
+    "questionId": "marxism-eca113e496d7999c737d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-36",
+    "page": 4,
+    "number": "13",
+    "questionId": "marxism-60c75b558e5a8c7381ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-37",
+    "page": 4,
+    "number": "14",
+    "questionId": "marxism-38c2a9213c7397182b1d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-38",
+    "page": 5,
+    "number": "15",
+    "questionId": "marxism-69d04e533bda06871db8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-39",
+    "page": 5,
+    "number": "16",
+    "questionId": "marxism-911abb9f01a58dd7d632",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-40",
+    "page": 5,
+    "number": "17",
+    "questionId": "marxism-f9f1760c841e3ecd7e36",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-41",
+    "page": 5,
+    "number": "18",
+    "questionId": "marxism-31620318b06d2b0c8a7c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-42",
+    "page": 5,
+    "number": "19",
+    "questionId": "marxism-1658b65e9a128784627a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-43",
+    "page": 5,
+    "number": "20",
+    "questionId": "marxism-a04f20a4a9476ead3b82",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-44",
+    "page": 5,
+    "number": "21",
+    "questionId": "marxism-88e56d7487d6ff9f6db5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-45",
+    "page": 6,
+    "number": "22",
+    "questionId": "marxism-4d09bad0353edde777a1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-46",
+    "page": 6,
+    "number": "23",
+    "questionId": "marxism-6ea5dfe93430563c2fe6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-47",
+    "page": 6,
+    "number": "24",
+    "questionId": "marxism-bb8ca61c1e77d80630b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-48",
+    "page": 6,
+    "number": "25",
+    "questionId": "marxism-cb67400c03929f9e12cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-49",
+    "page": 6,
+    "number": "26",
+    "questionId": "marxism-f744f7adbcfd5335557b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-50",
+    "page": 6,
+    "number": "27",
+    "questionId": "marxism-a5b2d14daf25d5431ecc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-51",
+    "page": 6,
+    "number": "28",
+    "questionId": "marxism-2b6017d71b4773db0279",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-52",
+    "page": 7,
+    "number": "29",
+    "questionId": "marxism-b1a65bd65f9854d33a24",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-53",
+    "page": 7,
+    "number": "30",
+    "questionId": "marxism-8c354f5392618224de37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-54",
+    "page": 7,
+    "number": "1",
+    "questionId": "marxism-d0cb9f76f7764a2e07f7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-55",
+    "page": 7,
+    "number": "2",
+    "questionId": "marxism-b744b6b08107763b221e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-56",
+    "page": 7,
+    "number": "3",
+    "questionId": "marxism-17c5b21ed550ba2dc834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-57",
+    "page": 7,
+    "number": "4",
+    "questionId": "marxism-cbee24ba5ea78df6e442",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-58",
+    "page": 7,
+    "number": "5",
+    "questionId": "marxism-081f6b6b8aadc2c007de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-59",
+    "page": 7,
+    "number": "6",
+    "questionId": "marxism-43bd9f25d5a6508a338f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-60",
+    "page": 7,
+    "number": "7",
+    "questionId": "marxism-87d480605539df7af0ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-61",
+    "page": 7,
+    "number": "8",
+    "questionId": "marxism-33639a3c330dc22a6900",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-62",
+    "page": 7,
+    "number": "9",
+    "questionId": "marxism-a76251adc8fd2d192e35",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-63",
+    "page": 7,
+    "number": "10",
+    "questionId": "marxism-7727a7c1dcc47285443a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-64",
+    "page": 7,
+    "number": "11",
+    "questionId": "marxism-2129f9de7d462ffe8f47",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-65",
+    "page": 7,
+    "number": "12",
+    "questionId": "marxism-78e0d4d450c355853125",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-66",
+    "page": 8,
+    "number": "13",
+    "questionId": "marxism-0d460e03f5cc81520cd0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-67",
+    "page": 8,
+    "number": "14",
+    "questionId": "marxism-basic-25e0cdc2a3c129337b5d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-68",
+    "page": 8,
+    "number": "15",
+    "questionId": "marxism-d69799330977939eaf60",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-69",
+    "page": 8,
+    "number": "16",
+    "questionId": "marxism-eb531a5652e90ffaa3f0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-70",
+    "page": 8,
+    "number": "17",
+    "questionId": "marxism-basic-6d9d94b372142b39b522",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-71",
+    "page": 8,
+    "number": "18",
+    "questionId": "marxism-701738a396cd6ebad1f3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-72",
+    "page": 8,
+    "number": "19",
+    "questionId": "marxism-2f887295491f5473b079",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-73",
+    "page": 8,
+    "number": "20",
+    "questionId": "marxism-b77d0634e7d2af64493e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-74",
+    "page": 9,
+    "number": "21",
+    "questionId": "marxism-2c77b0c52560f1795fc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-75",
+    "page": 9,
+    "number": "22",
+    "questionId": "marxism-basic-19ec791e6a32f89e9cf9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-76",
+    "page": 9,
+    "number": "23",
+    "questionId": "marxism-f18b8b022a477089fe4c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-77",
+    "page": 9,
+    "number": "24",
+    "questionId": "marxism-ab723a770ada129c0ee3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-78",
+    "page": 9,
+    "number": "25",
+    "questionId": "marxism-dcffb15b428f30113d0a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-79",
+    "page": 9,
+    "number": "26",
+    "questionId": "marxism-basic-b9b80f25eb9467c3ade8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-80",
+    "page": 9,
+    "number": "27",
+    "questionId": "marxism-733ea8d5c82a4c7b7d61",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-81",
+    "page": 10,
+    "number": "28",
+    "questionId": "marxism-57174855f500e2d8e620",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-82",
+    "page": 10,
+    "number": "29",
+    "questionId": "marxism-e998f0e264bf7c200eff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-83",
+    "page": 10,
+    "number": "30",
+    "questionId": "marxism-4e6855d185d7b7912844",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-84",
+    "page": 10,
+    "number": "1",
+    "questionId": "marxism-f8368e31d62240e62ad7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-85",
+    "page": 10,
+    "number": "2",
+    "questionId": "marxism-da5ef5192dd2b80708f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-86",
+    "page": 10,
+    "number": "3",
+    "questionId": "marxism-78ff787ec5f0c85db8e9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-87",
+    "page": 10,
+    "number": "4",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-88",
+    "page": 10,
+    "number": "5",
+    "questionId": "marxism-194a08635d5ea4c47a8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-89",
+    "page": 10,
+    "number": "6",
+    "questionId": "marxism-6a93694ab2a5323d8a1c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-90",
+    "page": 10,
+    "number": "7",
+    "questionId": "marxism-ea4c5e381576b245c7e0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-91",
+    "page": 10,
+    "number": "8",
+    "questionId": "marxism-b2d05fab1035b238e9f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-92",
+    "page": 10,
+    "number": "9",
+    "questionId": "marxism-871f8ab080596591b920",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-93",
+    "page": 10,
+    "number": "10",
+    "questionId": "marxism-4947adb6f77eaca2ec42",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-94",
+    "page": 10,
+    "number": "11",
+    "questionId": "marxism-6abb6822a6d5947c8aa1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-95",
+    "page": 11,
+    "number": "12",
+    "questionId": "marxism-8a524e6736c831e9ed7e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-96",
+    "page": 11,
+    "number": "13",
+    "questionId": "marxism-390f5272b97f2605d40a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-97",
+    "page": 11,
+    "number": "14",
+    "questionId": "marxism-1f3c1f5367faa2254c80",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-98",
+    "page": 11,
+    "number": "15",
+    "questionId": "marxism-316a15c2547b1bd60ce4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-99",
+    "page": 11,
+    "number": "16",
+    "questionId": "marxism-1d5cc7acad2075ebf5e8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-100",
+    "page": 11,
+    "number": "17",
+    "questionId": "marxism-38ade78ce090aeeac139",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-101",
+    "page": 11,
+    "number": "18",
+    "questionId": "marxism-7bb4126284b1dc13936c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-102",
+    "page": 11,
+    "number": "19",
+    "questionId": "marxism-705cdc30796456d4dcdd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-103",
+    "page": 12,
+    "number": "20",
+    "questionId": "marxism-24a12ac8571ecfd07a5a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-104",
+    "page": 12,
+    "number": "21",
+    "questionId": "marxism-fa9bfe506df5d1f0100e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-105",
+    "page": 12,
+    "number": "22",
+    "questionId": "marxism-bb9848b27af2c5d097f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-106",
+    "page": 12,
+    "number": "23",
+    "questionId": "marxism-72d714928815ae910a71",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-107",
+    "page": 12,
+    "number": "24",
+    "questionId": "marxism-9b3c76ef8e0679ad6619",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-108",
+    "page": 12,
+    "number": "25",
+    "questionId": "marxism-cc2b7b0cb226aca2b659",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-109",
+    "page": 12,
+    "number": "26",
+    "questionId": "marxism-a91891ab916f7f0dba75",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-110",
+    "page": 13,
+    "number": "27",
+    "questionId": "marxism-28b24bdc50b3ad42e89c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-111",
+    "page": 13,
+    "number": "28",
+    "questionId": "marxism-2db64da87ac639ded278",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-112",
+    "page": 13,
+    "number": "29",
+    "questionId": "marxism-0abf330f323f9965dbc0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-113",
+    "page": 13,
+    "number": "1",
+    "questionId": "marxism-bff70f986af78704cdec",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-114",
+    "page": 13,
+    "number": "2",
+    "questionId": "marxism-334f3f79b3ad5ba26825",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-115",
+    "page": 13,
+    "number": "3",
+    "questionId": "marxism-5ba0f726539b433839f9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-116",
+    "page": 13,
+    "number": "4",
+    "questionId": "marxism-b4d77654cd5d1d161c93",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-117",
+    "page": 13,
+    "number": "5",
+    "questionId": "marxism-140c19818815d2068183",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-118",
+    "page": 13,
+    "number": "6",
+    "questionId": "marxism-e988d356f44f6417b06c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-119",
+    "page": 13,
+    "number": "7",
+    "questionId": "marxism-7590e4c2b41b6daca46f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-120",
+    "page": 13,
+    "number": "8",
+    "questionId": "marxism-b516db850ea1269c844e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-121",
+    "page": 13,
+    "number": "9",
+    "questionId": "marxism-927bf4e24ef881946c38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-122",
+    "page": 13,
+    "number": "10",
+    "questionId": "marxism-94d1c9089d9298d130b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-123",
+    "page": 13,
+    "number": "11",
+    "questionId": "marxism-b9b53712e1e2c659f6ac",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-124",
+    "page": 13,
+    "number": "12",
+    "questionId": "marxism-d972112b5c700e879531",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-125",
+    "page": 14,
+    "number": "13",
+    "questionId": "marxism-f68a14741f15e8d2fb68",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-126",
+    "page": 14,
+    "number": "14",
+    "questionId": "marxism-ea69659de9582f0555b2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-127",
+    "page": 14,
+    "number": "15",
+    "questionId": "marxism-9c869da93bcd4752dfd6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-128",
+    "page": 14,
+    "number": "16",
+    "questionId": "marxism-aba22949a76d8a027d99",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-129",
+    "page": 14,
+    "number": "17",
+    "questionId": "marxism-6ca8dfeb649f2e7183fd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-130",
+    "page": 14,
+    "number": "18",
+    "questionId": "marxism-d924cae1d83452214716",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-131",
+    "page": 14,
+    "number": "19",
+    "questionId": "marxism-9cb6f9cc53572a02dfb6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-132",
+    "page": 14,
+    "number": "20",
+    "questionId": "marxism-2ebbc4f549ed18a019ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-133",
+    "page": 15,
+    "number": "21",
+    "questionId": "marxism-02707132ef9bc22434a5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-134",
+    "page": 15,
+    "number": "22",
+    "questionId": "marxism-f8eb226913c41b98576b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-135",
+    "page": 15,
+    "number": "23",
+    "questionId": "marxism-4533a3738b8b4a4b49b5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-136",
+    "page": 15,
+    "number": "24",
+    "questionId": "marxism-59392e7b0affadd58147",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-137",
+    "page": 15,
+    "number": "25",
+    "questionId": "marxism-a086ff2bdb560c04b97c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-138",
+    "page": 15,
+    "number": "26",
+    "questionId": "marxism-945acbfe7a6f12e05059",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-139",
+    "page": 15,
+    "number": "27",
+    "questionId": "marxism-aec063e2573e24bd930b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-140",
+    "page": 16,
+    "number": "28",
+    "questionId": "marxism-6565f52b369a1d2bc38d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-141",
+    "page": 16,
+    "number": "29",
+    "questionId": "marxism-b5da843e6fbceac60fd2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-142",
+    "page": 16,
+    "number": "30",
+    "questionId": "marxism-59dff145c00bba260cc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-143",
+    "page": 16,
+    "number": "1",
+    "questionId": "marxism-a65597e9ad92d25a85ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-144",
+    "page": 16,
+    "number": "2",
+    "questionId": "marxism-1a1e8ab92f3ceab44d33",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-145",
+    "page": 16,
+    "number": "3",
+    "questionId": "marxism-b55f1734cde56258052c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-146",
+    "page": 16,
+    "number": "4",
+    "questionId": "marxism-a4b57525bbfbc76a298f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-147",
+    "page": 16,
+    "number": "5",
+    "questionId": "marxism-c13d3f6e97a6d741e70c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-148",
+    "page": 16,
+    "number": "6",
+    "questionId": "marxism-8b41cff191f0965620c3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-149",
+    "page": 16,
+    "number": "7",
+    "questionId": "marxism-3f4af5194654ca97ea13",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-150",
+    "page": 16,
+    "number": "8",
+    "questionId": "marxism-3c1ad4757429f0ca94e5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-151",
+    "page": 17,
+    "number": "9",
+    "questionId": "marxism-1e624c06ce315f07ad1a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-152",
+    "page": 17,
+    "number": "10",
+    "questionId": "marxism-f40dbd5e9072e46dd445",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-153",
+    "page": 17,
+    "number": "11",
+    "questionId": "marxism-5ea32a4def3b4c95f8af",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-154",
+    "page": 17,
+    "number": "12",
+    "questionId": "marxism-bf287612d45b9d3f7c2b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-155",
+    "page": 17,
+    "number": "13",
+    "questionId": "marxism-e0546a3193a664e51e0c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-156",
+    "page": 17,
+    "number": "14",
+    "questionId": "marxism-cb96589c4ff95d6ddaa2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-157",
+    "page": 17,
+    "number": "15",
+    "questionId": "marxism-0639f23f122d375ec286",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-158",
+    "page": 18,
+    "number": "16",
+    "questionId": "marxism-76aec3b1aa7db21cf3bc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-159",
+    "page": 18,
+    "number": "1",
+    "questionId": "marxism-1d22318be0ac14c164ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-160",
+    "page": 18,
+    "number": "2",
+    "questionId": "marxism-c5daa88a51117453f8b3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-161",
+    "page": 18,
+    "number": "3",
+    "questionId": "marxism-f17f7b79a69802c2e793",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-162",
+    "page": 18,
+    "number": "4",
+    "questionId": "marxism-d1c81814c0be1a74dbe9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-163",
+    "page": 18,
+    "number": "5",
+    "questionId": "marxism-513ea2e585a5bdd4f839",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-164",
+    "page": 18,
+    "number": "6",
+    "questionId": "marxism-5ebb5a4f43c15b9e311e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-165",
+    "page": 18,
+    "number": "7",
+    "questionId": "marxism-a8d629a8c16c0769e617",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-166",
+    "page": 18,
+    "number": "8",
+    "questionId": "marxism-6e4c8665b362bab682f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-167",
+    "page": 19,
+    "number": "9",
+    "questionId": "marxism-1cb4e3ba5cf6b679183a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-168",
+    "page": 19,
+    "number": "10",
+    "questionId": "marxism-f6442387ddf29c4345f1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-169",
+    "page": 19,
+    "number": "11",
+    "questionId": "marxism-5e667aa006f4b3ac5f33",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-170",
+    "page": 19,
+    "number": "12",
+    "questionId": "marxism-b5be7bde8c72bcee099e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-171",
+    "page": 19,
+    "number": "13",
+    "questionId": "marxism-7373ae3a2daf55d95887",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-172",
+    "page": 19,
+    "number": "14",
+    "questionId": "marxism-faa80158cdfebe03d448",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-173",
+    "page": 19,
+    "number": "15",
+    "questionId": "marxism-aee327a6752afd3f88dc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-174",
+    "page": 21,
+    "number": "1",
+    "questionId": "marxism-7387f92e212617f0c1de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-175",
+    "page": 21,
+    "number": "2",
+    "questionId": "marxism-c6aa1569b34739c425fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-176",
+    "page": 21,
+    "number": "3",
+    "questionId": "marxism-blue-v2-966d2603e7946d73da18",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-177",
+    "page": 21,
+    "number": "4",
+    "questionId": "marxism-33ba37188d41ad5d115e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-178",
+    "page": 21,
+    "number": "5",
+    "questionId": "marxism-blue-v2-5888861e2b5f0731d46e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-179",
+    "page": 21,
+    "number": "6",
+    "questionId": "marxism-ab3f7c5ff8a992ea8f82",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-180",
+    "page": 21,
+    "number": "7",
+    "questionId": "marxism-ff39a83cb870e25e5eb9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-181",
+    "page": 21,
+    "number": "8",
+    "questionId": "marxism-94d1a3485c1d52a46a0b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-182",
+    "page": 22,
+    "number": "9",
+    "questionId": "marxism-blue-v2-6ccb03875ec5baecf8ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-183",
+    "page": 22,
+    "number": "10",
+    "questionId": "marxism-354567244f02f04275db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-184",
+    "page": 22,
+    "number": "11",
+    "questionId": "marxism-blue-v2-c3d8fa5c8991c817c460",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-185",
+    "page": 22,
+    "number": "1",
+    "questionId": "marxism-7590e4c2b41b6daca46f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-186",
+    "page": 22,
+    "number": "2",
+    "questionId": "marxism-6ea584daeeadf7e3d7cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-187",
+    "page": 22,
+    "number": "3",
+    "questionId": "marxism-91999eec3ae95a1a6f7b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-188",
+    "page": 22,
+    "number": "4",
+    "questionId": "marxism-17c5b21ed550ba2dc834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-189",
+    "page": 22,
+    "number": "5",
+    "questionId": "marxism-c6aa1569b34739c425fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-190",
+    "page": 22,
+    "number": "6",
+    "questionId": "marxism-cbee24ba5ea78df6e442",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-191",
+    "page": 22,
+    "number": "7",
+    "questionId": "marxism-b4d77654cd5d1d161c93",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-192",
+    "page": 22,
+    "number": "8",
+    "questionId": "marxism-f17f7b79a69802c2e793",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-193",
+    "page": 22,
+    "number": "9",
+    "questionId": "marxism-631150f786d0495f599b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-194",
+    "page": 22,
+    "number": "10",
+    "questionId": "marxism-324c61b1990a29d05944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-195",
+    "page": 22,
+    "number": "11",
+    "questionId": "marxism-92d3cb6b6bd8c02da3fc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-196",
+    "page": 23,
+    "number": "13",
+    "questionId": "marxism-95fffb096e9df851111c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-197",
+    "page": 23,
+    "number": "14",
+    "questionId": "marxism-blue-v2-087152e4e41985a143ec",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-198",
+    "page": 23,
+    "number": "15",
+    "questionId": "marxism-b77d0634e7d2af64493e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-199",
+    "page": 23,
+    "number": "16",
+    "questionId": "marxism-60c75b558e5a8c7381ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-200",
+    "page": 23,
+    "number": "17",
+    "questionId": "marxism-127c72f4a37bde2f4bce",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-201",
+    "page": 23,
+    "number": "18",
+    "questionId": "marxism-3ee972f1913ade6ecca4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-202",
+    "page": 23,
+    "number": "19",
+    "questionId": "marxism-blue-v2-5888861e2b5f0731d46e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-203",
+    "page": 24,
+    "number": "20",
+    "questionId": "marxism-baaf9277eaf2322d3462",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-204",
+    "page": 24,
+    "number": "21",
+    "questionId": "marxism-23adb52574a814b7bdef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-205",
+    "page": 24,
+    "number": "22",
+    "questionId": "marxism-968f5d8624bbcb9e8b97",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-206",
+    "page": 24,
+    "number": "23",
+    "questionId": "marxism-cf6879595185b994220d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-207",
+    "page": 24,
+    "number": "24",
+    "questionId": "marxism-a27c91d6e8cf607cd23a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-208",
+    "page": 24,
+    "number": "25",
+    "questionId": "marxism-c4ee2e9dc832b6f319af",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-209",
+    "page": 25,
+    "number": "26",
+    "questionId": "marxism-81db80152030b1b99a36",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-210",
+    "page": 25,
+    "number": "28",
+    "questionId": "marxism-38ade78ce090aeeac139",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-211",
+    "page": 25,
+    "number": "29",
+    "questionId": "marxism-4c672852f0cc04b474ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-212",
+    "page": 25,
+    "number": "30",
+    "questionId": "marxism-9aa88b2abcf151d77763",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-213",
+    "page": 25,
+    "number": "31",
+    "questionId": "marxism-09f09ad656bf28030a33",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-214",
+    "page": 25,
+    "number": "32",
+    "questionId": "marxism-8b5ab623e369d3089d64",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-215",
+    "page": 25,
+    "number": "33",
+    "questionId": "marxism-ce5b58b1450cfb22a7d0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-216",
+    "page": 26,
+    "number": "34",
+    "questionId": "marxism-390f5272b97f2605d40a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-217",
+    "page": 26,
+    "number": "35",
+    "questionId": "marxism-6fbe1e2a3e53f2f32299",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-218",
+    "page": 26,
+    "number": "36",
+    "questionId": "marxism-29aff03d24ddf8c5ea06",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-219",
+    "page": 26,
+    "number": "37",
+    "questionId": "marxism-5d24cd0deeaa048cbecf",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-220",
+    "page": 26,
+    "number": "38",
+    "questionId": "marxism-968d1136f325a5f696c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-221",
+    "page": 26,
+    "number": "39",
+    "questionId": "marxism-50b55a7e20bd91d7b96d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-222",
+    "page": 26,
+    "number": "40",
+    "questionId": "marxism-3cee45539ace897d1890",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-223",
+    "page": 26,
+    "number": "41",
+    "questionId": "marxism-blue-v2-08bd5f46e0b92815d25b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-224",
+    "page": 27,
+    "number": "42",
+    "questionId": "marxism-38c2a9213c7397182b1d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-225",
+    "page": 27,
+    "number": "43",
+    "questionId": "marxism-a6f397c92a4d41ea53ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-226",
+    "page": 28,
+    "number": "44",
+    "questionId": "marxism-51f3da9f392a4e69e3c1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-227",
+    "page": 28,
+    "number": "45",
+    "questionId": "marxism-4e8f02a3fcf160ec39dc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-228",
+    "page": 28,
+    "number": "46",
+    "questionId": "marxism-9ac92702d69f5bcc3e68",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-229",
+    "page": 28,
+    "number": "47",
+    "questionId": "marxism-d29b44129e19347e32a8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-230",
+    "page": 28,
+    "number": "48",
+    "questionId": "marxism-8951d94a009e91b3e3fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-231",
+    "page": 28,
+    "number": "49",
+    "questionId": "marxism-78e0d4d450c355853125",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-232",
+    "page": 28,
+    "number": "50",
+    "questionId": "marxism-997b1d825a9837aae428",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-233",
+    "page": 29,
+    "number": "51",
+    "questionId": "marxism-0fc7df4eb69492c909fd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-234",
+    "page": 29,
+    "number": "52",
+    "questionId": "marxism-e998f0e264bf7c200eff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-235",
+    "page": 29,
+    "number": "53",
+    "questionId": "marxism-1c134127d64204ea63fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-236",
+    "page": 29,
+    "number": "54",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-237",
+    "page": 29,
+    "number": "55",
+    "questionId": "marxism-aec063e2573e24bd930b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-238",
+    "page": 29,
+    "number": "56",
+    "questionId": "marxism-b3b890a4aeb6c91eb1cf",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-239",
+    "page": 29,
+    "number": "57",
+    "questionId": "marxism-9c96a937b5728d9808f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-240",
+    "page": 30,
+    "number": "58",
+    "questionId": "marxism-fab06a87252e194b7e34",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-241",
+    "page": 30,
+    "number": "59",
+    "questionId": "marxism-5a57437382ed31d8bb8d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-242",
+    "page": 30,
+    "number": "60",
+    "questionId": "marxism-92885a4b8041055637ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-243",
+    "page": 30,
+    "number": "1",
+    "questionId": "marxism-b642a5e61d100105cbc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-244",
+    "page": 30,
+    "number": "2",
+    "questionId": "marxism-948836eda95c1ea5124c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-245",
+    "page": 30,
+    "number": "3",
+    "questionId": "marxism-927bf4e24ef881946c38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-246",
+    "page": 30,
+    "number": "4",
+    "questionId": "marxism-6376a0e99271402e9881",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-247",
+    "page": 30,
+    "number": "5",
+    "questionId": "marxism-be3418dab91241d8b9c8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-248",
+    "page": 30,
+    "number": "6",
+    "questionId": "marxism-081f6b6b8aadc2c007de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-249",
+    "page": 30,
+    "number": "7",
+    "questionId": "marxism-c6aa1569b34739c425fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-250",
+    "page": 30,
+    "number": "8",
+    "questionId": "marxism-984ce54742692f266734",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-251",
+    "page": 30,
+    "number": "9",
+    "questionId": "marxism-62f57cc4b3567c00d3a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-252",
+    "page": 30,
+    "number": "10",
+    "questionId": "marxism-a4b57525bbfbc76a298f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-253",
+    "page": 30,
+    "number": "11",
+    "questionId": "marxism-afcadcf7e9bc72f21702",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-254",
+    "page": 31,
+    "number": "12",
+    "questionId": "marxism-e2b904ebf1f4d86036f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-255",
+    "page": 31,
+    "number": "13",
+    "questionId": "marxism-baaf9277eaf2322d3462",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-256",
+    "page": 31,
+    "number": "14",
+    "questionId": "marxism-a1578e47352f0623d7c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-257",
+    "page": 31,
+    "number": "15",
+    "questionId": "marxism-1d5cc7acad2075ebf5e8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-258",
+    "page": 31,
+    "number": "16",
+    "questionId": "marxism-f4afa1bde4c1bdcb76ec",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-259",
+    "page": 31,
+    "number": "17",
+    "questionId": "marxism-eca113e496d7999c737d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-260",
+    "page": 31,
+    "number": "18",
+    "questionId": "marxism-3b53530ed1176a686623",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-261",
+    "page": 32,
+    "number": "19",
+    "questionId": "marxism-54b198145d5bf23bdfe0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-262",
+    "page": 32,
+    "number": "20",
+    "questionId": "marxism-basic-e6b42cfb3e7ee1d569e4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-263",
+    "page": 32,
+    "number": "21",
+    "questionId": "marxism-9ac92702d69f5bcc3e68",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-264",
+    "page": 32,
+    "number": "22",
+    "questionId": "marxism-a04f20a4a9476ead3b82",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-265",
+    "page": 32,
+    "number": "23",
+    "questionId": "marxism-f68a14741f15e8d2fb68",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-266",
+    "page": 32,
+    "number": "24",
+    "questionId": "marxism-21737e8da1d26b50a6e6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-267",
+    "page": 32,
+    "number": "25",
+    "questionId": "marxism-d972112b5c700e879531",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-268",
+    "page": 33,
+    "number": "26",
+    "questionId": "marxism-4661347ea7213b4d8a67",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-269",
+    "page": 33,
+    "number": "27",
+    "questionId": "marxism-c1f499c2fb6103d2d443",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-270",
+    "page": 33,
+    "number": "28",
+    "questionId": "marxism-513ea2e585a5bdd4f839",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-271",
+    "page": 33,
+    "number": "29",
+    "questionId": "marxism-82a04b40fe307e574c5c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-272",
+    "page": 33,
+    "number": "30",
+    "questionId": "marxism-fc5b471b480a7fe8e239",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-273",
+    "page": 33,
+    "number": "31",
+    "questionId": "marxism-33bce01428f829c1cdea",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-274",
+    "page": 33,
+    "number": "32",
+    "questionId": "marxism-4e8f02a3fcf160ec39dc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-275",
+    "page": 34,
+    "number": "33",
+    "questionId": "marxism-cf6879595185b994220d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-276",
+    "page": 34,
+    "number": "34",
+    "questionId": "marxism-a27c91d6e8cf607cd23a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-277",
+    "page": 34,
+    "number": "35",
+    "questionId": "marxism-6e29c7f74aa88e6812b1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-278",
+    "page": 34,
+    "number": "36",
+    "questionId": "marxism-78e0d4d450c355853125",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-279",
+    "page": 34,
+    "number": "37",
+    "questionId": "marxism-aa05cd10e12c641de149",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-280",
+    "page": 34,
+    "number": "38",
+    "questionId": "marxism-exe-1b3fb26865fb7f0fb11e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-281",
+    "page": 34,
+    "number": "39",
+    "questionId": "marxism-4a134623ce848a0c9c2d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-282",
+    "page": 35,
+    "number": "40",
+    "questionId": "marxism-ff60a92c3c22e7087c4d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-283",
+    "page": 35,
+    "number": "41",
+    "questionId": "marxism-e514cd39add343e4c9ad",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-284",
+    "page": 35,
+    "number": "42",
+    "questionId": "marxism-1f3c1f5367faa2254c80",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-285",
+    "page": 35,
+    "number": "43",
+    "questionId": "marxism-2129f9de7d462ffe8f47",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-286",
+    "page": 35,
+    "number": "44",
+    "questionId": "marxism-533b99e81c3c31bccd39",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-287",
+    "page": 35,
+    "number": "45",
+    "questionId": "marxism-2190bccfb5452995e2c4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-288",
+    "page": 35,
+    "number": "46",
+    "questionId": "marxism-7fd07b88f0fdb24101a0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-289",
+    "page": 35,
+    "number": "47",
+    "questionId": "marxism-6951db519ed72f4e84f0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-290",
+    "page": 36,
+    "number": "48",
+    "questionId": "marxism-1658b65e9a128784627a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-291",
+    "page": 36,
+    "number": "49",
+    "questionId": "marxism-b8d00d661ee642ac87d4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-292",
+    "page": 37,
+    "number": "50",
+    "questionId": "marxism-24a6542c8998e0a3d539",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-293",
+    "page": 37,
+    "number": "51",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-294",
+    "page": 37,
+    "number": "52",
+    "questionId": "marxism-db4f1982cfda2824caf1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-295",
+    "page": 37,
+    "number": "53",
+    "questionId": "marxism-38454fb2184213b91192",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-296",
+    "page": 37,
+    "number": "54",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-297",
+    "page": 37,
+    "number": "55",
+    "questionId": "marxism-4d09bad0353edde777a1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-298",
+    "page": 38,
+    "number": "57",
+    "questionId": "marxism-971ee39781ffd8c7dde7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-299",
+    "page": 38,
+    "number": "58",
+    "questionId": "marxism-e0546a3193a664e51e0c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-300",
+    "page": 38,
+    "number": "59",
+    "questionId": "marxism-9b3c76ef8e0679ad6619",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-301",
+    "page": 38,
+    "number": "60",
+    "questionId": "marxism-73ef7b5f64a0488d6ba1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-302",
+    "page": 38,
+    "number": "1",
+    "questionId": "marxism-194a08635d5ea4c47a8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-303",
+    "page": 38,
+    "number": "2",
+    "questionId": "marxism-948836eda95c1ea5124c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-304",
+    "page": 38,
+    "number": "3",
+    "questionId": "marxism-83a002ad75961a175538",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-305",
+    "page": 38,
+    "number": "4",
+    "questionId": "marxism-b4d77654cd5d1d161c93",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-306",
+    "page": 38,
+    "number": "5",
+    "questionId": "marxism-140c19818815d2068183",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-307",
+    "page": 38,
+    "number": "6",
+    "questionId": "marxism-e988d356f44f6417b06c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-308",
+    "page": 38,
+    "number": "7",
+    "questionId": "marxism-a866ec80c1d55e9b7f37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-309",
+    "page": 39,
+    "number": "8",
+    "questionId": "marxism-f8368e31d62240e62ad7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-310",
+    "page": 39,
+    "number": "9",
+    "questionId": "marxism-87d480605539df7af0ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-311",
+    "page": 39,
+    "number": "10",
+    "questionId": "marxism-be3418dab91241d8b9c8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-312",
+    "page": 39,
+    "number": "11",
+    "questionId": "marxism-5782020ee1019021a044",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-313",
+    "page": 39,
+    "number": "12",
+    "questionId": "marxism-a574f69a1cf09549649d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-314",
+    "page": 39,
+    "number": "13",
+    "questionId": "marxism-c67fea358fa1727c3bd6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-315",
+    "page": 39,
+    "number": "14",
+    "questionId": "marxism-c396230ef39a465a3422",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-316",
+    "page": 39,
+    "number": "15",
+    "questionId": "marxism-cf6879595185b994220d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-317",
+    "page": 39,
+    "number": "16",
+    "questionId": "marxism-6951db519ed72f4e84f0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-318",
+    "page": 40,
+    "number": "17",
+    "questionId": "marxism-b8d00d661ee642ac87d4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-319",
+    "page": 41,
+    "number": "20",
+    "questionId": "marxism-7f293669c38aae640afd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-320",
+    "page": 41,
+    "number": "21",
+    "questionId": "marxism-b5f67a6be4af3f71fff1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-321",
+    "page": 41,
+    "number": "22",
+    "questionId": "marxism-d7e5b8f0dfea0f885372",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-322",
+    "page": 41,
+    "number": "23",
+    "questionId": "marxism-4135c2dcd295f529e5de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-323",
+    "page": 41,
+    "number": "24",
+    "questionId": "marxism-blue-v2-0f34fca58f199efd2a6e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-324",
+    "page": 41,
+    "number": "25",
+    "questionId": "marxism-23-41-25-329",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-325",
+    "page": 42,
+    "number": "27",
+    "questionId": "marxism-baaf9277eaf2322d3462",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-326",
+    "page": 42,
+    "number": "28",
+    "questionId": "marxism-71ac9663de3953a05d10",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-327",
+    "page": 42,
+    "number": "29",
+    "questionId": "marxism-2190bccfb5452995e2c4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-328",
+    "page": 42,
+    "number": "30",
+    "questionId": "marxism-b19f9cf6501ac4f8d612",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-329",
+    "page": 42,
+    "number": "31",
+    "questionId": "marxism-e514cd39add343e4c9ad",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-330",
+    "page": 42,
+    "number": "32",
+    "questionId": "marxism-23-42-32-336",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-331",
+    "page": 43,
+    "number": "33",
+    "questionId": "marxism-997b1d825a9837aae428",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-332",
+    "page": 43,
+    "number": "35",
+    "questionId": "marxism-1e624c06ce315f07ad1a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-333",
+    "page": 43,
+    "number": "37",
+    "questionId": "marxism-37ccdcef407a897ac2fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-334",
+    "page": 43,
+    "number": "38",
+    "questionId": "marxism-4678ba44f18f11d80953",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-335",
+    "page": 43,
+    "number": "39",
+    "questionId": "marxism-basic-ac15838f21ebb792b2ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-336",
+    "page": 43,
+    "number": "40",
+    "questionId": "marxism-a8d629a8c16c0769e617",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-337",
+    "page": 44,
+    "number": "41",
+    "questionId": "marxism-a6f397c92a4d41ea53ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-338",
+    "page": 44,
+    "number": "42",
+    "questionId": "marxism-23-44-42-346",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-339",
+    "page": 45,
+    "number": "43",
+    "questionId": "marxism-bb789f2b8f1c46d7dffb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-340",
+    "page": 45,
+    "number": "44",
+    "questionId": "marxism-a27c91d6e8cf607cd23a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-341",
+    "page": 45,
+    "number": "45",
+    "questionId": "marxism-6953355578004f7eb5be",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-342",
+    "page": 45,
+    "number": "46",
+    "questionId": "marxism-bfa9f21e68d94cdda900",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-343",
+    "page": 45,
+    "number": "47",
+    "questionId": "marxism-71fcaaf8bdef8e4db2b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-344",
+    "page": 45,
+    "number": "48",
+    "questionId": "marxism-basic-6d9d94b372142b39b522",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-345",
+    "page": 45,
+    "number": "49",
+    "questionId": "marxism-f21233a1368c13d7639d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-346",
+    "page": 45,
+    "number": "50",
+    "questionId": "marxism-60c75b558e5a8c7381ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-347",
+    "page": 46,
+    "number": "51",
+    "questionId": "marxism-f18b8b022a477089fe4c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-348",
+    "page": 46,
+    "number": "52",
+    "questionId": "marxism-dcffb15b428f30113d0a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-349",
+    "page": 46,
+    "number": "54",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-350",
+    "page": 46,
+    "number": "55",
+    "questionId": "marxism-67ad665eb29d35d150b6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-351",
+    "page": 46,
+    "number": "56",
+    "questionId": "marxism-88e56d7487d6ff9f6db5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-352",
+    "page": 46,
+    "number": "57",
+    "questionId": "marxism-2862616305a9657ccb23",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-353",
+    "page": 47,
+    "number": "58",
+    "questionId": "marxism-bb9848b27af2c5d097f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-354",
+    "page": 47,
+    "number": "59",
+    "questionId": "marxism-24a12ac8571ecfd07a5a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-355",
+    "page": 47,
+    "number": "60",
+    "questionId": "marxism-e0546a3193a664e51e0c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-356",
+    "page": 47,
+    "number": "1",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-357",
+    "page": 47,
+    "number": "2",
+    "questionId": "marxism-6376a0e99271402e9881",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-358",
+    "page": 47,
+    "number": "3",
+    "questionId": "marxism-a866ec80c1d55e9b7f37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-359",
+    "page": 47,
+    "number": "4",
+    "questionId": "marxism-94d1c9089d9298d130b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-360",
+    "page": 47,
+    "number": "5",
+    "questionId": "marxism-324c61b1990a29d05944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-361",
+    "page": 47,
+    "number": "6",
+    "questionId": "marxism-c3241664877d0ae9434f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-362",
+    "page": 47,
+    "number": "7",
+    "questionId": "marxism-9f4dd6879d21df442c2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-363",
+    "page": 47,
+    "number": "8",
+    "questionId": "marxism-c6aa1569b34739c425fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-364",
+    "page": 47,
+    "number": "9",
+    "questionId": "marxism-b7aec52be3482872070b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-365",
+    "page": 47,
+    "number": "10",
+    "questionId": "marxism-631150f786d0495f599b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-366",
+    "page": 47,
+    "number": "11",
+    "questionId": "marxism-8b41cff191f0965620c3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-367",
+    "page": 48,
+    "number": "12",
+    "questionId": "marxism-2e9a78830f9a343ab428",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-368",
+    "page": 48,
+    "number": "13",
+    "questionId": "marxism-39745d3de9c6eee38dd3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-369",
+    "page": 48,
+    "number": "14",
+    "questionId": "marxism-a68e6b37b466ea873fdf",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-370",
+    "page": 48,
+    "number": "15",
+    "questionId": "marxism-2129f9de7d462ffe8f47",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-371",
+    "page": 48,
+    "number": "17",
+    "questionId": "marxism-8a524e6736c831e9ed7e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-372",
+    "page": 48,
+    "number": "18",
+    "questionId": "marxism-5782020ee1019021a044",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-373",
+    "page": 48,
+    "number": "19",
+    "questionId": "marxism-c51145db656a89d783f7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-374",
+    "page": 48,
+    "number": "20",
+    "questionId": "marxism-45d3550df019c798eaff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-375",
+    "page": 49,
+    "number": "21",
+    "questionId": "marxism-32edc109032f138cf30f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-376",
+    "page": 49,
+    "number": "22",
+    "questionId": "marxism-a76fa3bd30da1501e5be",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-377",
+    "page": 49,
+    "number": "23",
+    "questionId": "marxism-bf287612d45b9d3f7c2b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-378",
+    "page": 49,
+    "number": "24",
+    "questionId": "marxism-0d460e03f5cc81520cd0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-379",
+    "page": 50,
+    "number": "25",
+    "questionId": "marxism-b9b53712e1e2c659f6ac",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-380",
+    "page": 50,
+    "number": "26",
+    "questionId": "marxism-basic-ac15838f21ebb792b2ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-381",
+    "page": 50,
+    "number": "27",
+    "questionId": "marxism-4a134623ce848a0c9c2d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-382",
+    "page": 50,
+    "number": "28",
+    "questionId": "marxism-95fffb096e9df851111c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-383",
+    "page": 50,
+    "number": "29",
+    "questionId": "marxism-1e624c06ce315f07ad1a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-384",
+    "page": 50,
+    "number": "30",
+    "questionId": "marxism-c4ee2e9dc832b6f319af",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-385",
+    "page": 50,
+    "number": "31",
+    "questionId": "marxism-33ba37188d41ad5d115e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-386",
+    "page": 50,
+    "number": "32",
+    "questionId": "marxism-b5f67a6be4af3f71fff1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-387",
+    "page": 51,
+    "number": "33",
+    "questionId": "marxism-390f5272b97f2605d40a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-388",
+    "page": 51,
+    "number": "34",
+    "questionId": "marxism-a574f69a1cf09549649d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-389",
+    "page": 51,
+    "number": "35",
+    "questionId": "marxism-21737e8da1d26b50a6e6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-390",
+    "page": 51,
+    "number": "36",
+    "questionId": "marxism-e7be42045d572d566f7f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-391",
+    "page": 51,
+    "number": "37",
+    "questionId": "marxism-71fcaaf8bdef8e4db2b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-392",
+    "page": 51,
+    "number": "38",
+    "questionId": "marxism-7f4b04b39df84b28db6b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-393",
+    "page": 51,
+    "number": "39",
+    "questionId": "marxism-cf6879595185b994220d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-394",
+    "page": 52,
+    "number": "40",
+    "questionId": "marxism-e2b904ebf1f4d86036f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-395",
+    "page": 52,
+    "number": "41",
+    "questionId": "marxism-a1578e47352f0623d7c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-396",
+    "page": 52,
+    "number": "42",
+    "questionId": "marxism-eca113e496d7999c737d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-397",
+    "page": 52,
+    "number": "43",
+    "questionId": "marxism-38ade78ce090aeeac139",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-398",
+    "page": 52,
+    "number": "44",
+    "questionId": "marxism-a27c91d6e8cf607cd23a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-399",
+    "page": 52,
+    "number": "45",
+    "questionId": "marxism-82a04b40fe307e574c5c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-400",
+    "page": 52,
+    "number": "46",
+    "questionId": "marxism-513ea2e585a5bdd4f839",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-401",
+    "page": 53,
+    "number": "47",
+    "questionId": "marxism-ce5b58b1450cfb22a7d0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-402",
+    "page": 53,
+    "number": "48",
+    "questionId": "marxism-391018ac3eec63c2e969",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-403",
+    "page": 53,
+    "number": "49",
+    "questionId": "marxism-d1c81814c0be1a74dbe9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-404",
+    "page": 53,
+    "number": "50",
+    "questionId": "marxism-e48e268236d35ae1f6c0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-405",
+    "page": 53,
+    "number": "51",
+    "questionId": "marxism-6f7ed2de11bbb38eb3fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-406",
+    "page": 53,
+    "number": "52",
+    "questionId": "marxism-822127bace503f991e3a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-407",
+    "page": 53,
+    "number": "53",
+    "questionId": "marxism-b3b890a4aeb6c91eb1cf",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-408",
+    "page": 54,
+    "number": "54",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-409",
+    "page": 54,
+    "number": "55",
+    "questionId": "marxism-02707132ef9bc22434a5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-410",
+    "page": 54,
+    "number": "56",
+    "questionId": "marxism-db4f1982cfda2824caf1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-411",
+    "page": 54,
+    "number": "57",
+    "questionId": "marxism-a7b3d9f726459b63ef40",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-412",
+    "page": 54,
+    "number": "58",
+    "questionId": "marxism-a5b2d14daf25d5431ecc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-413",
+    "page": 54,
+    "number": "59",
+    "questionId": "marxism-fab06a87252e194b7e34",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-414",
+    "page": 54,
+    "number": "60",
+    "questionId": "marxism-2c77b0c52560f1795fc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-415",
+    "page": 55,
+    "number": "1",
+    "questionId": "marxism-194a08635d5ea4c47a8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-416",
+    "page": 55,
+    "number": "2",
+    "questionId": "marxism-87d480605539df7af0ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-417",
+    "page": 55,
+    "number": "3",
+    "questionId": "marxism-b516db850ea1269c844e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-418",
+    "page": 55,
+    "number": "4",
+    "questionId": "marxism-1b8ae935d5a4538b02f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-419",
+    "page": 55,
+    "number": "5",
+    "questionId": "marxism-f8368e31d62240e62ad7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-420",
+    "page": 55,
+    "number": "6",
+    "questionId": "marxism-631150f786d0495f599b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-421",
+    "page": 55,
+    "number": "7",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-422",
+    "page": 55,
+    "number": "8",
+    "questionId": "marxism-6376a0e99271402e9881",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-423",
+    "page": 55,
+    "number": "9",
+    "questionId": "marxism-7590e4c2b41b6daca46f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-424",
+    "page": 55,
+    "number": "10",
+    "questionId": "marxism-94d1c9089d9298d130b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-425",
+    "page": 55,
+    "number": "11",
+    "questionId": "marxism-0299e9206dee0b236e13",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-426",
+    "page": 55,
+    "number": "12",
+    "questionId": "marxism-1f3c1f5367faa2254c80",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-427",
+    "page": 55,
+    "number": "13",
+    "questionId": "marxism-533b99e81c3c31bccd39",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-428",
+    "page": 55,
+    "number": "14",
+    "questionId": "marxism-a574f69a1cf09549649d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-429",
+    "page": 56,
+    "number": "15",
+    "questionId": "marxism-2190bccfb5452995e2c4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-430",
+    "page": 56,
+    "number": "16",
+    "questionId": "marxism-6640bdb3ef8cc46335a9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-431",
+    "page": 56,
+    "number": "17",
+    "questionId": "marxism-f68a14741f15e8d2fb68",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-432",
+    "page": 56,
+    "number": "18",
+    "questionId": "marxism-1658b65e9a128784627a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-433",
+    "page": 56,
+    "number": "19",
+    "questionId": "marxism-4c672852f0cc04b474ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-434",
+    "page": 56,
+    "number": "20",
+    "questionId": "marxism-a186daacd19b3326fab3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-435",
+    "page": 56,
+    "number": "21",
+    "questionId": "marxism-b37307416e7c3ab71944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-436",
+    "page": 57,
+    "number": "22",
+    "questionId": "marxism-b5f67a6be4af3f71fff1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-437",
+    "page": 57,
+    "number": "23",
+    "questionId": "marxism-blue-v2-08bd5f46e0b92815d25b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-438",
+    "page": 57,
+    "number": "24",
+    "questionId": "marxism-f4f16fc6b2c9643c1da4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-439",
+    "page": 57,
+    "number": "25",
+    "questionId": "marxism-fba34f61d4aa2bbe4588",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-440",
+    "page": 57,
+    "number": "26",
+    "questionId": "marxism-143607c0da594fc5aeef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-441",
+    "page": 57,
+    "number": "27",
+    "questionId": "marxism-f21233a1368c13d7639d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-442",
+    "page": 57,
+    "number": "28",
+    "questionId": "marxism-cf6879595185b994220d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-443",
+    "page": 58,
+    "number": "29",
+    "questionId": "marxism-ce5b58b1450cfb22a7d0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-444",
+    "page": 58,
+    "number": "30",
+    "questionId": "marxism-a1578e47352f0623d7c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-445",
+    "page": 58,
+    "number": "31",
+    "questionId": "marxism-85faaf7e81c36d435a03",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-446",
+    "page": 59,
+    "number": "33",
+    "questionId": "marxism-d4b241a07a66a87831f4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-447",
+    "page": 59,
+    "number": "34",
+    "questionId": "marxism-e48e268236d35ae1f6c0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-448",
+    "page": 59,
+    "number": "35",
+    "questionId": "marxism-c1f499c2fb6103d2d443",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-449",
+    "page": 59,
+    "number": "36",
+    "questionId": "marxism-187eb6340ac4533e0830",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-450",
+    "page": 59,
+    "number": "37",
+    "questionId": "marxism-968f5d8624bbcb9e8b97",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-451",
+    "page": 59,
+    "number": "38",
+    "questionId": "marxism-997b1d825a9837aae428",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-452",
+    "page": 59,
+    "number": "39",
+    "questionId": "marxism-b19f9cf6501ac4f8d612",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-453",
+    "page": 60,
+    "number": "41",
+    "questionId": "marxism-bc29161563e7ec7cc612",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-454",
+    "page": 60,
+    "number": "42",
+    "questionId": "marxism-8edf99d9a2373558f6e2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-455",
+    "page": 60,
+    "number": "43",
+    "questionId": "marxism-b5be7bde8c72bcee099e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-456",
+    "page": 60,
+    "number": "44",
+    "questionId": "marxism-9aa88b2abcf151d77763",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-457",
+    "page": 60,
+    "number": "45",
+    "questionId": "marxism-de9dcff958e7ff211403",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-458",
+    "page": 60,
+    "number": "46",
+    "questionId": "marxism-9bd0c1fe9d49a6d00596",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-459",
+    "page": 60,
+    "number": "47",
+    "questionId": "marxism-d36a72eaec367bf54f85",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-460",
+    "page": 61,
+    "number": "49",
+    "questionId": "marxism-e6c4e89e79a3ac8a13a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-461",
+    "page": 61,
+    "number": "50",
+    "questionId": "marxism-4678ba44f18f11d80953",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-462",
+    "page": 61,
+    "number": "51",
+    "questionId": "marxism-cb96589c4ff95d6ddaa2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-463",
+    "page": 61,
+    "number": "52",
+    "questionId": "marxism-4d09bad0353edde777a1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-464",
+    "page": 61,
+    "number": "53",
+    "questionId": "marxism-124f42916c5859e045bc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-465",
+    "page": 62,
+    "number": "54",
+    "questionId": "marxism-f568193a5943ceb6d373",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-466",
+    "page": 62,
+    "number": "56",
+    "questionId": "marxism-9b3c76ef8e0679ad6619",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-467",
+    "page": 62,
+    "number": "57",
+    "questionId": "marxism-67ad665eb29d35d150b6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-468",
+    "page": 62,
+    "number": "58",
+    "questionId": "marxism-72d714928815ae910a71",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-469",
+    "page": 62,
+    "number": "59",
+    "questionId": "marxism-24a12ac8571ecfd07a5a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-470",
+    "page": 62,
+    "number": "60",
+    "questionId": "marxism-f744f7adbcfd5335557b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-471",
+    "page": 63,
+    "number": "1",
+    "questionId": "marxism-43bd9f25d5a6508a338f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-472",
+    "page": 63,
+    "number": "2",
+    "questionId": "marxism-91999eec3ae95a1a6f7b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-473",
+    "page": 63,
+    "number": "3",
+    "questionId": "marxism-c6aa1569b34739c425fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-474",
+    "page": 63,
+    "number": "4",
+    "questionId": "marxism-da5ef5192dd2b80708f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-475",
+    "page": 63,
+    "number": "5",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-476",
+    "page": 63,
+    "number": "6",
+    "questionId": "marxism-631150f786d0495f599b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-477",
+    "page": 63,
+    "number": "7",
+    "questionId": "marxism-324c61b1990a29d05944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-478",
+    "page": 63,
+    "number": "8",
+    "questionId": "marxism-194a08635d5ea4c47a8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-479",
+    "page": 64,
+    "number": "9",
+    "questionId": "marxism-b744b6b08107763b221e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-480",
+    "page": 64,
+    "number": "10",
+    "questionId": "marxism-b9bc60cbf46f94c51487",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-481",
+    "page": 64,
+    "number": "11",
+    "questionId": "marxism-de9dcff958e7ff211403",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-482",
+    "page": 64,
+    "number": "12",
+    "questionId": "marxism-a1578e47352f0623d7c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-483",
+    "page": 64,
+    "number": "13",
+    "questionId": "marxism-4e8f02a3fcf160ec39dc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-484",
+    "page": 64,
+    "number": "14",
+    "questionId": "marxism-4678ba44f18f11d80953",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-485",
+    "page": 64,
+    "number": "15",
+    "questionId": "marxism-69e99861c673fbd199ea",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-486",
+    "page": 64,
+    "number": "16",
+    "questionId": "marxism-bc29161563e7ec7cc612",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-487",
+    "page": 64,
+    "number": "17",
+    "questionId": "marxism-31620318b06d2b0c8a7c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-488",
+    "page": 65,
+    "number": "18",
+    "questionId": "marxism-1658b65e9a128784627a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-489",
+    "page": 65,
+    "number": "19",
+    "questionId": "marxism-0f21f68955dd5174dd5b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-490",
+    "page": 65,
+    "number": "20",
+    "questionId": "marxism-c635ef8fa505dd9088cd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-491",
+    "page": 65,
+    "number": "21",
+    "questionId": "marxism-3ee972f1913ade6ecca4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-492",
+    "page": 65,
+    "number": "22",
+    "questionId": "marxism-a27c91d6e8cf607cd23a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-493",
+    "page": 65,
+    "number": "23",
+    "questionId": "marxism-6fbe1e2a3e53f2f32299",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-494",
+    "page": 65,
+    "number": "24",
+    "questionId": "marxism-29aff03d24ddf8c5ea06",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-495",
+    "page": 66,
+    "number": "25",
+    "questionId": "marxism-f4f16fc6b2c9643c1da4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-496",
+    "page": 66,
+    "number": "26",
+    "questionId": "marxism-2190bccfb5452995e2c4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-497",
+    "page": 66,
+    "number": "27",
+    "questionId": "marxism-24a6542c8998e0a3d539",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-498",
+    "page": 66,
+    "number": "28",
+    "questionId": "marxism-f40dbd5e9072e46dd445",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-499",
+    "page": 66,
+    "number": "29",
+    "questionId": "marxism-5633ab546f515ef63c28",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-500",
+    "page": 66,
+    "number": "30",
+    "questionId": "marxism-85faaf7e81c36d435a03",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-501",
+    "page": 66,
+    "number": "31",
+    "questionId": "marxism-5782020ee1019021a044",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-502",
+    "page": 66,
+    "number": "32",
+    "questionId": "marxism-0cf8a49ff9cfa9451d93",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-503",
+    "page": 68,
+    "number": "34",
+    "questionId": "marxism-blue-v2-fa143170b8838022c0a2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-504",
+    "page": 68,
+    "number": "35",
+    "questionId": "marxism-38c2a9213c7397182b1d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-505",
+    "page": 68,
+    "number": "36",
+    "questionId": "marxism-blue-v2-08bd5f46e0b92815d25b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-506",
+    "page": 68,
+    "number": "37",
+    "questionId": "marxism-395a714fe25801fab5fa",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-507",
+    "page": 68,
+    "number": "38",
+    "questionId": "marxism-bf85dcb8eab0468c4f4e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-508",
+    "page": 68,
+    "number": "39",
+    "questionId": "marxism-2389a8339740b0734ee7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-509",
+    "page": 68,
+    "number": "40",
+    "questionId": "marxism-968f5d8624bbcb9e8b97",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-510",
+    "page": 69,
+    "number": "41",
+    "questionId": "marxism-056c6eb01aed98399185",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-511",
+    "page": 69,
+    "number": "42",
+    "questionId": "marxism-894df03dd0b96ca82384",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-512",
+    "page": 69,
+    "number": "43",
+    "questionId": "marxism-705cdc30796456d4dcdd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-513",
+    "page": 69,
+    "number": "44",
+    "questionId": "marxism-c974f2021d7205862ddd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-514",
+    "page": 69,
+    "number": "45",
+    "questionId": "marxism-4135c2dcd295f529e5de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-515",
+    "page": 69,
+    "number": "46",
+    "questionId": "marxism-baaf9277eaf2322d3462",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-516",
+    "page": 69,
+    "number": "47",
+    "questionId": "marxism-c396230ef39a465a3422",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-517",
+    "page": 70,
+    "number": "48",
+    "questionId": "marxism-6e29c7f74aa88e6812b1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-518",
+    "page": 70,
+    "number": "50",
+    "questionId": "marxism-3b53530ed1176a686623",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-519",
+    "page": 70,
+    "number": "51",
+    "questionId": "marxism-4a0ec86097c6e5597444",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-520",
+    "page": 70,
+    "number": "52",
+    "questionId": "marxism-124f42916c5859e045bc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-521",
+    "page": 70,
+    "number": "53",
+    "questionId": "marxism-88e56d7487d6ff9f6db5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-522",
+    "page": 70,
+    "number": "54",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-523",
+    "page": 71,
+    "number": "55",
+    "questionId": "marxism-5a57437382ed31d8bb8d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-524",
+    "page": 71,
+    "number": "56",
+    "questionId": "marxism-f3516e26d8aa5294f99f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-525",
+    "page": 71,
+    "number": "57",
+    "questionId": "marxism-8ce2363fc820dd269679",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-526",
+    "page": 71,
+    "number": "58",
+    "questionId": "marxism-4533a3738b8b4a4b49b5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-527",
+    "page": 71,
+    "number": "59",
+    "questionId": "marxism-24a12ac8571ecfd07a5a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-528",
+    "page": 71,
+    "number": "60",
+    "questionId": "marxism-fa9bfe506df5d1f0100e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-529",
+    "page": 72,
+    "number": "1",
+    "questionId": "marxism-0baf062e21ad9e414085",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-530",
+    "page": 72,
+    "number": "2",
+    "questionId": "marxism-b642a5e61d100105cbc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-531",
+    "page": 72,
+    "number": "3",
+    "questionId": "marxism-a866ec80c1d55e9b7f37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-532",
+    "page": 72,
+    "number": "4",
+    "questionId": "marxism-9f4dd6879d21df442c2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-533",
+    "page": 72,
+    "number": "5",
+    "questionId": "marxism-blue-v2-08bd5f46e0b92815d25b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-534",
+    "page": 72,
+    "number": "7",
+    "questionId": "marxism-8951d94a009e91b3e3fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-535",
+    "page": 72,
+    "number": "8",
+    "questionId": "marxism-69e99861c673fbd199ea",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-536",
+    "page": 72,
+    "number": "9",
+    "questionId": "marxism-3b53530ed1176a686623",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-537",
+    "page": 72,
+    "number": "10",
+    "questionId": "marxism-c48686145696bc8705d4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-538",
+    "page": 73,
+    "number": "11",
+    "questionId": "marxism-de9dcff958e7ff211403",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-539",
+    "page": 73,
+    "number": "12",
+    "questionId": "marxism-997b1d825a9837aae428",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-540",
+    "page": 73,
+    "number": "13",
+    "questionId": "marxism-0f21f68955dd5174dd5b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-541",
+    "page": 73,
+    "number": "14",
+    "questionId": "marxism-basic-e6b42cfb3e7ee1d569e4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-542",
+    "page": 73,
+    "number": "15",
+    "questionId": "marxism-dfc3e8a47b108e23b26d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-543",
+    "page": 73,
+    "number": "16",
+    "questionId": "marxism-9c96a937b5728d9808f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-544",
+    "page": 73,
+    "number": "17",
+    "questionId": "marxism-8ce2363fc820dd269679",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-545",
+    "page": 74,
+    "number": "18",
+    "questionId": "marxism-4a0ec86097c6e5597444",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-546",
+    "page": 74,
+    "number": "19",
+    "questionId": "marxism-c07fc10866eeb88137ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-547",
+    "page": 74,
+    "number": "20",
+    "questionId": "marxism-b09ddbd081c52c19c909",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-548",
+    "page": 74,
+    "number": "22",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-549",
+    "page": 74,
+    "number": "23",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-550",
+    "page": 74,
+    "number": "1",
+    "questionId": "marxism-b642a5e61d100105cbc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-551",
+    "page": 75,
+    "number": "2",
+    "questionId": "marxism-a866ec80c1d55e9b7f37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-552",
+    "page": 75,
+    "number": "3",
+    "questionId": "marxism-9f4dd6879d21df442c2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-553",
+    "page": 75,
+    "number": "4",
+    "questionId": "marxism-0baf062e21ad9e414085",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-554",
+    "page": 75,
+    "number": "5",
+    "questionId": "marxism-f4f16fc6b2c9643c1da4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-555",
+    "page": 75,
+    "number": "6",
+    "questionId": "marxism-239653cc9cd623b9093a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-556",
+    "page": 75,
+    "number": "7",
+    "questionId": "marxism-69e99861c673fbd199ea",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-557",
+    "page": 75,
+    "number": "8",
+    "questionId": "marxism-blue-v2-0f34fca58f199efd2a6e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-558",
+    "page": 75,
+    "number": "9",
+    "questionId": "marxism-3b53530ed1176a686623",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-559",
+    "page": 75,
+    "number": "10",
+    "questionId": "marxism-e6c4e89e79a3ac8a13a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-560",
+    "page": 76,
+    "number": "11",
+    "questionId": "marxism-4661347ea7213b4d8a67",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-561",
+    "page": 76,
+    "number": "12",
+    "questionId": "marxism-blue-v2-d500205e94188e6ada38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-562",
+    "page": 76,
+    "number": "13",
+    "questionId": "marxism-8951d94a009e91b3e3fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-563",
+    "page": 76,
+    "number": "14",
+    "questionId": "marxism-4554db02dbcc233b86b8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-564",
+    "page": 76,
+    "number": "15",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-565",
+    "page": 77,
+    "number": "16",
+    "questionId": "marxism-9c96a937b5728d9808f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-566",
+    "page": 77,
+    "number": "17",
+    "questionId": "marxism-c07fc10866eeb88137ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-567",
+    "page": 77,
+    "number": "18",
+    "questionId": "marxism-dfc3e8a47b108e23b26d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-568",
+    "page": 77,
+    "number": "19",
+    "questionId": "marxism-4a0ec86097c6e5597444",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-569",
+    "page": 77,
+    "number": "20",
+    "questionId": "marxism-8ce2363fc820dd269679",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-570",
+    "page": 77,
+    "number": "21",
+    "questionId": "marxism-b09ddbd081c52c19c909",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-571",
+    "page": 77,
+    "number": "22",
+    "questionId": "marxism-4a35428e0740698fd9db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-572",
+    "page": 78,
+    "number": "23",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-573",
+    "page": 78,
+    "number": "1",
+    "questionId": "marxism-b642a5e61d100105cbc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-574",
+    "page": 78,
+    "number": "2",
+    "questionId": "marxism-a866ec80c1d55e9b7f37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-575",
+    "page": 78,
+    "number": "3",
+    "questionId": "marxism-9f4dd6879d21df442c2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-576",
+    "page": 78,
+    "number": "4",
+    "questionId": "marxism-0baf062e21ad9e414085",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-577",
+    "page": 78,
+    "number": "5",
+    "questionId": "marxism-f4f16fc6b2c9643c1da4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-578",
+    "page": 78,
+    "number": "6",
+    "questionId": "marxism-997b1d825a9837aae428",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-579",
+    "page": 78,
+    "number": "7",
+    "questionId": "marxism-0f21f68955dd5174dd5b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-580",
+    "page": 78,
+    "number": "8",
+    "questionId": "marxism-e6c4e89e79a3ac8a13a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-581",
+    "page": 78,
+    "number": "9",
+    "questionId": "marxism-4554db02dbcc233b86b8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-582",
+    "page": 79,
+    "number": "10",
+    "questionId": "marxism-4661347ea7213b4d8a67",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-583",
+    "page": 79,
+    "number": "11",
+    "questionId": "marxism-b5f67a6be4af3f71fff1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-584",
+    "page": 79,
+    "number": "12",
+    "questionId": "marxism-blue-v2-d500205e94188e6ada38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-585",
+    "page": 79,
+    "number": "13",
+    "questionId": "marxism-239653cc9cd623b9093a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-586",
+    "page": 79,
+    "number": "14",
+    "questionId": "marxism-c48686145696bc8705d4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-587",
+    "page": 79,
+    "number": "15",
+    "questionId": "marxism-c07fc10866eeb88137ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-588",
+    "page": 79,
+    "number": "16",
+    "questionId": "marxism-4a0ec86097c6e5597444",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-589",
+    "page": 79,
+    "number": "17",
+    "questionId": "marxism-b09ddbd081c52c19c909",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-590",
+    "page": 80,
+    "number": "18",
+    "questionId": "marxism-4a35428e0740698fd9db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-591",
+    "page": 80,
+    "number": "19",
+    "questionId": "marxism-9c96a937b5728d9808f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-592",
+    "page": 80,
+    "number": "20",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-593",
+    "page": 80,
+    "number": "21",
+    "questionId": "marxism-dfc3e8a47b108e23b26d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-594",
+    "page": 80,
+    "number": "22",
+    "questionId": "marxism-8ce2363fc820dd269679",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-595",
+    "page": 80,
+    "number": "23",
+    "questionId": "marxism-6156c25fcc8c3e4be94c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-596",
+    "page": 80,
+    "number": "1",
+    "questionId": "marxism-6376a0e99271402e9881",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-597",
+    "page": 81,
+    "number": "2",
+    "questionId": "marxism-be3418dab91241d8b9c8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-598",
+    "page": 81,
+    "number": "3",
+    "questionId": "marxism-948836eda95c1ea5124c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-599",
+    "page": 81,
+    "number": "4",
+    "questionId": "marxism-6ea584daeeadf7e3d7cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-600",
+    "page": 81,
+    "number": "5",
+    "questionId": "marxism-4ac88ab24a913f991cd3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-601",
+    "page": 81,
+    "number": "6",
+    "questionId": "marxism-83a002ad75961a175538",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-602",
+    "page": 81,
+    "number": "7",
+    "questionId": "marxism-62f57cc4b3567c00d3a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-603",
+    "page": 81,
+    "number": "8",
+    "questionId": "marxism-b9bc60cbf46f94c51487",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-604",
+    "page": 81,
+    "number": "9",
+    "questionId": "marxism-c3241664877d0ae9434f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-605",
+    "page": 81,
+    "number": "10",
+    "questionId": "marxism-1b8ae935d5a4538b02f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-606",
+    "page": 81,
+    "number": "11",
+    "questionId": "marxism-2190bccfb5452995e2c4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-607",
+    "page": 81,
+    "number": "12",
+    "questionId": "marxism-69d04e533bda06871db8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-608",
+    "page": 81,
+    "number": "13",
+    "questionId": "marxism-c974f2021d7205862ddd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-609",
+    "page": 81,
+    "number": "14",
+    "questionId": "marxism-23adb52574a814b7bdef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-610",
+    "page": 81,
+    "number": "15",
+    "questionId": "marxism-a04f20a4a9476ead3b82",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-611",
+    "page": 82,
+    "number": "16",
+    "questionId": "marxism-71ac9663de3953a05d10",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-612",
+    "page": 82,
+    "number": "17",
+    "questionId": "marxism-7269c647cb42b6c96834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-613",
+    "page": 82,
+    "number": "18",
+    "questionId": "marxism-cf6879595185b994220d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-614",
+    "page": 82,
+    "number": "19",
+    "questionId": "marxism-bc29161563e7ec7cc612",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-615",
+    "page": 82,
+    "number": "20",
+    "questionId": "marxism-418fb97ef7deba33c5a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-616",
+    "page": 82,
+    "number": "21",
+    "questionId": "marxism-971ee39781ffd8c7dde7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-617",
+    "page": 82,
+    "number": "22",
+    "questionId": "marxism-88e56d7487d6ff9f6db5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-618",
+    "page": 83,
+    "number": "23",
+    "questionId": "marxism-a7b3d9f726459b63ef40",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-619",
+    "page": 83,
+    "number": "24",
+    "questionId": "marxism-ef8618d6211529ecdc34",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-620",
+    "page": 83,
+    "number": "25",
+    "questionId": "marxism-4d09bad0353edde777a1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-621",
+    "page": 83,
+    "number": "26",
+    "questionId": "marxism-cfb0054dff802d5b6167",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-622",
+    "page": 83,
+    "number": "27",
+    "questionId": "marxism-22d96c5931a33883755d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-623",
+    "page": 83,
+    "number": "28",
+    "questionId": "marxism-6ea5dfe93430563c2fe6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-624",
+    "page": 83,
+    "number": "29",
+    "questionId": "marxism-124f42916c5859e045bc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-625",
+    "page": 84,
+    "number": "30",
+    "questionId": "marxism-38454fb2184213b91192",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-626",
+    "page": 84,
+    "number": "1",
+    "questionId": "marxism-43bd9f25d5a6508a338f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-627",
+    "page": 84,
+    "number": "2",
+    "questionId": "marxism-cbee24ba5ea78df6e442",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-628",
+    "page": 84,
+    "number": "3",
+    "questionId": "marxism-33639a3c330dc22a6900",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-629",
+    "page": 84,
+    "number": "4",
+    "questionId": "marxism-a76251adc8fd2d192e35",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-630",
+    "page": 84,
+    "number": "5",
+    "questionId": "marxism-b744b6b08107763b221e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-631",
+    "page": 84,
+    "number": "6",
+    "questionId": "marxism-17c5b21ed550ba2dc834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-632",
+    "page": 84,
+    "number": "7",
+    "questionId": "marxism-d0cb9f76f7764a2e07f7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-633",
+    "page": 84,
+    "number": "8",
+    "questionId": "marxism-081f6b6b8aadc2c007de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-634",
+    "page": 84,
+    "number": "9",
+    "questionId": "marxism-87d480605539df7af0ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-635",
+    "page": 84,
+    "number": "10",
+    "questionId": "marxism-7727a7c1dcc47285443a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-636",
+    "page": 84,
+    "number": "11",
+    "questionId": "marxism-4f13eed9a4afb3ab76bb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-637",
+    "page": 84,
+    "number": "12",
+    "questionId": "marxism-basic-6d9d94b372142b39b522",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-638",
+    "page": 84,
+    "number": "13",
+    "questionId": "marxism-fba34f61d4aa2bbe4588",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-639",
+    "page": 85,
+    "number": "14",
+    "questionId": "marxism-22a399d37e4a2aa2224e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-640",
+    "page": 85,
+    "number": "15",
+    "questionId": "marxism-701738a396cd6ebad1f3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-641",
+    "page": 85,
+    "number": "16",
+    "questionId": "marxism-9b12be32568e907e6fce",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-642",
+    "page": 85,
+    "number": "17",
+    "questionId": "marxism-2fb9beff9c91e012bfba",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-643",
+    "page": 85,
+    "number": "18",
+    "questionId": "marxism-391018ac3eec63c2e969",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-644",
+    "page": 85,
+    "number": "19",
+    "questionId": "marxism-829b5a5c8a79e5c7218f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-645",
+    "page": 85,
+    "number": "20",
+    "questionId": "marxism-51f3da9f392a4e69e3c1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-646",
+    "page": 85,
+    "number": "21",
+    "questionId": "marxism-92885a4b8041055637ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-647",
+    "page": 86,
+    "number": "22",
+    "questionId": "marxism-e998f0e264bf7c200eff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-648",
+    "page": 86,
+    "number": "23",
+    "questionId": "marxism-fab06a87252e194b7e34",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-649",
+    "page": 86,
+    "number": "24",
+    "questionId": "marxism-f18b8b022a477089fe4c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-650",
+    "page": 86,
+    "number": "25",
+    "questionId": "marxism-dcffb15b428f30113d0a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-651",
+    "page": 86,
+    "number": "26",
+    "questionId": "marxism-733ea8d5c82a4c7b7d61",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-652",
+    "page": 86,
+    "number": "27",
+    "questionId": "marxism-ab723a770ada129c0ee3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-653",
+    "page": 86,
+    "number": "28",
+    "questionId": "marxism-984aaa51ca436ec47ddd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-654",
+    "page": 87,
+    "number": "29",
+    "questionId": "marxism-2c77b0c52560f1795fc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-655",
+    "page": 87,
+    "number": "30",
+    "questionId": "marxism-basic-19ec791e6a32f89e9cf9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-656",
+    "page": 87,
+    "number": "1",
+    "questionId": "marxism-6a93694ab2a5323d8a1c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-657",
+    "page": 87,
+    "number": "2",
+    "questionId": "marxism-194a08635d5ea4c47a8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-658",
+    "page": 87,
+    "number": "3",
+    "questionId": "marxism-da5ef5192dd2b80708f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-659",
+    "page": 87,
+    "number": "4",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-660",
+    "page": 87,
+    "number": "5",
+    "questionId": "marxism-ea4c5e381576b245c7e0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-661",
+    "page": 87,
+    "number": "6",
+    "questionId": "marxism-78ff787ec5f0c85db8e9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-662",
+    "page": 87,
+    "number": "7",
+    "questionId": "marxism-871f8ab080596591b920",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-663",
+    "page": 87,
+    "number": "8",
+    "questionId": "marxism-b2d05fab1035b238e9f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-664",
+    "page": 87,
+    "number": "9",
+    "questionId": "marxism-f8368e31d62240e62ad7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-665",
+    "page": 87,
+    "number": "10",
+    "questionId": "marxism-b37307416e7c3ab71944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-666",
+    "page": 87,
+    "number": "11",
+    "questionId": "marxism-4c672852f0cc04b474ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-667",
+    "page": 87,
+    "number": "12",
+    "questionId": "marxism-d4b241a07a66a87831f4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-668",
+    "page": 88,
+    "number": "13",
+    "questionId": "marxism-33ec09d0048aff53c959",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-669",
+    "page": 88,
+    "number": "14",
+    "questionId": "marxism-82a04b40fe307e574c5c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-670",
+    "page": 88,
+    "number": "15",
+    "questionId": "marxism-5633ab546f515ef63c28",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-671",
+    "page": 88,
+    "number": "16",
+    "questionId": "marxism-be29f44ac3eea7b90f11",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-672",
+    "page": 88,
+    "number": "17",
+    "questionId": "marxism-316a15c2547b1bd60ce4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-673",
+    "page": 88,
+    "number": "18",
+    "questionId": "marxism-90bbca7d189aa4b4c0de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-674",
+    "page": 88,
+    "number": "19",
+    "questionId": "marxism-af19fccf25951a51ebdc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-675",
+    "page": 88,
+    "number": "20",
+    "questionId": "marxism-9b3c76ef8e0679ad6619",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-676",
+    "page": 89,
+    "number": "21",
+    "questionId": "marxism-a91891ab916f7f0dba75",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-677",
+    "page": 89,
+    "number": "22",
+    "questionId": "marxism-bb9848b27af2c5d097f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-678",
+    "page": 89,
+    "number": "23",
+    "questionId": "marxism-fa9bfe506df5d1f0100e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-679",
+    "page": 89,
+    "number": "24",
+    "questionId": "marxism-72d714928815ae910a71",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-680",
+    "page": 89,
+    "number": "25",
+    "questionId": "marxism-28b24bdc50b3ad42e89c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-681",
+    "page": 89,
+    "number": "26",
+    "questionId": "marxism-0abf330f323f9965dbc0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-682",
+    "page": 89,
+    "number": "27",
+    "questionId": "marxism-f568193a5943ceb6d373",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-683",
+    "page": 90,
+    "number": "28",
+    "questionId": "marxism-cc2b7b0cb226aca2b659",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-684",
+    "page": 90,
+    "number": "29",
+    "questionId": "marxism-41c9af5d04c3962750b9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-685",
+    "page": 90,
+    "number": "1",
+    "questionId": "marxism-871f8ab080596591b920",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-686",
+    "page": 90,
+    "number": "2",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-687",
+    "page": 90,
+    "number": "3",
+    "questionId": "marxism-6a93694ab2a5323d8a1c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-688",
+    "page": 90,
+    "number": "4",
+    "questionId": "marxism-78ff787ec5f0c85db8e9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-689",
+    "page": 90,
+    "number": "5",
+    "questionId": "marxism-194a08635d5ea4c47a8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-690",
+    "page": 90,
+    "number": "6",
+    "questionId": "marxism-ea4c5e381576b245c7e0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-691",
+    "page": 90,
+    "number": "7",
+    "questionId": "marxism-da5ef5192dd2b80708f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-692",
+    "page": 90,
+    "number": "8",
+    "questionId": "marxism-f8368e31d62240e62ad7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-693",
+    "page": 90,
+    "number": "9",
+    "questionId": "marxism-b2d05fab1035b238e9f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-694",
+    "page": 90,
+    "number": "10",
+    "questionId": "marxism-0299e9206dee0b236e13",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-695",
+    "page": 90,
+    "number": "11",
+    "questionId": "marxism-bb789f2b8f1c46d7dffb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-696",
+    "page": 90,
+    "number": "12",
+    "questionId": "marxism-4947adb6f77eaca2ec42",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-697",
+    "page": 91,
+    "number": "13",
+    "questionId": "marxism-d7e5b8f0dfea0f885372",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-698",
+    "page": 91,
+    "number": "14",
+    "questionId": "marxism-3fa94fb6856527a077b1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-699",
+    "page": 91,
+    "number": "15",
+    "questionId": "marxism-c1f499c2fb6103d2d443",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-700",
+    "page": 91,
+    "number": "16",
+    "questionId": "marxism-127c72f4a37bde2f4bce",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-701",
+    "page": 91,
+    "number": "17",
+    "questionId": "marxism-9bd0c1fe9d49a6d00596",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-702",
+    "page": 91,
+    "number": "18",
+    "questionId": "marxism-eb8bb084954d1dd31d1c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-703",
+    "page": 91,
+    "number": "19",
+    "questionId": "marxism-24a6542c8998e0a3d539",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-704",
+    "page": 91,
+    "number": "20",
+    "questionId": "marxism-0fc7df4eb69492c909fd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-705",
+    "page": 92,
+    "number": "21",
+    "questionId": "marxism-9b3c76ef8e0679ad6619",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-706",
+    "page": 92,
+    "number": "22",
+    "questionId": "marxism-bb9848b27af2c5d097f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-707",
+    "page": 92,
+    "number": "23",
+    "questionId": "marxism-fa9bfe506df5d1f0100e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-708",
+    "page": 92,
+    "number": "24",
+    "questionId": "marxism-a91891ab916f7f0dba75",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-709",
+    "page": 92,
+    "number": "25",
+    "questionId": "marxism-0abf330f323f9965dbc0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-710",
+    "page": 92,
+    "number": "26",
+    "questionId": "marxism-24a12ac8571ecfd07a5a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-711",
+    "page": 92,
+    "number": "27",
+    "questionId": "marxism-2db64da87ac639ded278",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-712",
+    "page": 93,
+    "number": "28",
+    "questionId": "marxism-28b24bdc50b3ad42e89c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-713",
+    "page": 93,
+    "number": "29",
+    "questionId": "marxism-41c9af5d04c3962750b9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-714",
+    "page": 93,
+    "number": "1",
+    "questionId": "marxism-b516db850ea1269c844e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-715",
+    "page": 93,
+    "number": "2",
+    "questionId": "marxism-927bf4e24ef881946c38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-716",
+    "page": 93,
+    "number": "3",
+    "questionId": "marxism-e988d356f44f6417b06c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-717",
+    "page": 93,
+    "number": "4",
+    "questionId": "marxism-94d1c9089d9298d130b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-718",
+    "page": 93,
+    "number": "5",
+    "questionId": "marxism-bff70f986af78704cdec",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-719",
+    "page": 93,
+    "number": "6",
+    "questionId": "marxism-334f3f79b3ad5ba26825",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-720",
+    "page": 93,
+    "number": "7",
+    "questionId": "marxism-b4d77654cd5d1d161c93",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-721",
+    "page": 93,
+    "number": "8",
+    "questionId": "marxism-7590e4c2b41b6daca46f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-722",
+    "page": 93,
+    "number": "9",
+    "questionId": "marxism-5ba0f726539b433839f9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-723",
+    "page": 93,
+    "number": "10",
+    "questionId": "marxism-140c19818815d2068183",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-724",
+    "page": 93,
+    "number": "11",
+    "questionId": "marxism-3f899d4b90f07a31c22e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-725",
+    "page": 93,
+    "number": "12",
+    "questionId": "marxism-basic-e24d368983733ae2502d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-726",
+    "page": 93,
+    "number": "13",
+    "questionId": "marxism-3aba037b97f923a3a38d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-727",
+    "page": 94,
+    "number": "14",
+    "questionId": "marxism-1eb95876f42afcb6503e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-728",
+    "page": 94,
+    "number": "15",
+    "questionId": "marxism-7d6e17534532b2c08992",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-729",
+    "page": 94,
+    "number": "16",
+    "questionId": "marxism-d924cae1d83452214716",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-730",
+    "page": 94,
+    "number": "17",
+    "questionId": "marxism-0685e50d3483f20923fa",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-731",
+    "page": 94,
+    "number": "18",
+    "questionId": "marxism-d972112b5c700e879531",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-732",
+    "page": 94,
+    "number": "19",
+    "questionId": "marxism-34f66331f2469fd8f005",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-733",
+    "page": 94,
+    "number": "20",
+    "questionId": "marxism-ed04fd8b8eaebd23c9a6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-734",
+    "page": 94,
+    "number": "21",
+    "questionId": "marxism-a086ff2bdb560c04b97c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-735",
+    "page": 95,
+    "number": "22",
+    "questionId": "marxism-b5da843e6fbceac60fd2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-736",
+    "page": 95,
+    "number": "23",
+    "questionId": "marxism-4533a3738b8b4a4b49b5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-737",
+    "page": 95,
+    "number": "24",
+    "questionId": "marxism-6565f52b369a1d2bc38d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-738",
+    "page": 95,
+    "number": "25",
+    "questionId": "marxism-945acbfe7a6f12e05059",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-739",
+    "page": 95,
+    "number": "26",
+    "questionId": "marxism-02707132ef9bc22434a5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-740",
+    "page": 95,
+    "number": "27",
+    "questionId": "marxism-59392e7b0affadd58147",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-741",
+    "page": 95,
+    "number": "28",
+    "questionId": "marxism-f8eb226913c41b98576b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-742",
+    "page": 95,
+    "number": "29",
+    "questionId": "marxism-59dff145c00bba260cc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-743",
+    "page": 96,
+    "number": "30",
+    "questionId": "marxism-aec063e2573e24bd930b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-744",
+    "page": 96,
+    "number": "1",
+    "questionId": "marxism-1a1e8ab92f3ceab44d33",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-745",
+    "page": 96,
+    "number": "2",
+    "questionId": "marxism-b55f1734cde56258052c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-746",
+    "page": 96,
+    "number": "3",
+    "questionId": "marxism-a4b57525bbfbc76a298f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-747",
+    "page": 96,
+    "number": "4",
+    "questionId": "marxism-a65597e9ad92d25a85ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-748",
+    "page": 96,
+    "number": "5",
+    "questionId": "marxism-f40dbd5e9072e46dd445",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-749",
+    "page": 96,
+    "number": "6",
+    "questionId": "marxism-bf287612d45b9d3f7c2b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-750",
+    "page": 96,
+    "number": "7",
+    "questionId": "marxism-1e624c06ce315f07ad1a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-751",
+    "page": 96,
+    "number": "8",
+    "questionId": "marxism-8b41cff191f0965620c3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-752",
+    "page": 96,
+    "number": "9",
+    "questionId": "marxism-5ea32a4def3b4c95f8af",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-753",
+    "page": 97,
+    "number": "10",
+    "questionId": "marxism-c13d3f6e97a6d741e70c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-754",
+    "page": 97,
+    "number": "11",
+    "questionId": "marxism-3c1ad4757429f0ca94e5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-755",
+    "page": 97,
+    "number": "12",
+    "questionId": "marxism-3f4af5194654ca97ea13",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-756",
+    "page": 97,
+    "number": "13",
+    "questionId": "marxism-cb96589c4ff95d6ddaa2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-757",
+    "page": 97,
+    "number": "14",
+    "questionId": "marxism-76aec3b1aa7db21cf3bc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-758",
+    "page": 97,
+    "number": "15",
+    "questionId": "marxism-0639f23f122d375ec286",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-759",
+    "page": 97,
+    "number": "16",
+    "questionId": "marxism-e0546a3193a664e51e0c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-760",
+    "page": 98,
+    "number": "1",
+    "questionId": "marxism-1d22318be0ac14c164ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-761",
+    "page": 98,
+    "number": "2",
+    "questionId": "marxism-c5daa88a51117453f8b3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-762",
+    "page": 98,
+    "number": "3",
+    "questionId": "marxism-f17f7b79a69802c2e793",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-763",
+    "page": 98,
+    "number": "4",
+    "questionId": "marxism-5e667aa006f4b3ac5f33",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-764",
+    "page": 98,
+    "number": "5",
+    "questionId": "marxism-1cb4e3ba5cf6b679183a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-765",
+    "page": 98,
+    "number": "6",
+    "questionId": "marxism-b5be7bde8c72bcee099e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-766",
+    "page": 98,
+    "number": "7",
+    "questionId": "marxism-d1c81814c0be1a74dbe9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-767",
+    "page": 98,
+    "number": "8",
+    "questionId": "marxism-a8d629a8c16c0769e617",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-768",
+    "page": 98,
+    "number": "9",
+    "questionId": "marxism-7373ae3a2daf55d95887",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-769",
+    "page": 98,
+    "number": "10",
+    "questionId": "marxism-6e4c8665b362bab682f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-770",
+    "page": 99,
+    "number": "11",
+    "questionId": "marxism-5ebb5a4f43c15b9e311e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-771",
+    "page": 99,
+    "number": "12",
+    "questionId": "marxism-513ea2e585a5bdd4f839",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-772",
+    "page": 99,
+    "number": "13",
+    "questionId": "marxism-f6442387ddf29c4345f1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-773",
+    "page": 99,
+    "number": "14",
+    "questionId": "marxism-aee327a6752afd3f88dc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-774",
+    "page": 99,
+    "number": "15",
+    "questionId": "marxism-faa80158cdfebe03d448",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-775",
+    "page": 99,
+    "number": "16",
+    "questionId": "marxism-b06665ce80eed4537a2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-776",
+    "page": 99,
+    "number": "1",
+    "questionId": "marxism-c6aa1569b34739c425fb",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-777",
+    "page": 99,
+    "number": "2",
+    "questionId": "marxism-7387f92e212617f0c1de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-778",
+    "page": 99,
+    "number": "3",
+    "questionId": "marxism-blue-v2-966d2603e7946d73da18",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-779",
+    "page": 100,
+    "number": "4",
+    "questionId": "marxism-blue-v2-5888861e2b5f0731d46e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-780",
+    "page": 100,
+    "number": "5",
+    "questionId": "marxism-ff39a83cb870e25e5eb9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-781",
+    "page": 100,
+    "number": "6",
+    "questionId": "marxism-33ba37188d41ad5d115e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-782",
+    "page": 100,
+    "number": "7",
+    "questionId": "marxism-ab3f7c5ff8a992ea8f82",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-783",
+    "page": 100,
+    "number": "8",
+    "questionId": "marxism-94d1a3485c1d52a46a0b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-784",
+    "page": 100,
+    "number": "9",
+    "questionId": "marxism-blue-v2-c3d8fa5c8991c817c460",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-785",
+    "page": 100,
+    "number": "10",
+    "questionId": "marxism-blue-v2-6ccb03875ec5baecf8ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-786",
+    "page": 101,
+    "number": "11",
+    "questionId": "marxism-354567244f02f04275db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-787",
+    "page": 101,
+    "number": "1",
+    "questionId": "marxism-081f6b6b8aadc2c007de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-788",
+    "page": 101,
+    "number": "2",
+    "questionId": "marxism-f17f7b79a69802c2e793",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-789",
+    "page": 101,
+    "number": "3",
+    "questionId": "marxism-e988d356f44f6417b06c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-790",
+    "page": 101,
+    "number": "4",
+    "questionId": "marxism-87d480605539df7af0ae",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-791",
+    "page": 101,
+    "number": "5",
+    "questionId": "marxism-a65597e9ad92d25a85ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-792",
+    "page": 101,
+    "number": "6",
+    "questionId": "marxism-a76251adc8fd2d192e35",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-793",
+    "page": 101,
+    "number": "7",
+    "questionId": "marxism-6ea584daeeadf7e3d7cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-794",
+    "page": 101,
+    "number": "8",
+    "questionId": "marxism-62f57cc4b3567c00d3a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-795",
+    "page": 101,
+    "number": "9",
+    "questionId": "marxism-a4b57525bbfbc76a298f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-796",
+    "page": 101,
+    "number": "10",
+    "questionId": "marxism-b55f1734cde56258052c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-797",
+    "page": 101,
+    "number": "11",
+    "questionId": "marxism-b5f67a6be4af3f71fff1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-798",
+    "page": 102,
+    "number": "13",
+    "questionId": "marxism-f9f1760c841e3ecd7e36",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-799",
+    "page": 102,
+    "number": "14",
+    "questionId": "marxism-968d1136f325a5f696c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-800",
+    "page": 102,
+    "number": "15",
+    "questionId": "marxism-4e8f02a3fcf160ec39dc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-801",
+    "page": 102,
+    "number": "16",
+    "questionId": "marxism-92d3cb6b6bd8c02da3fc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-802",
+    "page": 102,
+    "number": "17",
+    "questionId": "marxism-38c2a9213c7397182b1d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-803",
+    "page": 102,
+    "number": "18",
+    "questionId": "marxism-7269c647cb42b6c96834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-804",
+    "page": 102,
+    "number": "19",
+    "questionId": "marxism-3fa94fb6856527a077b1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-805",
+    "page": 103,
+    "number": "21",
+    "questionId": "marxism-82a04b40fe307e574c5c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-806",
+    "page": 103,
+    "number": "22",
+    "questionId": "marxism-73d57227a6b2c88dcbe2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-807",
+    "page": 103,
+    "number": "23",
+    "questionId": "marxism-9c869da93bcd4752dfd6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-808",
+    "page": 103,
+    "number": "24",
+    "questionId": "marxism-d36a72eaec367bf54f85",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-809",
+    "page": 103,
+    "number": "25",
+    "questionId": "marxism-1658b65e9a128784627a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-810",
+    "page": 103,
+    "number": "26",
+    "questionId": "marxism-3f899d4b90f07a31c22e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-811",
+    "page": 104,
+    "number": "27",
+    "questionId": "marxism-71fcaaf8bdef8e4db2b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-812",
+    "page": 104,
+    "number": "29",
+    "questionId": "marxism-056c6eb01aed98399185",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-813",
+    "page": 104,
+    "number": "30",
+    "questionId": "marxism-basic-e24d368983733ae2502d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-814",
+    "page": 104,
+    "number": "31",
+    "questionId": "marxism-17e70bd22b1a6ec8c75c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-815",
+    "page": 104,
+    "number": "32",
+    "questionId": "marxism-bc7747b9422c7f9e8059",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-816",
+    "page": 104,
+    "number": "33",
+    "questionId": "marxism-aa05cd10e12c641de149",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-817",
+    "page": 105,
+    "number": "34",
+    "questionId": "marxism-6e4c8665b362bab682f5",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-818",
+    "page": 105,
+    "number": "35",
+    "questionId": "marxism-ce5b58b1450cfb22a7d0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-819",
+    "page": 105,
+    "number": "36",
+    "questionId": "marxism-587a4e5a0cee3d46cf51",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-820",
+    "page": 106,
+    "number": "37",
+    "questionId": "marxism-c00cb7df7e4f7c651359",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-821",
+    "page": 106,
+    "number": "38",
+    "questionId": "marxism-blue-v2-966d2603e7946d73da18",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-822",
+    "page": 106,
+    "number": "39",
+    "questionId": "marxism-71ac9663de3953a05d10",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-823",
+    "page": 106,
+    "number": "40",
+    "questionId": "marxism-23adb52574a814b7bdef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-824",
+    "page": 106,
+    "number": "41",
+    "questionId": "marxism-395a714fe25801fab5fa",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-825",
+    "page": 106,
+    "number": "42",
+    "questionId": "marxism-85faaf7e81c36d435a03",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-826",
+    "page": 106,
+    "number": "43",
+    "questionId": "marxism-37ccdcef407a897ac2fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-827",
+    "page": 107,
+    "number": "44",
+    "questionId": "marxism-a1578e47352f0623d7c2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-828",
+    "page": 107,
+    "number": "45",
+    "questionId": "marxism-3c348bf3aa7ce43c6d8a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-829",
+    "page": 107,
+    "number": "46",
+    "questionId": "marxism-9bd0c1fe9d49a6d00596",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-830",
+    "page": 107,
+    "number": "47",
+    "questionId": "marxism-b37307416e7c3ab71944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-831",
+    "page": 107,
+    "number": "48",
+    "questionId": "marxism-0cf8a49ff9cfa9451d93",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-832",
+    "page": 107,
+    "number": "49",
+    "questionId": "marxism-54b198145d5bf23bdfe0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-833",
+    "page": 107,
+    "number": "50",
+    "questionId": "marxism-2ebbc4f549ed18a019ef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-834",
+    "page": 108,
+    "number": "51",
+    "questionId": "marxism-4a35428e0740698fd9db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-835",
+    "page": 108,
+    "number": "52",
+    "questionId": "marxism-cb67400c03929f9e12cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-836",
+    "page": 108,
+    "number": "53",
+    "questionId": "marxism-5a57437382ed31d8bb8d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-837",
+    "page": 108,
+    "number": "54",
+    "questionId": "marxism-f3516e26d8aa5294f99f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-838",
+    "page": 108,
+    "number": "55",
+    "questionId": "marxism-2862616305a9657ccb23",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-839",
+    "page": 108,
+    "number": "56",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-840",
+    "page": 108,
+    "number": "57",
+    "questionId": "marxism-b5da843e6fbceac60fd2",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-841",
+    "page": 109,
+    "number": "58",
+    "questionId": "marxism-blue-v2-6ccb03875ec5baecf8ca",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-842",
+    "page": 109,
+    "number": "59",
+    "questionId": "marxism-72d714928815ae910a71",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-843",
+    "page": 109,
+    "number": "60",
+    "questionId": "marxism-f18b8b022a477089fe4c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-844",
+    "page": 109,
+    "number": "1",
+    "questionId": "marxism-4ac88ab24a913f991cd3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-845",
+    "page": 109,
+    "number": "2",
+    "questionId": "marxism-948836eda95c1ea5124c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-846",
+    "page": 109,
+    "number": "3",
+    "questionId": "marxism-927bf4e24ef881946c38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-847",
+    "page": 109,
+    "number": "4",
+    "questionId": "marxism-6ea584daeeadf7e3d7cc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-848",
+    "page": 109,
+    "number": "5",
+    "questionId": "marxism-081f6b6b8aadc2c007de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-849",
+    "page": 109,
+    "number": "6",
+    "questionId": "marxism-bff70f986af78704cdec",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-850",
+    "page": 109,
+    "number": "7",
+    "questionId": "marxism-b642a5e61d100105cbc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-851",
+    "page": 109,
+    "number": "8",
+    "questionId": "marxism-b7aec52be3482872070b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-852",
+    "page": 109,
+    "number": "9",
+    "questionId": "marxism-62f57cc4b3567c00d3a4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-853",
+    "page": 109,
+    "number": "10",
+    "questionId": "marxism-a4b57525bbfbc76a298f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-854",
+    "page": 109,
+    "number": "11",
+    "questionId": "marxism-896e91144fa39039bbff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-855",
+    "page": 109,
+    "number": "12",
+    "questionId": "marxism-33ba37188d41ad5d115e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-856",
+    "page": 110,
+    "number": "13",
+    "questionId": "marxism-127c72f4a37bde2f4bce",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-857",
+    "page": 110,
+    "number": "14",
+    "questionId": "marxism-7fb5bdb5b8c07291d51e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-858",
+    "page": 110,
+    "number": "15",
+    "questionId": "marxism-blue-v2-5888861e2b5f0731d46e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-859",
+    "page": 110,
+    "number": "16",
+    "questionId": "marxism-f9f1760c841e3ecd7e36",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-860",
+    "page": 110,
+    "number": "17",
+    "questionId": "marxism-afcadcf7e9bc72f21702",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-861",
+    "page": 110,
+    "number": "18",
+    "questionId": "marxism-316a15c2547b1bd60ce4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-862",
+    "page": 110,
+    "number": "19",
+    "questionId": "marxism-1d5cc7acad2075ebf5e8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-863",
+    "page": 111,
+    "number": "20",
+    "questionId": "marxism-911abb9f01a58dd7d632",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-864",
+    "page": 111,
+    "number": "21",
+    "questionId": "marxism-f3f673b144a35b345617",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-865",
+    "page": 111,
+    "number": "22",
+    "questionId": "marxism-ee8e6c3d0e54159f02d1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-866",
+    "page": 111,
+    "number": "23",
+    "questionId": "marxism-0665c36fca768221eda8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-867",
+    "page": 111,
+    "number": "24",
+    "questionId": "marxism-395a714fe25801fab5fa",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-868",
+    "page": 111,
+    "number": "25",
+    "questionId": "marxism-705cdc30796456d4dcdd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-869",
+    "page": 111,
+    "number": "26",
+    "questionId": "marxism-de9dcff958e7ff211403",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-870",
+    "page": 111,
+    "number": "27",
+    "questionId": "marxism-7269c647cb42b6c96834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-871",
+    "page": 112,
+    "number": "28",
+    "questionId": "marxism-c635ef8fa505dd9088cd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-872",
+    "page": 112,
+    "number": "29",
+    "questionId": "marxism-3ee972f1913ade6ecca4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-873",
+    "page": 112,
+    "number": "30",
+    "questionId": "marxism-c1f499c2fb6103d2d443",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-874",
+    "page": 112,
+    "number": "31",
+    "questionId": "marxism-278074ae882840ef107f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-875",
+    "page": 112,
+    "number": "32",
+    "questionId": "marxism-5d24cd0deeaa048cbecf",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-876",
+    "page": 112,
+    "number": "33",
+    "questionId": "marxism-4678ba44f18f11d80953",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-877",
+    "page": 112,
+    "number": "34",
+    "questionId": "marxism-54b198145d5bf23bdfe0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-878",
+    "page": 112,
+    "number": "35",
+    "questionId": "marxism-69d04e533bda06871db8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-879",
+    "page": 113,
+    "number": "36",
+    "questionId": "marxism-33bce01428f829c1cdea",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-880",
+    "page": 114,
+    "number": "38",
+    "questionId": "marxism-basic-6d9d94b372142b39b522",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-881",
+    "page": 114,
+    "number": "39",
+    "questionId": "marxism-22a399d37e4a2aa2224e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-882",
+    "page": 114,
+    "number": "40",
+    "questionId": "marxism-a6f397c92a4d41ea53ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-883",
+    "page": 114,
+    "number": "41",
+    "questionId": "marxism-fe1892463b0cc13d0018",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-884",
+    "page": 114,
+    "number": "42",
+    "questionId": "marxism-8951d94a009e91b3e3fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-885",
+    "page": 114,
+    "number": "43",
+    "questionId": "marxism-bfa9f21e68d94cdda900",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-886",
+    "page": 114,
+    "number": "44",
+    "questionId": "marxism-85faaf7e81c36d435a03",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-887",
+    "page": 115,
+    "number": "45",
+    "questionId": "marxism-78e0d4d450c355853125",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-888",
+    "page": 115,
+    "number": "46",
+    "questionId": "marxism-1cb4e3ba5cf6b679183a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-889",
+    "page": 115,
+    "number": "47",
+    "questionId": "marxism-blue-v2-0f34fca58f199efd2a6e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-890",
+    "page": 115,
+    "number": "48",
+    "questionId": "marxism-701738a396cd6ebad1f3",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-891",
+    "page": 115,
+    "number": "49",
+    "questionId": "marxism-056c6eb01aed98399185",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-892",
+    "page": 115,
+    "number": "50",
+    "questionId": "marxism-4135c2dcd295f529e5de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-893",
+    "page": 115,
+    "number": "51",
+    "questionId": "marxism-822127bace503f991e3a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-894",
+    "page": 116,
+    "number": "52",
+    "questionId": "marxism-8ce2363fc820dd269679",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-895",
+    "page": 116,
+    "number": "53",
+    "questionId": "marxism-2862616305a9657ccb23",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-896",
+    "page": 116,
+    "number": "55",
+    "questionId": "marxism-b1a65bd65f9854d33a24",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-897",
+    "page": 116,
+    "number": "56",
+    "questionId": "marxism-a086ff2bdb560c04b97c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-898",
+    "page": 116,
+    "number": "57",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-899",
+    "page": 116,
+    "number": "58",
+    "questionId": "marxism-9c96a937b5728d9808f8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-900",
+    "page": 117,
+    "number": "59",
+    "questionId": "marxism-b3b890a4aeb6c91eb1cf",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-901",
+    "page": 117,
+    "number": "60",
+    "questionId": "marxism-971ee39781ffd8c7dde7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-902",
+    "page": 117,
+    "number": "1",
+    "questionId": "marxism-b744b6b08107763b221e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-903",
+    "page": 117,
+    "number": "2",
+    "questionId": "marxism-ea4c5e381576b245c7e0",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-904",
+    "page": 117,
+    "number": "3",
+    "questionId": "marxism-94d1c9089d9298d130b4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-905",
+    "page": 117,
+    "number": "4",
+    "questionId": "marxism-a76251adc8fd2d192e35",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-906",
+    "page": 117,
+    "number": "5",
+    "questionId": "marxism-984ce54742692f266734",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-907",
+    "page": 117,
+    "number": "6",
+    "questionId": "marxism-6f1e413b758bf69d5c54",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-908",
+    "page": 117,
+    "number": "7",
+    "questionId": "marxism-7387f92e212617f0c1de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-909",
+    "page": 117,
+    "number": "8",
+    "questionId": "marxism-78ff787ec5f0c85db8e9",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-910",
+    "page": 117,
+    "number": "9",
+    "questionId": "marxism-927bf4e24ef881946c38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-911",
+    "page": 117,
+    "number": "10",
+    "questionId": "marxism-631150f786d0495f599b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-912",
+    "page": 117,
+    "number": "11",
+    "questionId": "marxism-a5c6f8d01fa5b1cc8c14",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-913",
+    "page": 117,
+    "number": "12",
+    "questionId": "marxism-af19fccf25951a51ebdc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-914",
+    "page": 118,
+    "number": "13",
+    "questionId": "marxism-blue-v2-d500205e94188e6ada38",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-915",
+    "page": 118,
+    "number": "14",
+    "questionId": "marxism-d36a72eaec367bf54f85",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-916",
+    "page": 118,
+    "number": "15",
+    "questionId": "marxism-baaf9277eaf2322d3462",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-917",
+    "page": 118,
+    "number": "16",
+    "questionId": "marxism-6ca8dfeb649f2e7183fd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-918",
+    "page": 118,
+    "number": "18",
+    "questionId": "marxism-587a4e5a0cee3d46cf51",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-919",
+    "page": 118,
+    "number": "19",
+    "questionId": "marxism-4678ba44f18f11d80953",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-920",
+    "page": 118,
+    "number": "20",
+    "questionId": "marxism-395a714fe25801fab5fa",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-921",
+    "page": 119,
+    "number": "21",
+    "questionId": "marxism-blue-v2-087152e4e41985a143ec",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-922",
+    "page": 119,
+    "number": "22",
+    "questionId": "marxism-31620318b06d2b0c8a7c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-923",
+    "page": 119,
+    "number": "23",
+    "questionId": "marxism-6b540d3ff6f1c6e573de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-924",
+    "page": 119,
+    "number": "24",
+    "questionId": "marxism-3fa94fb6856527a077b1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-925",
+    "page": 119,
+    "number": "25",
+    "questionId": "marxism-c635ef8fa505dd9088cd",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-926",
+    "page": 119,
+    "number": "26",
+    "questionId": "marxism-3ee972f1913ade6ecca4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-927",
+    "page": 119,
+    "number": "27",
+    "questionId": "marxism-6fbe1e2a3e53f2f32299",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-928",
+    "page": 120,
+    "number": "28",
+    "questionId": "marxism-eca113e496d7999c737d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-929",
+    "page": 120,
+    "number": "29",
+    "questionId": "marxism-5ebb5a4f43c15b9e311e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-930",
+    "page": 120,
+    "number": "30",
+    "questionId": "marxism-ef299f219c2b42f07a99",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-931",
+    "page": 120,
+    "number": "31",
+    "questionId": "marxism-9ac92702d69f5bcc3e68",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-932",
+    "page": 120,
+    "number": "32",
+    "questionId": "marxism-78e0d4d450c355853125",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-933",
+    "page": 120,
+    "number": "33",
+    "questionId": "marxism-d7e5b8f0dfea0f885372",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-934",
+    "page": 120,
+    "number": "34",
+    "questionId": "marxism-829b5a5c8a79e5c7218f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-935",
+    "page": 121,
+    "number": "35",
+    "questionId": "marxism-c4ee2e9dc832b6f319af",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-936",
+    "page": 121,
+    "number": "36",
+    "questionId": "marxism-d972112b5c700e879531",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-937",
+    "page": 121,
+    "number": "37",
+    "questionId": "marxism-fc5b471b480a7fe8e239",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-938",
+    "page": 121,
+    "number": "38",
+    "questionId": "marxism-b37307416e7c3ab71944",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-939",
+    "page": 121,
+    "number": "39",
+    "questionId": "marxism-a6f397c92a4d41ea53ff",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-940",
+    "page": 121,
+    "number": "40",
+    "questionId": "marxism-21737e8da1d26b50a6e6",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-941",
+    "page": 121,
+    "number": "41",
+    "questionId": "marxism-85faaf7e81c36d435a03",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-942",
+    "page": 122,
+    "number": "42",
+    "questionId": "marxism-23adb52574a814b7bdef",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-943",
+    "page": 122,
+    "number": "43",
+    "questionId": "marxism-2f887295491f5473b079",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-944",
+    "page": 122,
+    "number": "44",
+    "questionId": "marxism-2389a8339740b0734ee7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-945",
+    "page": 122,
+    "number": "45",
+    "questionId": "marxism-9aa88b2abcf151d77763",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-946",
+    "page": 122,
+    "number": "46",
+    "questionId": "marxism-a8d629a8c16c0769e617",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-947",
+    "page": 122,
+    "number": "47",
+    "questionId": "marxism-2129f9de7d462ffe8f47",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-948",
+    "page": 122,
+    "number": "48",
+    "questionId": "marxism-90bbca7d189aa4b4c0de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-949",
+    "page": 122,
+    "number": "49",
+    "questionId": "marxism-81db80152030b1b99a36",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-950",
+    "page": 123,
+    "number": "50",
+    "questionId": "marxism-187eb6340ac4533e0830",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-951",
+    "page": 123,
+    "number": "51",
+    "questionId": "marxism-6565f52b369a1d2bc38d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-952",
+    "page": 123,
+    "number": "52",
+    "questionId": "marxism-59dff145c00bba260cc7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-953",
+    "page": 123,
+    "number": "53",
+    "questionId": "marxism-8c354f5392618224de37",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-954",
+    "page": 123,
+    "number": "54",
+    "questionId": "marxism-b09ddbd081c52c19c909",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-955",
+    "page": 123,
+    "number": "55",
+    "questionId": "marxism-2b6017d71b4773db0279",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-956",
+    "page": 123,
+    "number": "56",
+    "questionId": "marxism-basic-b9b80f25eb9467c3ade8",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-957",
+    "page": 124,
+    "number": "57",
+    "questionId": "marxism-dfc3e8a47b108e23b26d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-958",
+    "page": 124,
+    "number": "58",
+    "questionId": "marxism-24a12ac8571ecfd07a5a",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-959",
+    "page": 124,
+    "number": "59",
+    "questionId": "marxism-4543a3a74951d17c1c4b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-960",
+    "page": 124,
+    "number": "60",
+    "questionId": "marxism-94d1a3485c1d52a46a0b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-961",
+    "page": 19,
+    "number": "16",
+    "questionId": "marxism-b06665ce80eed4537a2f",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-962",
+    "page": 23,
+    "number": "12",
+    "questionId": "marxism-5782020ee1019021a044",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-963",
+    "page": 25,
+    "number": "27",
+    "questionId": "marxism-ee8e6c3d0e54159f02d1",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-964",
+    "page": 38,
+    "number": "56",
+    "questionId": "marxism-124f42916c5859e045bc",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-965",
+    "page": 40,
+    "number": "18",
+    "questionId": "marxism-8951d94a009e91b3e3fe",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-966",
+    "page": 41,
+    "number": "19",
+    "questionId": "marxism-23-repair-41",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-967",
+    "page": 42,
+    "number": "26",
+    "questionId": "marxism-exe-1b3fb26865fb7f0fb11e",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-968",
+    "page": 43,
+    "number": "34",
+    "questionId": "marxism-23-repair-43",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-969",
+    "page": 43,
+    "number": "36",
+    "questionId": "marxism-7269c647cb42b6c96834",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-970",
+    "page": 46,
+    "number": "53",
+    "questionId": "marxism-cfb0054dff802d5b6167",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-971",
+    "page": 48,
+    "number": "16",
+    "questionId": "marxism-c1f499c2fb6103d2d443",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-972",
+    "page": 58,
+    "number": "32",
+    "questionId": "marxism-3b53530ed1176a686623",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-973",
+    "page": 59,
+    "number": "40",
+    "questionId": "marxism-bfa9f21e68d94cdda900",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-974",
+    "page": 61,
+    "number": "48",
+    "questionId": "marxism-eca113e496d7999c737d",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-975",
+    "page": 62,
+    "number": "55",
+    "questionId": "marxism-e0546a3193a664e51e0c",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-976",
+    "page": 67,
+    "number": "33",
+    "questionId": "marxism-fe1892463b0cc13d0018",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-977",
+    "page": 70,
+    "number": "49",
+    "questionId": "marxism-316a15c2547b1bd60ce4",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-978",
+    "page": 72,
+    "number": "6",
+    "questionId": "marxism-4661347ea7213b4d8a67",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-979",
+    "page": 74,
+    "number": "21",
+    "questionId": "marxism-4a35428e0740698fd9db",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-980",
+    "page": 101,
+    "number": "12",
+    "questionId": "marxism-2389a8339740b0734ee7",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-981",
+    "page": 103,
+    "number": "20",
+    "questionId": "marxism-c396230ef39a465a3422",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-982",
+    "page": 104,
+    "number": "28",
+    "questionId": "marxism-4135c2dcd295f529e5de",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-983",
+    "page": 113,
+    "number": "37",
+    "questionId": "marxism-7f4b04b39df84b28db6b",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-984",
+    "page": 116,
+    "number": "54",
+    "questionId": "marxism-2b6017d71b4773db0279",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  },
+  {
+    "occurrenceId": "23-standard-985",
+    "page": 118,
+    "number": "17",
+    "questionId": "marxism-911abb9f01a58dd7d632",
+    "method": "标准答案标记核销；题干匹配及完整选项优先"
+  }
+]

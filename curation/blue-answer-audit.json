@@ -1,0 +1,762 @@
+[
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "A",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-52a554b443c762c62258",
+        "question": "马克思主义理论从广义上说是()。",
+        "answer": "A",
+        "page": 92,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "number": 8,
+    "sourceAnswer": "A",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-fc37100f1745ab3042d0",
+        "question": "马克思主义生命力的根源在于()已",
+        "answer": "A",
+        "page": 93,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "number": 15,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-9ac2cc26571d665ba68c",
+        "question": "19世纪欧洲空想社会主义是马克思主义直接理论来源之一,其代表人物是()。",
+        "answer": "D",
+        "page": 94,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "BDE",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-1220926154bcebe40102",
+        "question": "作为马克思主义产生的阶级基础的19世纪三大工人运动是()。",
+        "answer": "BDE",
+        "page": 94,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "多选题",
+    "number": 5,
+    "sourceAnswer": "CD",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-0d0a405aeaf4733cbd30",
+        "question": "马克思和恩格斯最重要的理论贡献是()。",
+        "answer": "CD",
+        "page": 95,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "多选题",
+    "number": 9,
+    "sourceAnswer": "ACD",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-d6cac537edd1d1c516de",
+        "question": "党的十七大报告指出:“在当代中国,坚持中国特色社会主义理论体系,就是真正坚持马克思主义。”这说明,中国特色社会主义理论体系是()。",
+        "answer": "ACD",
+        "page": 95,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-6cef31ad4b7ecf606b1a",
+        "question": "物质的唯一特性是(}c",
+        "answer": "D",
+        "page": 98,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "number": 29,
+    "sourceAnswer": "C",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-70bfe54d3b98ad03d85d",
+        "question": "我国哲学家范续说:”形存则神存,形谢则神灭。”这是()。",
+        "answer": "C",
+        "page": 100,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "number": 58,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-6e5a6041ea9c2b8c455d",
+        "question": "\"心诚则灵,心不诚则不灵”的说法是()。",
+        "answer": "D",
+        "page": 102,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "ABE",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-5fa048b457b295454181",
+        "question": "哲学是()。",
+        "answer": "ABE",
+        "page": 104,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "number": 16,
+    "sourceAnswer": "ABCDE",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-e8b7bd58a34e21e64208",
+        "question": "形而上学唯物主义物质观的主要缺陷在于()n",
+        "answer": "ABCDE",
+        "page": 105,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "number": 32,
+    "sourceAnswer": "ABCD",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-4219b42d2f0f1637414c",
+        "question": "恩格斯说:“当我们深思熟虑地考察自然界或人类历史或我们自己的精神活动的时候,首先呈现在我们眼前的.是一幅由种种联系和相互作用无穷无尽地交织起来的画面。”这段话所包含的辩证法观点有()。",
+        "answer": "ABCD",
+        "page": 107,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "C",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-973b94f62f70ff292ed6",
+        "question": "..从物到感觉和思想”与“从思想和感觉到物”是()。",
+        "answer": "C",
+        "page": 110,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "单选题",
+    "number": 17,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-c3587ecfb3c4db79f2d4",
+        "question": "有些同志工作中单纯凭自己的经验办事,轻视理论的指导作用。他们在认识论上犯了()。",
+        "answer": "D",
+        "page": 111,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "单选题",
+    "number": 34,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-8b8540e9ff25484994fa",
+        "question": "16世纪末.伽利略通过在比萨斜塔所做的自由落体实验,推翻了亚里士多德关千物体的降落速度与物体的重扯成正比的说法这件事说明()今",
+        "answer": "D",
+        "page": 113,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "ABDE",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-d2951de15a421e541195",
+        "question": "在实践和认识的关系中()。",
+        "answer": "ABDE",
+        "page": 114,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "number": 11,
+    "sourceAnswer": "BCD",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-5d49e9d5cfd8ce780864",
+        "question": "下列表述中,符合马克思主义实践观的有()。",
+        "answer": "BCD",
+        "page": 115,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "number": 21,
+    "sourceAnswer": "ABCD",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-e323da99997634ecc00f",
+        "question": "马克思主义认识论认为.主体与客体关系的内涵包括()。",
+        "answer": "ABCD",
+        "page": 116,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-a2cb8c4e884e0acb2fc3",
+        "question": "划分唯物史观与唯心史观的根本标准是()。",
+        "answer": "D",
+        "page": 120,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "number": 20,
+    "sourceAnswer": "D",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-278f7a69b5b387e3404e",
+        "question": "\"人都是自私的\",该观点的错误在于它()。",
+        "answer": "D",
+        "page": 122,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "number": 40,
+    "sourceAnswer": "B",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-blue-0b17f8541264ab2b28f8",
+        "question": "英雄史观的理论出发点是()。",
+        "answer": "B",
+        "page": 124,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "CDE",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-43749d7220abd0ddebd8",
+        "question": "历史唯心主义的主要缺陷是()。",
+        "answer": "BCD",
+        "page": 125,
+        "pass": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "多选题",
+    "number": 10,
+    "sourceAnswer": "CD",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-efa6f403c2f066948a76",
+        "question": "社会发展的一般规律有()。",
+        "answer": "CD",
+        "page": 126,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "多选题",
+    "number": 19,
+    "sourceAnswer": "ABDE",
+    "answerPage": 162,
+    "matches": [
+      {
+        "id": "marxism-23ab17f80090b9288e4f",
+        "question": "下列各项属于生产关系必须适合生产力性质的规律的基本内容有()c",
+        "answer": "ABDE",
+        "page": 127,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "D",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-299768931da5c20c2f2b",
+        "question": "马克思在研究商品时,之所以考察商品的使用价值,因为使用价值是()。",
+        "answer": "D",
+        "page": 131,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "number": 25,
+    "sourceAnswer": "A",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-1f6fba6ad654b96a476b",
+        "question": "资本积累与资本主义扩大再生产的关系是()。",
+        "answer": "A",
+        "page": 133,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "number": 49,
+    "sourceAnswer": "B",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-18a859d48c1faa0d246d",
+        "question": "资本主义再生产的特点是()。",
+        "answer": "B",
+        "page": 135,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "AC",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-57d8fa6f858a559a7afe",
+        "question": "资本原始积累的主要途径有()。",
+        "answer": "AC",
+        "page": 137,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "number": 13,
+    "sourceAnswer": "ABCD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-822186b4926fb7df1b2a",
+        "question": "绝对剩余价值生产和相对剩余价值生产的共同点()。",
+        "answer": "ABCD",
+        "page": 138,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "number": 26,
+    "sourceAnswer": "ABCD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-c3cc894b996f8fd876ee",
+        "question": "资本主义政治制度包括()。",
+        "answer": "ABCD",
+        "page": 139,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "A",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-5d7befad8929ffe4179a",
+        "question": "第二次世界大战后,发达资本主义国家的发展进入了国家垄断资本主义的新阶段,这意味着()。",
+        "answer": "A",
+        "page": 142,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "单选题",
+    "number": 13,
+    "sourceAnswer": "A",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-40776b26734150e9fd35",
+        "question": "各国垄断组织从经济上瓜分世界产生了()。",
+        "answer": "A",
+        "page": 143,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "单选题",
+    "number": 26,
+    "sourceAnswer": "C",
+    "answerPage": 163,
+    "matches": []
+  },
+  {
+    "chapter": "第五章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "ABCD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-576feb6b1c140eec154c",
+        "question": "垄断形成的原因有()。",
+        "answer": "ABCD",
+        "page": 145,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "多选题",
+    "number": 11,
+    "sourceAnswer": "ABCD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-67352980bbf971a8fd52",
+        "question": "垄断资本要求国家干预经济生活的原因是()。",
+        "answer": "ABCD",
+        "page": 146,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "多选题",
+    "number": 21,
+    "sourceAnswer": "ABD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-445d8d5b2fd2cb11f3d2",
+        "question": "资本主义为社会主义所代替的历史必然性表现在()。",
+        "answer": "ABCD",
+        "page": 147,
+        "pass": false
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "C",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-6fe6af7fd25f43f9bfc9",
+        "question": "除我国之外.哪个国家也提出了仍处于社会主义初级阶段的理论()。",
+        "answer": "C",
+        "page": 150,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "单选题",
+    "number": 12,
+    "sourceAnswer": "C",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-a4313c7f9ebddb505c2a",
+        "question": "经济政治发展的不平衡是资本主义的绝对规律.由此得出结论:社会主义可能首先在少数或者甚至在单独一个资本主义国家内获得胜利3提出这一著名论断的是()",
+        "answer": "C",
+        "page": 150,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "单选题",
+    "number": 24,
+    "sourceAnswer": "D",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-895d265130f5d29d1cc7",
+        "question": "社会主义具有不可抗拒的生命力就在于()。",
+        "answer": "D",
+        "page": 151,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "CDE",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-833625afab1abb538df3",
+        "question": "19世纪初期英法空想社会主义的代表人物是()。",
+        "answer": "C",
+        "page": 152,
+        "pass": false
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "多选题",
+    "number": 12,
+    "sourceAnswer": "ABD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-77580f69717394b872d8",
+        "question": "党在社会主义初级阶段的基本路线是()。",
+        "answer": "ABD",
+        "page": 153,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "多选题",
+    "number": 24,
+    "sourceAnswer": "ABCE",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-607636b9bdf49cdf85a4",
+        "question": "社会主义发展道路多样性的原因在于()c",
+        "answer": "ABCE",
+        "page": 154,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "单选题",
+    "number": 1,
+    "sourceAnswer": "A",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-af1cd157a1447eab48bf",
+        "question": "()是人类历史发展的必然趋势,是马克思主义最崇高的社会理想。",
+        "answer": "A",
+        "page": 157,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "单选题",
+    "number": 9,
+    "sourceAnswer": "A",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-79f88f0921a8b1a998c9",
+        "question": "共产主义只有在()充分发展和高度发达的基础上才能实现",
+        "answer": "A",
+        "page": 157,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "单选题",
+    "number": 17,
+    "sourceAnswer": "C",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-aea09a23a124f728fc7d",
+        "question": "\"两个必然”和“两个决不会\"()。",
+        "answer": "C",
+        "page": 158,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "多选题",
+    "number": 1,
+    "sourceAnswer": "ABCDE",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-272f12b5e354da561a08",
+        "question": "共产主义社会的基本特征是()。",
+        "answer": "ABCDE",
+        "page": 158,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "多选题",
+    "number": 8,
+    "sourceAnswer": "ABCDE",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-blue-6e10adcb6592c0979712",
+        "question": "共产主义理想的根本特点是(}c",
+        "answer": "ABCDE",
+        "page": 159,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "多选题",
+    "number": 15,
+    "sourceAnswer": "ABCD",
+    "answerPage": 163,
+    "matches": [
+      {
+        "id": "marxism-59a2788acbbd722b1ada",
+        "question": "马克思主义认为,人的自由而全面的发展()。",
+        "answer": "ABCD",
+        "page": 160,
+        "pass": true
+      }
+    ]
+  }
+]

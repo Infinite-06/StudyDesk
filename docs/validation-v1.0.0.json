@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "platform": "Windows x64",
+  "marxismSha256": "b80c5224793d5c68a88fcf0fef860f818397d22bb966b7953896923fed20ad16",
+  "marxismQuestions": 2514,
+  "marxismScorable": 2475,
+  "marxismPending": 39,
+  "checksPassed": [
+    "TypeScript type checking and production build",
+    "Ordered atomic storage, secret removal, backup recovery",
+    "Incremental bank migration, user edit/move/deletion preservation",
+    "11 grading regressions",
+    "Original 2729 questions and Marxism structure/source validation",
+    "1366x768 browser flow: chapter, paging, knowledge, notes, reload, grading, wrong records, add and undo",
+    "Local mock AI adapter: request format, 401/429 errors, cancellation",
+    "Clean packaged application exact final bank comparison and restart persistence",
+    "Personal packaged application: 994 notes, 153 wrong records, 28-question unfinished test",
+    "Clean NSIS install, installed application regression, uninstall: exit code 0",
+    "Personal NSIS install, installed application regression, uninstall: exit code 0"
+  ],
+  "limits": [
+    "No macOS or Linux executable built or tested",
+    "Installers are unsigned",
+    "AI test uses local mock, not paid external model",
+    "Question editorial review scope and unresolved source issues are described in the extraction report"
+  ]
+}

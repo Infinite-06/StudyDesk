@@ -1,0 +1,66 @@
+import {createRequire} from 'node:module';
+import fs from 'node:fs';
+import path from 'node:path';
+import http from 'node:http';
+const require=createRequire(import.meta.url);
+const {chromium}=require('@playwright/test');
+const root=path.resolve(import.meta.dirname,'..');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+const bank=read(path.join(root,'seed/questions.json'));
+bank.courses.push(...read(path.join(root,'data/marxism.json')).courses);
+const fixture={bank,outlines:read(path.join(root,'seed/knowledge_outlines.json')),legacy:{notes:{},wrong:{},progress:null},state:{},catalog:[]};
+const server=http.createServer((req,res)=>{
+ const file=path.join(root,'dist',req.url==='/'?'index.html':decodeURIComponent(req.url.split('?')[0]));
+ try{res.setHeader('Content-Type',file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':'text/html');res.end(fs.readFileSync(file));}catch{res.statusCode=404;res.end();}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const browser=await chromium.launch({channel:'chrome',headless:true});
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.addInitScript(f=>{
+   window.desktop={load:async()=>({...f,state:JSON.parse(localStorage.getItem('test-state')||'{}')}),save:async s=>{window.savedState=s;localStorage.setItem('test-state',JSON.stringify(s));return true},getInfo:async()=>({version:'test'}),ai:async()=> '测试解析',pickImage:async()=>null,exportJson:async()=>true,importJson:async()=>null,backup:async()=>true,restore:async()=>null,exportOutline:async()=>true,openSource:async()=>true};
+ },fixture);
+ await page.goto('http://127.0.0.1:'+server.address().port);
+ await page.getByRole('heading',{name:'练习',exact:true}).waitFor();
+ fs.mkdirSync(path.join(root,'qa'),{recursive:true});
+ await page.screenshot({path:path.join(root,'qa/home.png'),fullPage:true});
+ await page.getByLabel('课程',{exact:true}).selectOption('马克思主义基本原理');
+ await page.getByLabel('章节',{exact:true}).selectOption(bank.courses.find(c=>c.name==='马克思主义基本原理').chapters.find(ch=>ch.questions.filter(q=>q.answer&&!q.needsReview).length>30).name);
+ await page.getByRole('button',{name:/开始练习/}).click();
+ await page.locator('.question').first().waitFor();
+ await page.locator('.question').first().locator('input').first().check();
+ await page.getByRole('button',{name:'下一页',exact:true}).click();
+ await page.getByRole('button',{name:'上一页',exact:true}).click();
+ if(!await page.locator('.question').first().locator('input').first().isChecked())throw Error('翻页丢失答案');
+ await page.screenshot({path:path.join(root,'qa/practice.png'),fullPage:false});
+ await page.getByRole('button',{name:'知识学习',exact:true}).click();
+ await page.getByLabel('课程',{exact:true}).selectOption('中国近现代史');
+ await page.getByRole('heading',{name:'中国近现代史',exact:true}).waitFor();
+ await page.screenshot({path:path.join(root,'qa/knowledge.png'),fullPage:false});
+ await page.getByRole('button',{name:'练习',exact:true}).click();
+ await page.locator('.question').first().locator('summary').filter({hasText:'笔记与解析'}).click();
+ await page.getByPlaceholder('普通笔记，自动保存').first().fill('回归测试笔记');
+ await page.getByLabel('AI 解析',{exact:true}).first().fill('手动编辑解析');
+ await page.waitForFunction(()=>Object.values(window.savedState?.notes||{}).some(n=>n.text==='回归测试笔记'));
+ await page.reload();
+ await page.locator('.question').first().waitFor();
+ await page.locator('.question').first().locator('summary').filter({hasText:'笔记与解析'}).click();
+ if(await page.getByPlaceholder('普通笔记，自动保存').first().inputValue()!=='回归测试笔记')throw Error('重启丢失笔记');
+ page.on('dialog',dialog=>dialog.accept());
+ await page.getByRole('button',{name:'提交整套练习',exact:true}).click();
+ await page.waitForFunction(()=>window.savedState?.progress?.submitted);
+ if(!Object.keys(await page.evaluate(()=>window.savedState.wrong)).length)throw Error('未答错题未记录');
+ await page.getByRole('button',{name:'题库管理',exact:true}).click();
+ await page.getByPlaceholder('现有或新课程').fill('验收课程');
+ await page.getByPlaceholder('现有或新章节').fill('验收章节');
+ await page.getByLabel('题干',{exact:true}).fill('验收题干');
+ await page.getByLabel('选项（每行一项，自动标为 A、B、C…）',{exact:true}).fill('甲\n乙');
+ await page.getByLabel('答案',{exact:true}).fill('A');
+ await page.getByRole('button',{name:'保存题目',exact:true}).click();
+ await page.waitForFunction(()=>window.savedState.bank.courses.some(c=>c.name==='验收课程'));
+ await page.getByRole('button',{name:'撤回上一次修改',exact:true}).click();
+ await page.waitForFunction(()=>!window.savedState.bank.courses.some(c=>c.name==='验收课程'));
+ if(errors.length)throw Error(errors.join('\n'));
+ console.log('PASS course/chapter selection, paging, knowledge, editable notes, reload persistence, grading, wrong records, add course/question, undo; no renderer errors');
+}finally{await browser.close();server.close();}

@@ -1,0 +1,932 @@
+﻿[
+    {
+        "shortPage":  1,
+        "fullPage":  1,
+        "meanPixelDifference":  0.0023782169446349144
+    },
+    {
+        "shortPage":  2,
+        "fullPage":  2,
+        "meanPixelDifference":  0.0017769606783986092
+    },
+    {
+        "shortPage":  3,
+        "fullPage":  3,
+        "meanPixelDifference":  0.001041666604578495
+    },
+    {
+        "shortPage":  4,
+        "fullPage":  4,
+        "meanPixelDifference":  0.000689338194206357
+    },
+    {
+        "shortPage":  5,
+        "fullPage":  5,
+        "meanPixelDifference":  0.0022671567276120186
+    },
+    {
+        "shortPage":  6,
+        "fullPage":  6,
+        "meanPixelDifference":  0.0032015929755289108
+    },
+    {
+        "shortPage":  7,
+        "fullPage":  7,
+        "meanPixelDifference":  0.0037683821574319154
+    },
+    {
+        "shortPage":  8,
+        "fullPage":  8,
+        "meanPixelDifference":  0.0016544116660952568
+    },
+    {
+        "shortPage":  9,
+        "fullPage":  9,
+        "meanPixelDifference":  0.003806678723776713
+    },
+    {
+        "shortPage":  10,
+        "fullPage":  10,
+        "meanPixelDifference":  0.001635263382922858
+    },
+    {
+        "shortPage":  11,
+        "fullPage":  11,
+        "meanPixelDifference":  0.0022633270709775388
+    },
+    {
+        "shortPage":  12,
+        "fullPage":  12,
+        "meanPixelDifference":  0.001731004798784852
+    },
+    {
+        "shortPage":  13,
+        "fullPage":  13,
+        "meanPixelDifference":  0.0068321074359118938
+    },
+    {
+        "shortPage":  14,
+        "fullPage":  14,
+        "meanPixelDifference":  0.0018267462146468461
+    },
+    {
+        "shortPage":  15,
+        "fullPage":  15,
+        "meanPixelDifference":  0.0018880207207985222
+    },
+    {
+        "shortPage":  16,
+        "fullPage":  16,
+        "meanPixelDifference":  0.0017999386182054877
+    },
+    {
+        "shortPage":  17,
+        "fullPage":  17,
+        "meanPixelDifference":  0.008865655108820647
+    },
+    {
+        "shortPage":  18,
+        "fullPage":  18,
+        "meanPixelDifference":  0.0018803614075295627
+    },
+    {
+        "shortPage":  19,
+        "fullPage":  19,
+        "meanPixelDifference":  0.0015931371599435806
+    },
+    {
+        "shortPage":  20,
+        "fullPage":  20,
+        "meanPixelDifference":  0.0015127143706195056
+    },
+    {
+        "shortPage":  21,
+        "fullPage":  21,
+        "meanPixelDifference":  0.0012446384062059224
+    },
+    {
+        "shortPage":  22,
+        "fullPage":  22,
+        "meanPixelDifference":  0.0021331187454052269
+    },
+    {
+        "shortPage":  23,
+        "fullPage":  23,
+        "meanPixelDifference":  0.0017080268589779735
+    },
+    {
+        "shortPage":  24,
+        "fullPage":  24,
+        "meanPixelDifference":  0.0018612131243571639
+    },
+    {
+        "shortPage":  25,
+        "fullPage":  25,
+        "meanPixelDifference":  0.0015280329971574247
+    },
+    {
+        "shortPage":  26,
+        "fullPage":  26,
+        "meanPixelDifference":  0.00128293497255072
+    },
+    {
+        "shortPage":  27,
+        "fullPage":  27,
+        "meanPixelDifference":  0.0038066786946728826
+    },
+    {
+        "shortPage":  28,
+        "fullPage":  28,
+        "meanPixelDifference":  0.0019761028233915567
+    },
+    {
+        "shortPage":  29,
+        "fullPage":  29,
+        "meanPixelDifference":  0.0033815868082456291
+    },
+    {
+        "shortPage":  30,
+        "fullPage":  30,
+        "meanPixelDifference":  0.0012522977194748819
+    },
+    {
+        "shortPage":  31,
+        "fullPage":  31,
+        "meanPixelDifference":  0.001987591793294996
+    },
+    {
+        "shortPage":  32,
+        "fullPage":  32,
+        "meanPixelDifference":  0.0016812192625366151
+    },
+    {
+        "shortPage":  33,
+        "fullPage":  33,
+        "meanPixelDifference":  0.0061427692417055368
+    },
+    {
+        "shortPage":  34,
+        "fullPage":  34,
+        "meanPixelDifference":  0.00337009783834219
+    },
+    {
+        "shortPage":  35,
+        "fullPage":  35,
+        "meanPixelDifference":  0.0036649813991971314
+    },
+    {
+        "shortPage":  36,
+        "fullPage":  36,
+        "meanPixelDifference":  0.00093443621881306171
+    },
+    {
+        "shortPage":  37,
+        "fullPage":  37,
+        "meanPixelDifference":  0.0022824753832537681
+    },
+    {
+        "shortPage":  38,
+        "fullPage":  38,
+        "meanPixelDifference":  0.0023743871133774519
+    },
+    {
+        "shortPage":  39,
+        "fullPage":  39,
+        "meanPixelDifference":  0.0037147669354453683
+    },
+    {
+        "shortPage":  40,
+        "fullPage":  40,
+        "meanPixelDifference":  0.0038181676645763218
+    },
+    {
+        "shortPage":  41,
+        "fullPage":  41,
+        "meanPixelDifference":  0.002309282950591296
+    },
+    {
+        "shortPage":  42,
+        "fullPage":  42,
+        "meanPixelDifference":  0.002228860161267221
+    },
+    {
+        "shortPage":  43,
+        "fullPage":  43,
+        "meanPixelDifference":  0.00400582083966583
+    },
+    {
+        "shortPage":  44,
+        "fullPage":  44,
+        "meanPixelDifference":  0.0018995096907019615
+    },
+    {
+        "shortPage":  45,
+        "fullPage":  45,
+        "meanPixelDifference":  0.0078929223236627877
+    },
+    {
+        "shortPage":  46,
+        "fullPage":  46,
+        "meanPixelDifference":  0.0036611517425626516
+    },
+    {
+        "shortPage":  47,
+        "fullPage":  47,
+        "meanPixelDifference":  0.0093749994412064552
+    },
+    {
+        "shortPage":  48,
+        "fullPage":  48,
+        "meanPixelDifference":  0.0020143993897363544
+    },
+    {
+        "shortPage":  49,
+        "fullPage":  49,
+        "meanPixelDifference":  0.0019148283172398806
+    },
+    {
+        "shortPage":  50,
+        "fullPage":  50,
+        "meanPixelDifference":  0.0041858147014863789
+    },
+    {
+        "shortPage":  51,
+        "fullPage":  51,
+        "meanPixelDifference":  0.0019454655703157187
+    },
+    {
+        "shortPage":  52,
+        "fullPage":  52,
+        "meanPixelDifference":  0.0022173711913637817
+    },
+    {
+        "shortPage":  53,
+        "fullPage":  53,
+        "meanPixelDifference":  0.0017041972023434937
+    },
+    {
+        "shortPage":  54,
+        "fullPage":  54,
+        "meanPixelDifference":  0.0040249691228382289
+    },
+    {
+        "shortPage":  55,
+        "fullPage":  55,
+        "meanPixelDifference":  0.0017539827385917306
+    },
+    {
+        "shortPage":  56,
+        "fullPage":  56,
+        "meanPixelDifference":  0.0021216297755017877
+    },
+    {
+        "shortPage":  57,
+        "fullPage":  57,
+        "meanPixelDifference":  0.0015471812803298235
+    },
+    {
+        "shortPage":  58,
+        "fullPage":  58,
+        "meanPixelDifference":  0.002228860161267221
+    },
+    {
+        "shortPage":  59,
+        "fullPage":  59,
+        "meanPixelDifference":  0.0030713846208527684
+    },
+    {
+        "shortPage":  60,
+        "fullPage":  60,
+        "meanPixelDifference":  0.0019761028233915567
+    },
+    {
+        "shortPage":  61,
+        "fullPage":  61,
+        "meanPixelDifference":  0.0018420648411847651
+    },
+    {
+        "shortPage":  62,
+        "fullPage":  62,
+        "meanPixelDifference":  0.0020795035525225103
+    },
+    {
+        "shortPage":  63,
+        "fullPage":  63,
+        "meanPixelDifference":  0.0053347116918303072
+    },
+    {
+        "shortPage":  64,
+        "fullPage":  64,
+        "meanPixelDifference":  0.0038219973212108016
+    },
+    {
+        "shortPage":  65,
+        "fullPage":  65,
+        "meanPixelDifference":  0.0039981615263968706
+    },
+    {
+        "shortPage":  66,
+        "fullPage":  66,
+        "meanPixelDifference":  0.0003446690971031785
+    },
+    {
+        "shortPage":  67,
+        "fullPage":  67,
+        "meanPixelDifference":  0.002485447155777365
+    },
+    {
+        "shortPage":  68,
+        "fullPage":  68,
+        "meanPixelDifference":  0.0020603552693501115
+    },
+    {
+        "shortPage":  69,
+        "fullPage":  69,
+        "meanPixelDifference":  0.0017003675457090139
+    },
+    {
+        "shortPage":  70,
+        "fullPage":  70,
+        "meanPixelDifference":  0.0020948221790604293
+    },
+    {
+        "shortPage":  71,
+        "fullPage":  71,
+        "meanPixelDifference":  0.002500765782315284
+    },
+    {
+        "shortPage":  72,
+        "fullPage":  72,
+        "meanPixelDifference":  0.0038947607972659171
+    },
+    {
+        "shortPage":  73,
+        "fullPage":  73,
+        "meanPixelDifference":  0.0038947607972659171
+    },
+    {
+        "shortPage":  74,
+        "fullPage":  74,
+        "meanPixelDifference":  0.010010722442530096
+    },
+    {
+        "shortPage":  75,
+        "fullPage":  75,
+        "meanPixelDifference":  0.0015931371599435806
+    },
+    {
+        "shortPage":  76,
+        "fullPage":  76,
+        "meanPixelDifference":  0.0015318626537919044
+    },
+    {
+        "shortPage":  77,
+        "fullPage":  77,
+        "meanPixelDifference":  0.0017922793049365282
+    },
+    {
+        "shortPage":  78,
+        "fullPage":  78,
+        "meanPixelDifference":  0.009907321713399142
+    },
+    {
+        "shortPage":  79,
+        "fullPage":  79,
+        "meanPixelDifference":  0.0024548099027015269
+    },
+    {
+        "shortPage":  80,
+        "fullPage":  80,
+        "meanPixelDifference":  0.002339920203667134
+    },
+    {
+        "shortPage":  81,
+        "fullPage":  81,
+        "meanPixelDifference":  0.0045304837985895574
+    },
+    {
+        "shortPage":  82,
+        "fullPage":  82,
+        "meanPixelDifference":  0.0021063111489638686
+    },
+    {
+        "shortPage":  83,
+        "fullPage":  83,
+        "meanPixelDifference":  0.0020909925224259496
+    },
+    {
+        "shortPage":  84,
+        "fullPage":  84,
+        "meanPixelDifference":  0.0023169422638602555
+    },
+    {
+        "shortPage":  85,
+        "fullPage":  85,
+        "meanPixelDifference":  0.002052695956081152
+    },
+    {
+        "shortPage":  86,
+        "fullPage":  86,
+        "meanPixelDifference":  0.0019109986606054008
+    },
+    {
+        "shortPage":  87,
+        "fullPage":  87,
+        "meanPixelDifference":  0.0022556677577085793
+    },
+    {
+        "shortPage":  88,
+        "fullPage":  88,
+        "meanPixelDifference":  0.0022403491311706603
+    },
+    {
+        "shortPage":  89,
+        "fullPage":  89,
+        "meanPixelDifference":  0.0022020525648258626
+    },
+    {
+        "shortPage":  90,
+        "fullPage":  90,
+        "meanPixelDifference":  0.0020258883596397936
+    },
+    {
+        "shortPage":  91,
+        "fullPage":  91,
+        "meanPixelDifference":  0.0036458331160247326
+    },
+    {
+        "shortPage":  92,
+        "fullPage":  92,
+        "meanPixelDifference":  0.0018727020942606032
+    },
+    {
+        "shortPage":  93,
+        "fullPage":  93,
+        "meanPixelDifference":  0.001474417804274708
+    },
+    {
+        "shortPage":  94,
+        "fullPage":  94,
+        "meanPixelDifference":  0.0014820771175436676
+    },
+    {
+        "shortPage":  95,
+        "fullPage":  95,
+        "meanPixelDifference":  0.0017846199916675687
+    },
+    {
+        "shortPage":  96,
+        "fullPage":  96,
+        "meanPixelDifference":  0.0014246322680264711
+    },
+    {
+        "shortPage":  97,
+        "fullPage":  97,
+        "meanPixelDifference":  0.0016620709793642163
+    },
+    {
+        "shortPage":  98,
+        "fullPage":  98,
+        "meanPixelDifference":  0.0036534925457090139
+    },
+    {
+        "shortPage":  99,
+        "fullPage":  99,
+        "meanPixelDifference":  0.0016122854431159794
+    },
+    {
+        "shortPage":  100,
+        "fullPage":  100,
+        "meanPixelDifference":  0.0015624999068677425
+    },
+    {
+        "shortPage":  101,
+        "fullPage":  101,
+        "meanPixelDifference":  0.0015739888767711818
+    },
+    {
+        "shortPage":  102,
+        "fullPage":  102,
+        "meanPixelDifference":  0.0031288294703699648
+    },
+    {
+        "shortPage":  103,
+        "fullPage":  103,
+        "meanPixelDifference":  0.00784696644404903
+    },
+    {
+        "shortPage":  104,
+        "fullPage":  104,
+        "meanPixelDifference":  0.0052159923361614347
+    },
+    {
+        "shortPage":  105,
+        "fullPage":  105,
+        "meanPixelDifference":  0.0015012254007160664
+    },
+    {
+        "shortPage":  106,
+        "fullPage":  106,
+        "meanPixelDifference":  0.002933516982011497
+    },
+    {
+        "shortPage":  107,
+        "fullPage":  107,
+        "meanPixelDifference":  0.001796108961571008
+    },
+    {
+        "shortPage":  108,
+        "fullPage":  108,
+        "meanPixelDifference":  0.0077703733113594353
+    },
+    {
+        "shortPage":  109,
+        "fullPage":  109,
+        "meanPixelDifference":  0.00464920315425843
+    },
+    {
+        "shortPage":  110,
+        "fullPage":  110,
+        "meanPixelDifference":  0.0015854778466746211
+    },
+    {
+        "shortPage":  111,
+        "fullPage":  111,
+        "meanPixelDifference":  0.0030867032473906875
+    },
+    {
+        "shortPage":  112,
+        "fullPage":  112,
+        "meanPixelDifference":  0.0030369177111424506
+    },
+    {
+        "shortPage":  113,
+        "fullPage":  113,
+        "meanPixelDifference":  0.0016390930395573378
+    },
+    {
+        "shortPage":  114,
+        "fullPage":  114,
+        "meanPixelDifference":  0.0026999079273082316
+    },
+    {
+        "shortPage":  115,
+        "fullPage":  115,
+        "meanPixelDifference":  0.0012944239424541593
+    },
+    {
+        "shortPage":  116,
+        "fullPage":  116,
+        "meanPixelDifference":  0.0033164826454594731
+    },
+    {
+        "shortPage":  117,
+        "fullPage":  117,
+        "meanPixelDifference":  0.0018037682748399675
+    },
+    {
+        "shortPage":  118,
+        "fullPage":  118,
+        "meanPixelDifference":  0.0019990807631984353
+    },
+    {
+        "shortPage":  119,
+        "fullPage":  119,
+        "meanPixelDifference":  0.0031709556933492422
+    },
+    {
+        "shortPage":  120,
+        "fullPage":  120,
+        "meanPixelDifference":  0.0032590377959422767
+    },
+    {
+        "shortPage":  121,
+        "fullPage":  121,
+        "meanPixelDifference":  0.0029718135483562946
+    },
+    {
+        "shortPage":  122,
+        "fullPage":  122,
+        "meanPixelDifference":  0.0014973957440815866
+    },
+    {
+        "shortPage":  123,
+        "fullPage":  123,
+        "meanPixelDifference":  0.0013748467317782342
+    },
+    {
+        "shortPage":  124,
+        "fullPage":  124,
+        "meanPixelDifference":  0.0063993562362156808
+    },
+    {
+        "shortPage":  125,
+        "fullPage":  125,
+        "meanPixelDifference":  0.0026577817043289542
+    },
+    {
+        "shortPage":  126,
+        "fullPage":  126,
+        "meanPixelDifference":  0.0013901653583161533
+    },
+    {
+        "shortPage":  127,
+        "fullPage":  127,
+        "meanPixelDifference":  0.0031288294703699648
+    },
+    {
+        "shortPage":  128,
+        "fullPage":  128,
+        "meanPixelDifference":  0.00849800807191059
+    },
+    {
+        "shortPage":  129,
+        "fullPage":  129,
+        "meanPixelDifference":  0.0065180755918845534
+    },
+    {
+        "shortPage":  130,
+        "fullPage":  130,
+        "meanPixelDifference":  0.0016390930395573378
+    },
+    {
+        "shortPage":  131,
+        "fullPage":  131,
+        "meanPixelDifference":  0.0046377141843549907
+    },
+    {
+        "shortPage":  132,
+        "fullPage":  132,
+        "meanPixelDifference":  0.0015586702502332628
+    },
+    {
+        "shortPage":  133,
+        "fullPage":  133,
+        "meanPixelDifference":  0.0088886330486275256
+    },
+    {
+        "shortPage":  134,
+        "fullPage":  134,
+        "meanPixelDifference":  0.0015739888767711818
+    },
+    {
+        "shortPage":  135,
+        "fullPage":  135,
+        "meanPixelDifference":  0.0013480391353368759
+    },
+    {
+        "shortPage":  136,
+        "fullPage":  136,
+        "meanPixelDifference":  0.0020105697331018746
+    },
+    {
+        "shortPage":  137,
+        "fullPage":  137,
+        "meanPixelDifference":  0.0032284005428664386
+    },
+    {
+        "shortPage":  138,
+        "fullPage":  138,
+        "meanPixelDifference":  0.0017041972023434937
+    },
+    {
+        "shortPage":  139,
+        "fullPage":  139,
+        "meanPixelDifference":  0.0012063418398611248
+    },
+    {
+        "shortPage":  140,
+        "fullPage":  140,
+        "meanPixelDifference":  0.0019339766004122794
+    },
+    {
+        "shortPage":  141,
+        "fullPage":  141,
+        "meanPixelDifference":  0.0082184431375935674
+    },
+    {
+        "shortPage":  142,
+        "fullPage":  142,
+        "meanPixelDifference":  0.0015242033405229449
+    },
+    {
+        "shortPage":  143,
+        "fullPage":  143,
+        "meanPixelDifference":  0.002676929987501353
+    },
+    {
+        "shortPage":  144,
+        "fullPage":  144,
+        "meanPixelDifference":  0.0044079347862862051
+    },
+    {
+        "shortPage":  145,
+        "fullPage":  145,
+        "meanPixelDifference":  0.0018267462146468461
+    },
+    {
+        "shortPage":  146,
+        "fullPage":  146,
+        "meanPixelDifference":  0.0015088847139850259
+    },
+    {
+        "shortPage":  147,
+        "fullPage":  147,
+        "meanPixelDifference":  0.0029947914881631732
+    },
+    {
+        "shortPage":  148,
+        "fullPage":  148,
+        "meanPixelDifference":  0.001539521967060864
+    },
+    {
+        "shortPage":  149,
+        "fullPage":  149,
+        "meanPixelDifference":  0.0032666971092112362
+    },
+    {
+        "shortPage":  150,
+        "fullPage":  150,
+        "meanPixelDifference":  0.0013250611955299973
+    },
+    {
+        "shortPage":  151,
+        "fullPage":  151,
+        "meanPixelDifference":  0.002581188571639359
+    },
+    {
+        "shortPage":  152,
+        "fullPage":  152,
+        "meanPixelDifference":  0.0014782474609091878
+    },
+    {
+        "shortPage":  153,
+        "fullPage":  153,
+        "meanPixelDifference":  0.001539521967060864
+    },
+    {
+        "shortPage":  154,
+        "fullPage":  154,
+        "meanPixelDifference":  0.0013671874185092747
+    },
+    {
+        "shortPage":  155,
+        "fullPage":  155,
+        "meanPixelDifference":  0.0018305758712813258
+    },
+    {
+        "shortPage":  156,
+        "fullPage":  156,
+        "meanPixelDifference":  0.0017539827385917306
+    },
+    {
+        "shortPage":  157,
+        "fullPage":  157,
+        "meanPixelDifference":  0.0031786150066182017
+    },
+    {
+        "shortPage":  158,
+        "fullPage":  158,
+        "meanPixelDifference":  0.0012216604663990438
+    },
+    {
+        "shortPage":  159,
+        "fullPage":  159,
+        "meanPixelDifference":  0.0014208026113919914
+    },
+    {
+        "shortPage":  160,
+        "fullPage":  160,
+        "meanPixelDifference":  0.001539521967060864
+    },
+    {
+        "shortPage":  161,
+        "fullPage":  161,
+        "meanPixelDifference":  0.00081188720650970936
+    },
+    {
+        "shortPage":  162,
+        "fullPage":  162,
+        "meanPixelDifference":  0.0010761335142888129
+    },
+    {
+        "shortPage":  163,
+        "fullPage":  163,
+        "meanPixelDifference":  0.00092294724890962243
+    },
+    {
+        "shortPage":  164,
+        "fullPage":  164,
+        "meanPixelDifference":  0.0018688725249376148
+    },
+    {
+        "shortPage":  165,
+        "fullPage":  165,
+        "meanPixelDifference":  0.0049517460283823311
+    },
+    {
+        "shortPage":  166,
+        "fullPage":  166,
+        "meanPixelDifference":  0.00090762862237170339
+    },
+    {
+        "shortPage":  167,
+        "fullPage":  167,
+        "meanPixelDifference":  0.00066636025439947844
+    },
+    {
+        "shortPage":  168,
+        "fullPage":  168,
+        "meanPixelDifference":  0.0017386641120538116
+    },
+    {
+        "shortPage":  169,
+        "fullPage":  169,
+        "meanPixelDifference":  0.0082758879871107638
+    },
+    {
+        "shortPage":  170,
+        "fullPage":  170,
+        "meanPixelDifference":  0.0021790746250189841
+    },
+    {
+        "shortPage":  171,
+        "fullPage":  171,
+        "meanPixelDifference":  0.00046721810940653086
+    },
+    {
+        "shortPage":  172,
+        "fullPage":  172,
+        "meanPixelDifference":  0.00058210780844092369
+    },
+    {
+        "shortPage":  173,
+        "fullPage":  173,
+        "meanPixelDifference":  0.00076210167026147246
+    },
+    {
+        "shortPage":  174,
+        "fullPage":  174,
+        "meanPixelDifference":  0.000930606562178582
+    },
+    {
+        "shortPage":  175,
+        "fullPage":  175,
+        "meanPixelDifference":  0.00064338231459259987
+    },
+    {
+        "shortPage":  176,
+        "fullPage":  176,
+        "meanPixelDifference":  0.00095741415861994028
+    },
+    {
+        "shortPage":  177,
+        "fullPage":  177,
+        "meanPixelDifference":  0.0022097118780948222
+    },
+    {
+        "shortPage":  178,
+        "fullPage":  178,
+        "meanPixelDifference":  0.0010723038576543331
+    },
+    {
+        "shortPage":  179,
+        "fullPage":  179,
+        "meanPixelDifference":  0.00079273892333731055
+    },
+    {
+        "shortPage":  180,
+        "fullPage":  180,
+        "meanPixelDifference":  0.0010914521408267319
+    },
+    {
+        "shortPage":  181,
+        "fullPage":  181,
+        "meanPixelDifference":  0.0022173711913637817
+    },
+    {
+        "shortPage":  182,
+        "fullPage":  182,
+        "meanPixelDifference":  0.00080039823660627007
+    },
+    {
+        "shortPage":  183,
+        "fullPage":  183,
+        "meanPixelDifference":  0.0024165133363567293
+    },
+    {
+        "shortPage":  184,
+        "fullPage":  184,
+        "meanPixelDifference":  0.00061657471815124154
+    },
+    {
+        "shortPage":  185,
+        "fullPage":  185,
+        "meanPixelDifference":  0.0014054839848540723
+    },
+    {
+        "shortPage":  186,
+        "fullPage":  186,
+        "meanPixelDifference":  0.0024050226202234626
+    }
+]

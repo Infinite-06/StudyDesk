@@ -1,0 +1,237 @@
+[
+  {
+    "scan": "ocr/2_5.jpg",
+    "best": "exam_images/2_3.jpg",
+    "difference": 0.0025083984375
+  },
+  {
+    "scan": "ocr/3_5.jpg",
+    "best": "exam_images/0_12.jpg",
+    "difference": 0.0095837890625
+  },
+  {
+    "scan": "ocr/2_2.jpg",
+    "best": "exam_images/0_10.jpg",
+    "difference": 0.02702060546875
+  },
+  {
+    "scan": "ocr/4_3.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.00459033203125
+  },
+  {
+    "scan": "ocr/5_6.jpg",
+    "best": "exam_images/1_6.jpg",
+    "difference": 0.00625771484375
+  },
+  {
+    "scan": "ocr/6_5.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.02230009765625
+  },
+  {
+    "scan": "ocr/6_13.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.021214453125
+  },
+  {
+    "scan": "ocr/6_10.jpg",
+    "best": "exam_images/2_8.jpg",
+    "difference": 0.01656142578125
+  },
+  {
+    "scan": "ocr/5_2.jpg",
+    "best": "exam_images/2_8.jpg",
+    "difference": 0.019822656249999997
+  },
+  {
+    "scan": "ocr/6_3.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.01335380859375
+  },
+  {
+    "scan": "ocr/5_8.jpg",
+    "best": "exam_images/4_23.jpg",
+    "difference": 0.0061873046875
+  },
+  {
+    "scan": "ocr/4_5.jpg",
+    "best": "exam_images/4_26.jpg",
+    "difference": 0.03128447265625
+  },
+  {
+    "scan": "ocr/2_1.jpg",
+    "best": "exam_images/4_26.jpg",
+    "difference": 0.023467675781250003
+  },
+  {
+    "scan": "ocr/3_1.jpg",
+    "best": "exam_images/4_32.jpg",
+    "difference": 0.022677832031249998
+  },
+  {
+    "scan": "ocr/6_12.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.00539765625
+  },
+  {
+    "scan": "ocr/4_6.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.0019285156249999999
+  },
+  {
+    "scan": "ocr/6_8.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.00778583984375
+  },
+  {
+    "scan": "ocr/6_1.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.02037978515625
+  },
+  {
+    "scan": "ocr/2_7.jpg",
+    "best": "exam_images/0_10.jpg",
+    "difference": 0.029229296875
+  },
+  {
+    "scan": "ocr/3_7.jpg",
+    "best": "exam_images/0_4.jpg",
+    "difference": 0.00874521484375
+  },
+  {
+    "scan": "ocr/5_4.jpg",
+    "best": "exam_images/1_4.jpg",
+    "difference": 0.00509609375
+  },
+  {
+    "scan": "ocr/6_7.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.019205761718750002
+  },
+  {
+    "scan": "ocr/4_8.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.0246185546875
+  },
+  {
+    "scan": "ocr/6_4.jpg",
+    "best": "exam_images/4_29.jpg",
+    "difference": 0.00694677734375
+  },
+  {
+    "scan": "ocr/6_15.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.01949052734375
+  },
+  {
+    "scan": "ocr/3_4.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.00436396484375
+  },
+  {
+    "scan": "ocr/2_3.jpg",
+    "best": "exam_images/1_5.jpg",
+    "difference": 0.0339337890625
+  },
+  {
+    "scan": "ocr/3_3.jpg",
+    "best": "exam_images/2_3.jpg",
+    "difference": 0.00802880859375
+  },
+  {
+    "scan": "ocr/5_3.jpg",
+    "best": "exam_images/2_3.jpg",
+    "difference": 0.00322099609375
+  },
+  {
+    "scan": "ocr/5_1.jpg",
+    "best": "exam_images/4_38.jpg",
+    "difference": 0.02384794921875
+  },
+  {
+    "scan": "ocr/6_2.jpg",
+    "best": "exam_images/2_8.jpg",
+    "difference": 0.01970751953125
+  },
+  {
+    "scan": "ocr/5_9.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.0008121093750000001
+  },
+  {
+    "scan": "ocr/4_4.jpg",
+    "best": "exam_images/2_3.jpg",
+    "difference": 0.00288984375
+  },
+  {
+    "scan": "ocr/6_14.jpg",
+    "best": "exam_images/3_4.jpg",
+    "difference": 0.018921875
+  },
+  {
+    "scan": "ocr/6_11.jpg",
+    "best": "exam_images/2_8.jpg",
+    "difference": 0.0189103515625
+  },
+  {
+    "scan": "ocr/2_4.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.0014879882812500003
+  },
+  {
+    "scan": "ocr/3_2.jpg",
+    "best": "exam_images/0_10.jpg",
+    "difference": 0.02169521484375
+  },
+  {
+    "scan": "ocr/5_7.jpg",
+    "best": "exam_images/0_3.jpg",
+    "difference": 0.02058623046875
+  },
+  {
+    "scan": "ocr/5_5.jpg",
+    "best": "exam_images/3_2.jpg",
+    "difference": 0.0232814453125
+  },
+  {
+    "scan": "ocr/4_7.jpg",
+    "best": "exam_images/0_3.jpg",
+    "difference": 0.02288037109375
+  },
+  {
+    "scan": "ocr/6_6.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.00567548828125
+  },
+  {
+    "scan": "ocr/6_9.jpg",
+    "best": "exam_images/2_8.jpg",
+    "difference": 0.01984501953125
+  },
+  {
+    "scan": "ocr/2_6.jpg",
+    "best": "exam_images/2_4.jpg",
+    "difference": 0.00459609375
+  },
+  {
+    "scan": "ocr/3_6.jpg",
+    "best": "exam_images/1_7.jpg",
+    "difference": 0.029290234374999998
+  },
+  {
+    "scan": "ocr/4_2.jpg",
+    "best": "exam_images/0_3.jpg",
+    "difference": 0.0192751953125
+  },
+  {
+    "scan": "ocr/4_1.jpg",
+    "best": "exam_images/2_8.jpg",
+    "difference": 0.0215208984375
+  },
+  {
+    "scan": "ocr/2_8.jpg",
+    "best": "exam_images/2_6.jpg",
+    "difference": 0.0008121093750000001
+  }
+]

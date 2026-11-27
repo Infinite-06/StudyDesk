@@ -1,0 +1,1234 @@
+{
+  "basic": [
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 1,
+        "number": 1
+      },
+      {
+        "id": "marxism-basic-a0525d38d3090c2b1965",
+        "course": "马克思主义基本原理",
+        "chapter": "导论",
+        "number": 1,
+        "type": "单选题",
+        "question": "狭义的马克思主义是指:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "马克思恩格斯创立的基本理论基本观点和学说的体系"
+          },
+          {
+            "key": "B",
+            "text": "列宁主义"
+          },
+          {
+            "key": "C",
+            "text": "毛泽东思想"
+          },
+          {
+            "key": "D",
+            "text": "邓小平理论"
+          }
+        ],
+        "answer": "A",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 1,
+            "number": 1
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 1,
+            "number": 1,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第1页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "绪论",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 1,
+        "number": 10
+      },
+      {
+        "id": "marxism-basic-2b4945f474605816517c",
+        "course": "马克思主义基本原理",
+        "chapter": "导论",
+        "number": 10,
+        "type": "单选题",
+        "question": "马克思主义最重要的理论品质是:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "辩证唯物主义与历史唯物主义"
+          },
+          {
+            "key": "B",
+            "text": "实现共产主义社会"
+          },
+          {
+            "key": "C",
+            "text": "致力于实现以劳动人民为主体的最广大人民的根本利益"
+          },
+          {
+            "key": "D",
+            "text": "坚持一切从实际出发,理论联系实际,实事求是,在实践中检验和发展真理"
+          }
+        ],
+        "answer": "D",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 1,
+            "number": 10
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 1,
+            "number": 10,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第1页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "绪论",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 1,
+        "number": 2
+      },
+      {
+        "id": "marxism-basic-c353c1e9c9e6520abcb8",
+        "course": "马克思主义基本原理",
+        "chapter": "导论",
+        "number": 2,
+        "type": "单选题",
+        "question": "马克思主义产生的客观条件是:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "无产阶级作为独立的政治力量登上历史舞台"
+          },
+          {
+            "key": "B",
+            "text": "马克思恩格斯完成了世界观和阶级立场的转变"
+          },
+          {
+            "key": "C",
+            "text": "马克思恩格斯汲取了人类文明的优秀成果"
+          },
+          {
+            "key": "D",
+            "text": "资本主义社会的相当发展和基本矛盾的显现"
+          }
+        ],
+        "answer": "D",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 1,
+            "number": 2
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 1,
+            "number": 2,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第1页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "绪论",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 10,
+        "number": 17
+      },
+      {
+        "id": "marxism-basic-c5fdbf491ac345b05645",
+        "course": "马克思主义基本原理",
+        "chapter": "第一章",
+        "number": 17,
+        "type": "多选题",
+        "question": "“量体裁衣”、“对症下药”所包含的哲理是:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "任何事物都存在着矛盾"
+          },
+          {
+            "key": "B",
+            "text": "切忌“一刀切”"
+          },
+          {
+            "key": "C",
+            "text": "不同质的矛盾用不同的方法来处理"
+          },
+          {
+            "key": "D",
+            "text": "矛盾无处不在,无时不有"
+          }
+        ],
+        "answer": "BC",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 10,
+            "number": 17
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 10,
+            "number": 17,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第10页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第一章",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 20,
+        "number": 11
+      },
+      {
+        "id": "marxism-basic-8efd1fff5f15b57f2c39",
+        "course": "马克思主义基本原理",
+        "chapter": "第二章",
+        "number": 11,
+        "type": "判断题",
+        "question": "感性材料积累到一定程度就会自发地上升到理性认识的高度。",
+        "options": [],
+        "answer": "×",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 20,
+            "number": 11
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 20,
+            "number": 11,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第20页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第二章",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 20,
+        "number": 12
+      },
+      {
+        "id": "marxism-basic-987ac760137eafe089c0",
+        "course": "马克思主义基本原理",
+        "chapter": "第二章",
+        "number": 12,
+        "type": "判断题",
+        "question": "绝对真理和相对真理是两个不同的真理。",
+        "options": [],
+        "answer": "×",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 20,
+            "number": 12
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 20,
+            "number": 12,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第20页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第二章",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 29,
+        "number": 6
+      },
+      {
+        "id": "marxism-basic-f72dc74ef72183748bc7",
+        "course": "马克思主义基本原理",
+        "chapter": "第四章",
+        "number": 6,
+        "type": "单选题",
+        "question": "商品价值在本质上体现了:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "一般人类劳动"
+          },
+          {
+            "key": "B",
+            "text": "抽象劳动"
+          },
+          {
+            "key": "C",
+            "text": "具体劳动"
+          },
+          {
+            "key": "D",
+            "text": "生产者之间的一定的社会关系"
+          }
+        ],
+        "answer": "D",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 29,
+            "number": 6
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 29,
+            "number": 6,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第29页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第四章",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 38,
+        "number": 7
+      },
+      {
+        "id": "marxism-basic-0310214fd0206840a9b4",
+        "course": "马克思主义基本原理",
+        "chapter": "第四章",
+        "number": 7,
+        "type": "判断题",
+        "question": "超额剩余价值的产生是全社会提高劳动生产率的结果。",
+        "options": [],
+        "answer": "×",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 38,
+            "number": 7
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 38,
+            "number": 7,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第38页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第四章",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 38,
+        "number": 8
+      },
+      {
+        "id": "marxism-basic-fcbe649404eb37124661",
+        "course": "马克思主义基本原理",
+        "chapter": "第四章",
+        "number": 8,
+        "type": "判断题",
+        "question": "生产资料资本主义私人占有和生产社会化之间的矛盾是资本主义的基本矛盾。",
+        "options": [],
+        "answer": "√",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 38,
+            "number": 8
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 38,
+            "number": 8,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第38页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第四章",
+        "reviewIssues": []
+      }
+    ],
+    [
+      {
+        "file": "马原考试题库（选择，多选，判断）.pdf",
+        "page": 38,
+        "number": 9
+      },
+      {
+        "id": "marxism-basic-1555c8bd10d00949757c",
+        "course": "马克思主义基本原理",
+        "chapter": "第四章",
+        "number": 9,
+        "type": "判断题",
+        "question": "使用价值是交换价值的物质承担者。",
+        "options": [],
+        "answer": "√",
+        "sources": [
+          {
+            "file": "马原考试题库（选择，多选，判断）.pdf",
+            "page": 38,
+            "number": 9
+          },
+          {
+            "file": "马原题库 (1).pdf",
+            "page": 38,
+            "number": 9,
+            "mappedBy": "前38页正文逐页文本完全一致"
+          }
+        ],
+        "source": "马原考试题库（选择，多选，判断）.pdf · 第38页",
+        "reviewStatus": "分章题目与独立答案表对应",
+        "needsReview": false,
+        "editorialReviewed": false,
+        "explanation": "",
+        "sourceChapter": "第四章",
+        "reviewIssues": []
+      }
+    ]
+  ],
+  "23": [
+    [
+      {
+        "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 1,
+        "number": "1"
+      },
+      {
+        "id": "marxism-0baf062e21ad9e414085",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 336,
+        "type": "判断题",
+        "question": "资产阶级意识形态的核心是政治思想和法律思想。()",
+        "options": [],
+        "answer": "√",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第1页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "1"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "1"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 71,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 73,
+            "number": "4"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 1,
+        "number": "1"
+      },
+      {
+        "id": "marxism-0baf062e21ad9e414085",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 336,
+        "type": "判断题",
+        "question": "资产阶级意识形态的核心是政治思想和法律思想。()",
+        "options": [],
+        "answer": "√",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第1页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "1"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "1"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 71,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 73,
+            "number": "4"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 1,
+        "number": "2"
+      },
+      {
+        "id": "marxism-b642a5e61d100105cbc7",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 337,
+        "type": "判断题",
+        "question": "无产阶级的科学世界观和方法论是辩证唯物主义和历史唯物主义。()",
+        "options": [],
+        "answer": "√",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第1页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "2"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 30,
+            "number": "1"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "2"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 74,
+            "number": "1"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 109,
+            "number": "7"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "2"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 30,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "2"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 74,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 109,
+            "number": "7"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 71,
+            "number": "2"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 73,
+            "number": "1"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 106,
+            "number": "7"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 38,
+        "number": "5"
+      },
+      {
+        "id": "marxism-140c19818815d2068183",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 452,
+        "type": "判断题",
+        "question": "社会再生产的核心问题是价值的创造。()",
+        "options": [],
+        "answer": "×",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第13页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 13,
+            "number": "5"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 38,
+            "number": "5"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 93,
+            "number": "10"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 13,
+            "number": "5"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 38,
+            "number": "5"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 93,
+            "number": "10"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 90,
+            "number": "10"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 75,
+        "number": "3"
+      },
+      {
+        "id": "marxism-9f4dd6879d21df442c2f",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 339,
+        "type": "判断题",
+        "question": "马克思主义生命力的根源在于以实践为基础的科学性与革命性的统一。()",
+        "options": [],
+        "answer": "√",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第1页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "4"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 47,
+            "number": "7"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "4"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "3"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 47,
+            "number": "7"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "3"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 71,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 73,
+            "number": "3"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 75,
+        "number": "3"
+      },
+      {
+        "id": "marxism-9f4dd6879d21df442c2f",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 339,
+        "type": "判断题",
+        "question": "马克思主义生命力的根源在于以实践为基础的科学性与革命性的统一。()",
+        "options": [],
+        "answer": "√",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第1页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "4"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 47,
+            "number": "7"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "4"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "3"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 1,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 47,
+            "number": "7"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 72,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 75,
+            "number": "3"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 71,
+            "number": "4"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 73,
+            "number": "3"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 96,
+        "number": "8"
+      },
+      {
+        "id": "marxism-8b41cff191f0965620c3",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 483,
+        "type": "单选题",
+        "question": "国家垄断资本主义能够:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "消灭私人垄断资本"
+          },
+          {
+            "key": "B",
+            "text": "实行计划经济,消灭危机"
+          },
+          {
+            "key": "C",
+            "text": "消灭资本主义基本矛盾"
+          },
+          {
+            "key": "D",
+            "text": "在不改变资本主义制度的前提下,对生产关系进行某些调整"
+          }
+        ],
+        "answer": "D",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第16页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 16,
+            "number": "6"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 96,
+            "number": "8"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 16,
+            "number": "6"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 47,
+            "number": "11"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 96,
+            "number": "8"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 93,
+            "number": "8"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 124,
+        "number": "59"
+      },
+      {
+        "id": "marxism-4543a3a74951d17c1c4b",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 356,
+        "type": "多选题",
+        "question": "马克思主义产生的直接理论渊源是:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "德国古典哲学"
+          },
+          {
+            "key": "B",
+            "text": "英国古典政治经济学"
+          },
+          {
+            "key": "C",
+            "text": "法国英国的空想社会主义"
+          },
+          {
+            "key": "D",
+            "text": "法国启蒙思想"
+          }
+        ],
+        "answer": "ABC",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第3页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 3,
+            "number": "21"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 29,
+            "number": "54"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 37,
+            "number": "51"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 74,
+            "number": "22"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 76,
+            "number": "15"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 108,
+            "number": "56"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 116,
+            "number": "57"
+          },
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 124,
+            "number": "59"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 3,
+            "number": "21"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 29,
+            "number": "54"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 37,
+            "number": "51"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 74,
+            "number": "22"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 76,
+            "number": "15"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 108,
+            "number": "56"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 116,
+            "number": "57"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 124,
+            "number": "59"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 73,
+            "number": "22"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 74,
+            "number": "15"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 105,
+            "number": "56"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 113,
+            "number": "57"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 121,
+            "number": "59"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 124,
+        "number": "60"
+      },
+      {
+        "id": "marxism-61cbf9cea659a2341c68",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 771,
+        "type": "多选题",
+        "question": "下属现象中属于共产主义社会特征的有:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "社会财富极大丰富,消费品按需分配"
+          },
+          {
+            "key": "B",
+            "text": "社会财富极大丰富,消费品按劳分配"
+          },
+          {
+            "key": "C",
+            "text": "社会关系高度和谐,人们的精神境界极大提高"
+          },
+          {
+            "key": "D",
+            "text": "每个人自由而全面的发展二."
+          }
+        ],
+        "answer": "ACD",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第124页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 124,
+            "number": "60"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 124,
+            "number": "60"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 121,
+            "number": "60"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ],
+    [
+      {
+        "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+        "page": 124,
+        "number": "60"
+      },
+      {
+        "id": "marxism-61cbf9cea659a2341c68",
+        "course": "马克思主义基本原理",
+        "chapter": "综合套卷",
+        "number": 771,
+        "type": "多选题",
+        "question": "下属现象中属于共产主义社会特征的有:()",
+        "options": [
+          {
+            "key": "A",
+            "text": "社会财富极大丰富,消费品按需分配"
+          },
+          {
+            "key": "B",
+            "text": "社会财富极大丰富,消费品按劳分配"
+          },
+          {
+            "key": "C",
+            "text": "社会关系高度和谐,人们的精神境界极大提高"
+          },
+          {
+            "key": "D",
+            "text": "每个人自由而全面的发展二."
+          }
+        ],
+        "answer": "ACD",
+        "source": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf · 第124页",
+        "sources": [
+          {
+            "file": "马原题\\马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 124,
+            "number": "60"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 124,
+            "number": "60"
+          },
+          {
+            "file": "马原题/马原23版 期末考试题库【103页】(1)(1).pdf",
+            "page": 121,
+            "number": "60"
+          }
+        ],
+        "reviewStatus": "原文答案已提取",
+        "needsReview": false,
+        "explanation": "",
+        "editorialReviewed": false,
+        "reviewIssues": [],
+        "sourceChapter": "综合练习"
+      }
+    ]
+  ]
+}

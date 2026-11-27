@@ -1,0 +1,38 @@
+# Dependencies and generated applications
+node_modules/
+dist/
+dist-electron/
+release/
+release-personal/
+delivery/
+coverage/
+qa/
+test-results/
+playwright-report/
+
+# Personal learning records (local migration only)
+seed/question_notes.json
+seed/wrong_records.json
+seed/test_progress.json
+study-state.json
+study-state.json.*
+*.backup.json
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.npmrc
+
+# Editor, OS and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.tsbuildinfo
+.vscode/
+.idea/

@@ -1,0 +1,372 @@
+[
+  {
+    "id": "marxism-2019-judge-1",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "判断题",
+    "question": "实践是检验认识真理性的唯一标准。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 3,
+        "number": 1,
+        "answerPage": 7
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 3,
+        "number": 1
+      }
+    ],
+    "source": "2019年期末卷 · 第3页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-2",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "判断题",
+    "question": "相对生产过剩是资本主义经济危机爆发的根本原因。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 3,
+        "number": 2,
+        "answerPage": 7
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 3,
+        "number": 2
+      }
+    ],
+    "source": "2019年期末卷 · 第3页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-3",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "判断题",
+    "question": "雇佣工人的剩余劳动是剩余价值创造的唯一源泉。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 3,
+        "number": 3,
+        "answerPage": 7
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 3,
+        "number": 3
+      }
+    ],
+    "source": "2019年期末卷 · 第3页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-4",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "判断题",
+    "question": "国家垄断资本主义的出现并没有根本改变垄断资本主义的性质。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 3,
+        "number": 4,
+        "answerPage": 7
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 3,
+        "number": 4
+      }
+    ],
+    "source": "2019年期末卷 · 第3页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-5",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "判断题",
+    "question": "在共产主义社会，劳动不再是单纯的谋生手段，而成为“生活的第一需要”。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 3,
+        "number": 5,
+        "answerPage": 7
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 3,
+        "number": 5
+      }
+    ],
+    "source": "2019年期末卷 · 第3页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-6",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "判断题",
+    "question": "人民群众和英雄人物共同创造历史。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 11,
+        "number": 1,
+        "answerPage": 15
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 11,
+        "number": 1
+      }
+    ],
+    "source": "2019年期末卷 · 第11页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-7",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "判断题",
+    "question": "《共产党宣言》是无产阶级运动的革命纲领，因此通篇都能看出对资本主义和资产阶级的批判。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 11,
+        "number": 2,
+        "answerPage": 15
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 11,
+        "number": 2
+      }
+    ],
+    "source": "2019年期末卷 · 第11页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-8",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "判断题",
+    "question": "因为政治上层建筑是在一定的意识形态指导下建立的，所以意识形态在上层建筑中居主导地位。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 11,
+        "number": 3,
+        "answerPage": 15
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 11,
+        "number": 3
+      }
+    ],
+    "source": "2019年期末卷 · 第11页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-9",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "判断题",
+    "question": "国家垄断资本主义的产生是垄断资本主义生产关系的部分质变。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 11,
+        "number": 4,
+        "answerPage": 15
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 11,
+        "number": 4
+      }
+    ],
+    "source": "2019年期末卷 · 第11页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2019-judge-10",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "判断题",
+    "question": "“无人工厂”的出现说明科学技术已成为独立的剩余价值源泉。",
+    "options": [
+      {
+        "key": "A",
+        "text": "正确"
+      },
+      {
+        "key": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/2019年马原期末卷.pdf",
+        "page": 11,
+        "number": 5,
+        "answerPage": 15
+      },
+      {
+        "file": "马原题库/马原/马原资料/马原资料/17-19马原真题(1).pdf",
+        "page": 11,
+        "number": 5
+      }
+    ],
+    "source": "2019年期末卷 · 第11页",
+    "needsReview": false,
+    "editorialReviewed": true,
+    "reviewStatus": "原页明确只打勾叉，按客观判断题收录，评分页核对",
+    "explanation": ""
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "id": "marxism-2021-单选题-1",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "单选题",
+    "question": "划分唯物史观与唯心史观的根本标准是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "是否承认阶级斗争"
+      },
+      {
+        "key": "B",
+        "text": "是否承认社会历史的规律性"
+      },
+      {
+        "key": "C",
+        "text": "是否承认社会意识的能动作用"
+      },
+      {
+        "key": "D",
+        "text": "是否承认社会存在决定社会意识"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "1",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-2",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "单选题",
+    "question": "唯物辩证法的对立统一规律揭示了事物发展的（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "方向和道路"
+      },
+      {
+        "key": "B",
+        "text": "形式和状态"
+      },
+      {
+        "key": "C",
+        "text": "结构和功能"
+      },
+      {
+        "key": "D",
+        "text": "源泉和动力"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "2",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-3",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "单选题",
+    "question": "价值规律是商品经济的基本规律，它的作用是通过（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "生产者之间的竞争实现的"
+      },
+      {
+        "key": "B",
+        "text": "消费者之间的竞争实现的"
+      },
+      {
+        "key": "C",
+        "text": "生产者和消费者之间的竞争实现的"
+      },
+      {
+        "key": "D",
+        "text": "价格机制、竞争机制实现的"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "3",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-4",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "单选题",
+    "question": "全部马克思主义学说的理论基础是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "科学社会主义"
+      },
+      {
+        "key": "B",
+        "text": "马克思主义哲学"
+      },
+      {
+        "key": "C",
+        "text": "马克思主义政治经济学"
+      },
+      {
+        "key": "D",
+        "text": "无产阶级革命的学说"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "4",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-5",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "单选题",
+    "question": "唯物辩证法认为，事物发展的规律是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "思维对事物本质的概括和反映"
+      },
+      {
+        "key": "B",
+        "text": "用来整理感性材料的思维形式"
+      },
+      {
+        "key": "C",
+        "text": "事物内在的本质的稳定的联系"
+      },
+      {
+        "key": "D",
+        "text": "事物联系和发展的基本环节"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "5",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-6",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 6,
+    "type": "单选题",
+    "question": "唯物辩证法的总特征是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "联系的观点和发展的观点"
+      },
+      {
+        "key": "B",
+        "text": "矛盾的对立面又统一又斗争的观点"
+      },
+      {
+        "key": "C",
+        "text": "唯物辩证法的范畴体系"
+      },
+      {
+        "key": "D",
+        "text": "运动和静止辩证统一的观点"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "6",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-7",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 7,
+    "type": "单选题",
+    "question": "法国科学家巴斯德说：“在观察事物之际，机遇偏爱有准备的头脑。”意指（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "人们对每一件事情都要细心观察"
+      },
+      {
+        "key": "B",
+        "text": "人们在认识事物时要有理性的指导"
+      },
+      {
+        "key": "C",
+        "text": "人们获得感性经验的重要性"
+      },
+      {
+        "key": "D",
+        "text": "人们要充分发挥主观能动性"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "7",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-8",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 8,
+    "type": "单选题",
+    "question": "一种认识是不是真理，要看它（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "能否满足人的需要"
+      },
+      {
+        "key": "B",
+        "text": "能否被多数人认可"
+      },
+      {
+        "key": "C",
+        "text": "能否付诸实践"
+      },
+      {
+        "key": "D",
+        "text": "能否在实践中最终取得预期效果"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "8",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-9",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 9,
+    "type": "单选题",
+    "question": "国家垄断资本主义的产生和发展，从根本上说是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "国内市场竞争的结果"
+      },
+      {
+        "key": "B",
+        "text": "国际竞争激烈化的结果"
+      },
+      {
+        "key": "C",
+        "text": "垄断统治加强的结果"
+      },
+      {
+        "key": "D",
+        "text": "生产社会化和资本主义私人占有制之间的矛盾发展的结果"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 1,
+        "number": "9",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-10",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 10,
+    "type": "单选题",
+    "question": "古人说：“白马非马”这种说法的错误在于割裂了（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "矛盾的斗争性和同一性的关系"
+      },
+      {
+        "key": "B",
+        "text": "矛盾的普遍性和特殊性的关系"
+      },
+      {
+        "key": "C",
+        "text": "主要矛盾和次要矛盾的关系"
+      },
+      {
+        "key": "D",
+        "text": "矛盾的主要方面和次要方面的关系"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "10",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-11",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 11,
+    "type": "单选题",
+    "question": "社会主义实现由空想到科学发展的标志是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "《共产党宣言》的发表"
+      },
+      {
+        "key": "B",
+        "text": "“共产主义者同盟”的建立"
+      },
+      {
+        "key": "C",
+        "text": "空想社会主义理想的破灭"
+      },
+      {
+        "key": "D",
+        "text": "无产阶级革命的胜利"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "11",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-12",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 12,
+    "type": "单选题",
+    "question": "劳动力商品的使用价值的特点是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "能够转移自身价值"
+      },
+      {
+        "key": "B",
+        "text": "能够创造比自身价值更大的价值"
+      },
+      {
+        "key": "C",
+        "text": "随使用价值消失，价值也消失"
+      },
+      {
+        "key": "D",
+        "text": "只是生产商品的使用价值"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "12",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-13",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 13,
+    "type": "单选题",
+    "question": "“防微杜渐”的哲学依据是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "对立统一规律"
+      },
+      {
+        "key": "B",
+        "text": "否定之否定规律"
+      },
+      {
+        "key": "C",
+        "text": "质量互变规律"
+      },
+      {
+        "key": "D",
+        "text": "矛盾普遍性和特殊性辩证关系原理"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "13",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-14",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 14,
+    "type": "单选题",
+    "question": "资本主义的生产过程是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "劳动过程和价值增殖过程的统一"
+      },
+      {
+        "key": "B",
+        "text": "劳动过程和价值形成过程的统一"
+      },
+      {
+        "key": "C",
+        "text": "价值形成过程和价值增殖过程的统一"
+      },
+      {
+        "key": "D",
+        "text": "价值转移过程和价值形成过程的统一"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "14",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-单选题-15",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 15,
+    "type": "单选题",
+    "question": "商品的本质属性是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用价值"
+      },
+      {
+        "key": "B",
+        "text": "交换价值"
+      },
+      {
+        "key": "C",
+        "text": "价值"
+      },
+      {
+        "key": "D",
+        "text": "价格"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "15",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-多选题-1",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "多选题",
+    "question": "在商品经济运行中，价值、价格和供求三者之间的关系是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "价格受供求关系影响，围绕价格上下波动"
+      },
+      {
+        "key": "B",
+        "text": "价格受价值影响，随供求关系变化而变化"
+      },
+      {
+        "key": "C",
+        "text": "价格由价值决定，反映价值并反映供求关系"
+      },
+      {
+        "key": "D",
+        "text": "价格由价值决定，反映价值，但不反映供求关系"
+      },
+      {
+        "key": "E",
+        "text": "价格由价值决定，受供求关系影响并制约供求关系"
+      }
+    ],
+    "answer": "CE",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "1",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-多选题-2",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "多选题",
+    "question": "资本主义社会生产剩余价值的最基本的方法是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "绝对剩余价值生产"
+      },
+      {
+        "key": "B",
+        "text": "一般剩余价值生产"
+      },
+      {
+        "key": "C",
+        "text": "相对剩余价值生产"
+      },
+      {
+        "key": "D",
+        "text": "超额剩余价值生产"
+      },
+      {
+        "key": "E",
+        "text": "劳动力价值的生产"
+      }
+    ],
+    "answer": "AC",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "2",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-多选题-3",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "多选题",
+    "question": "马克思主义产生的直接理论渊源是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "德国古典哲学"
+      },
+      {
+        "key": "B",
+        "text": "英国古典政治经济学"
+      },
+      {
+        "key": "C",
+        "text": "法国英国的空想社会主义"
+      },
+      {
+        "key": "D",
+        "text": "法国启蒙思想"
+      },
+      {
+        "key": "E",
+        "text": "英国的经验论和欧洲大陆的唯理论"
+      }
+    ],
+    "answer": "ABC",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "3",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-多选题-4",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "多选题",
+    "question": "社会主义发展史上的几次飞跃是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "19世纪中叶，社会主义从空想到科学的发展"
+      },
+      {
+        "key": "B",
+        "text": "20世纪初，社会主义从理论到制度的建立"
+      },
+      {
+        "key": "C",
+        "text": "社会主义从一国实践发展到多国实践"
+      },
+      {
+        "key": "D",
+        "text": "推动社会进步的力量"
+      },
+      {
+        "key": "E",
+        "text": "社会的物质文明与精神文明建设"
+      }
+    ],
+    "answer": "ABC",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "4",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  },
+  {
+    "id": "marxism-2021-多选题-5",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "多选题",
+    "question": "辩证的否定是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "事物的外在否定"
+      },
+      {
+        "key": "B",
+        "text": "对旧事物的全盘否定"
+      },
+      {
+        "key": "C",
+        "text": "主观任意的否定"
+      },
+      {
+        "key": "D",
+        "text": "既克服又保留"
+      },
+      {
+        "key": "E",
+        "text": "事物的发展环节和联系环节的统一"
+      }
+    ],
+    "answer": "DE",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2021.pdf",
+        "page": 2,
+        "number": "5",
+        "answerPage": 7
+      }
+    ],
+    "source": "马原题\\马原试卷2021.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第7页"
+  }
+]

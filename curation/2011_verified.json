@@ -1,0 +1,822 @@
+[
+  {
+    "id": "marxism-2011-1",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "单选题",
+    "question": "商品的本质属性是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "使用价值"
+      },
+      {
+        "key": "B",
+        "text": "交换价值"
+      },
+      {
+        "key": "C",
+        "text": "价值"
+      },
+      {
+        "key": "D",
+        "text": "价格"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 1,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-2",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "单选题",
+    "question": "社会历史观的基本问题是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "人类社会发展的总趋势是什么的问题"
+      },
+      {
+        "key": "B",
+        "text": "社会存在和社会意识的关系问题"
+      },
+      {
+        "key": "C",
+        "text": "人类社会发展的根本动力是什么的问题"
+      },
+      {
+        "key": "D",
+        "text": "物质资料生产与人口自身生产的关系问题"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 2,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-3",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "单选题",
+    "question": "马克思主义认为，物质的唯一特性是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "实物性"
+      },
+      {
+        "key": "B",
+        "text": "客观的规律性"
+      },
+      {
+        "key": "C",
+        "text": "内部的矛盾性"
+      },
+      {
+        "key": "D",
+        "text": "客观实在性"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 3,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-4",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "单选题",
+    "question": "资本主义经济危机呈现周期性的原因在于（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "资本主义基本矛盾"
+      },
+      {
+        "key": "B",
+        "text": "资本主义基本矛盾运动的特点"
+      },
+      {
+        "key": "C",
+        "text": "资本主义基本矛盾的不断加深"
+      },
+      {
+        "key": "D",
+        "text": "资本主义再生产的周期性"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 4,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-5",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "单选题",
+    "question": "“人都是自私的”的观点错误在于它（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "不符合“人之初，性本善”的观点"
+      },
+      {
+        "key": "B",
+        "text": "违背人有追求自由、平等、幸福的观点"
+      },
+      {
+        "key": "C",
+        "text": "把人的自然属性当作人的本质"
+      },
+      {
+        "key": "D",
+        "text": "违背了“人的本质在其现实性上是一切社会关系的总和”的科学论断"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 5,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-6",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 6,
+    "type": "单选题",
+    "question": "未来学家尼葛洛庞帝说：“预测未来的最好办法就是把它创造出来”。从认识与实践的关系看，这句话对我们的启示是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "认识总是滞后于实践"
+      },
+      {
+        "key": "B",
+        "text": "实践是认识的先导"
+      },
+      {
+        "key": "C",
+        "text": "实践高于认识"
+      },
+      {
+        "key": "D",
+        "text": "实践与认识是合一的"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 6,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-7",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 7,
+    "type": "单选题",
+    "question": "一种认识是不是真理，要看它（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "能否满足人的需要"
+      },
+      {
+        "key": "B",
+        "text": "能否被多数人认可"
+      },
+      {
+        "key": "C",
+        "text": "能否付诸实践"
+      },
+      {
+        "key": "D",
+        "text": "能否在实践中最终取得预期效果"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 7,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-8",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 8,
+    "type": "单选题",
+    "question": "国家垄断资本主义的产生和发展，从根本上说是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "国内市场竞争的结果"
+      },
+      {
+        "key": "B",
+        "text": "国际竞争激烈化的结果"
+      },
+      {
+        "key": "C",
+        "text": "垄断统治加强的结果"
+      },
+      {
+        "key": "D",
+        "text": "生产社会化和资本主义私人占有制之间矛盾发展的结果"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 8,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-9",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 9,
+    "type": "单选题",
+    "question": "“心诚则灵，心不诚则不灵”的说法是（）的观点",
+    "options": [
+      {
+        "key": "A",
+        "text": "主张物质和意识具有统一性的辩证唯物主义"
+      },
+      {
+        "key": "B",
+        "text": "主张思想就是物质的庸俗唯物主义"
+      },
+      {
+        "key": "C",
+        "text": "认为世界是绝对精神外化的客观唯物主义"
+      },
+      {
+        "key": "D",
+        "text": "夸大了意识能动作用的唯心主义"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 1,
+        "number": 9,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第1页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-10",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 10,
+    "type": "单选题",
+    "question": "社会主义实现由空想到科学发展的标志是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "《共产党宣言》的发表"
+      },
+      {
+        "key": "B",
+        "text": "“共产主义者同盟”的建立"
+      },
+      {
+        "key": "C",
+        "text": "空想社会主义理想的破灭"
+      },
+      {
+        "key": "D",
+        "text": "无产阶级革命的胜利"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 10,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-11",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 11,
+    "type": "单选题",
+    "question": "资本主义再生产过程的实质是（）的统一",
+    "options": [
+      {
+        "key": "A",
+        "text": "劳动过程和价值形成过程"
+      },
+      {
+        "key": "B",
+        "text": "劳动过程和价值增殖过程"
+      },
+      {
+        "key": "C",
+        "text": "物质资料再生产与资本主义生产关系再生产"
+      },
+      {
+        "key": "D",
+        "text": "物质资料再生产与劳动力再生产"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 11,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-12",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 12,
+    "type": "单选题",
+    "question": "正确反映资本家对工人剥削程度的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "剩余价值量的多少"
+      },
+      {
+        "key": "B",
+        "text": "工人工资的多少"
+      },
+      {
+        "key": "C",
+        "text": "剩余价值率的高低"
+      },
+      {
+        "key": "D",
+        "text": "利润率的高低"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 12,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-13",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 13,
+    "type": "单选题",
+    "question": "“一把钥匙开一把锁”，这句话强调的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "要承认事物的客观性"
+      },
+      {
+        "key": "B",
+        "text": "要承认事物运动的规律性"
+      },
+      {
+        "key": "C",
+        "text": "要注重分析矛盾的普遍性"
+      },
+      {
+        "key": "D",
+        "text": "要注重分析矛盾的特殊性"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 13,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-14",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 14,
+    "type": "单选题",
+    "question": "“任何英雄人物的历史作用都不能超出他们所处的历史条件所许可的范围”，这种看法是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "宿命论的观点"
+      },
+      {
+        "key": "B",
+        "text": "机械论的观点"
+      },
+      {
+        "key": "C",
+        "text": "历史循环论的观点"
+      },
+      {
+        "key": "D",
+        "text": "历史唯物论的观点"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 14,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-15",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 15,
+    "type": "单选题",
+    "question": "马克思通过对资本主义生产中价值增殖过程分析，把雇佣工人劳动时间分为（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "生产使用价值时间和生产价值时间"
+      },
+      {
+        "key": "B",
+        "text": "生产生产资料价值时间和生产剩余价值时间"
+      },
+      {
+        "key": "C",
+        "text": "转移旧价值时间和创造新价值时间"
+      },
+      {
+        "key": "D",
+        "text": "再生产劳动力价值时间和生产剩余价值时间"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 15,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-16",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "多选题",
+    "question": "下列态度中，违背辩证法的否定观的有（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "对传统文化批判地继承的态度"
+      },
+      {
+        "key": "B",
+        "text": "对传统文化全盘继承的态度"
+      },
+      {
+        "key": "C",
+        "text": "对外国文化有分析、有批判地借鉴和吸收的态度"
+      },
+      {
+        "key": "D",
+        "text": "对外国文化照搬照抄的态度"
+      },
+      {
+        "key": "E",
+        "text": "对传统文化和外国文化全盘抛弃的态度"
+      }
+    ],
+    "answer": "BDE",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 1,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-17",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "多选题",
+    "question": "马克思恩格斯最重要的理论贡献是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "辩证法"
+      },
+      {
+        "key": "B",
+        "text": "劳动价值论"
+      },
+      {
+        "key": "C",
+        "text": "唯物史观"
+      },
+      {
+        "key": "D",
+        "text": "剩余价值学说"
+      },
+      {
+        "key": "E",
+        "text": "唯心史观"
+      }
+    ],
+    "answer": "CD",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 2,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-18",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "多选题",
+    "question": "经济基础和上层建筑的辩证关系主要表现在（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "上层建筑不能先于经济基础产生"
+      },
+      {
+        "key": "B",
+        "text": "上层建筑的变化决定经济基础的变化"
+      },
+      {
+        "key": "C",
+        "text": "经济基础决定上层建筑的产生、性质和发展变化"
+      },
+      {
+        "key": "D",
+        "text": "上层建筑反作用于经济基础并为它服务"
+      },
+      {
+        "key": "E",
+        "text": "经济基础与上层建筑相互作用构成矛盾运动"
+      }
+    ],
+    "answer": "CDE",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 3,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-19",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "多选题",
+    "question": "马克思主义认识论认为，认识的辩证过程是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "从相对真理到绝对真理的发展"
+      },
+      {
+        "key": "B",
+        "text": "从间接经验到直接经验的转化"
+      },
+      {
+        "key": "C",
+        "text": "实践——认识——实践的无限循环"
+      },
+      {
+        "key": "D",
+        "text": "从抽象到具体再到抽象的上升运动"
+      },
+      {
+        "key": "E",
+        "text": "从感性认识到理性认识，再从理性认识到实践"
+      }
+    ],
+    "answer": "ACE",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 4,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  },
+  {
+    "id": "marxism-2011-20",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "多选题",
+    "question": "资本主义社会生产剩余价值最基本的方法是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "绝对剩余价值生产"
+      },
+      {
+        "key": "B",
+        "text": "一般剩余价值生产"
+      },
+      {
+        "key": "C",
+        "text": "相对剩余价值生产"
+      },
+      {
+        "key": "D",
+        "text": "超额剩余价值生产"
+      },
+      {
+        "key": "E",
+        "text": "劳动力价值的生产"
+      }
+    ],
+    "answer": "AC",
+    "sources": [
+      {
+        "file": "马原题/马原试卷2011.pdf",
+        "page": 2,
+        "number": 5,
+        "answerPage": 7
+      }
+    ],
+    "source": "2011试卷 · 第2页",
+    "needsReview": false,
+    "reviewStatus": "扫描原页逐题阅读，评分标准第7页核对",
+    "editorialReviewed": true,
+    "explanation": ""
+  }
+]

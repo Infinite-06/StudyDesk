@@ -1,0 +1,1146 @@
+[
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 92,
+    "index": 0,
+    "question": "马克思主义理论从狭义上说是()。",
+    "answer": "C",
+    "answerPage": 92,
+    "evidenceImage": "ocr/copy_92.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-d500205e94188e6ada38",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 92,
+    "index": 1,
+    "question": "全部马克思主义学说的理论结论是()。",
+    "answer": "A",
+    "answerPage": 92,
+    "evidenceImage": "ocr/copy_92.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-bdb2c50e591b3b0d1266",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 94,
+    "index": 17,
+    "question": "马克思主义诞生于19世纪40年代,到那时.资本主义的发展已经经历过()C",
+    "answer": "ABC",
+    "answerPage": 94,
+    "evidenceImage": "ocr/copy_94.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABC",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-56383d28a954553ae4a2",
+        "answer": "ABC",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "绪论",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 94,
+    "index": 18,
+    "question": "作为一个完整的科学体系,马克思主义理论体系的三个主要组成部分是()。",
+    "answer": "BCD",
+    "answerPage": 94,
+    "evidenceImage": "ocr/copy_94.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "BCD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-e2311ca8b3d39c691cb3",
+        "answer": "BCD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 97,
+    "index": 28,
+    "question": "列宁对辩证唯物主义物质范畴的定义是通过()。",
+    "answer": "A",
+    "answerPage": 97,
+    "evidenceImage": "ocr/copy_97.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-cb0ed5f058f62ee697bb",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 97,
+    "index": 29,
+    "question": "相信意念移物”,甚至相信可以用意念来直接改变物质结构,就是信奉()。",
+    "answer": "A",
+    "answerPage": 97,
+    "evidenceImage": "ocr/copy_97.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-60fb78dcec7a672c57cd",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 97,
+    "index": 30,
+    "question": "唯物辩证法认为,事物发展的规律是()。",
+    "answer": "C",
+    "answerPage": 97,
+    "evidenceImage": "ocr/copy_97.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "C",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-38944a298b447326b6a5",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 4,
+    "page": 97,
+    "index": 31,
+    "question": "唯物辩证法的否定之否定规律揭示了事物发展的()。",
+    "answer": "A",
+    "answerPage": 97,
+    "evidenceImage": "ocr/copy_97.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-8099b5b27adbb1f75b65",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 5,
+    "page": 97,
+    "index": 32,
+    "question": "认为“任何一个事物都和物质世界的其他事物处千普遍联系之中\".是()c",
+    "answer": "A",
+    "answerPage": 98,
+    "evidenceImage": "ocr/copy_98.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-3f74f51e3883c70fc9e7",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 102,
+    "index": 91,
+    "question": "西周未年思想家史伯说:”和实生物屉]则不继,以它平它谓之和,故能丰长而物归之。”这里所包含的辩证法思想有()。",
+    "answer": "ABCE",
+    "answerPage": 102,
+    "evidenceImage": "ocr/copy_102.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABCE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-33b41c35a5896d4a6140",
+        "answer": "ABCE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 102,
+    "index": 92,
+    "question": "鲁迅说过:\"描神画鬼,毫无对证,本可以专靠神思,所谓`天马行空'似地挥写了。然而他们写出来的却是三只眼、长脖子,也就是在正常的人体身上增加了眼睛一只,拉长了颈子二三尺而已。”这段话说明,人们头脑中的鬼神观念是()。",
+    "answer": "BDE",
+    "answerPage": 103,
+    "evidenceImage": "ocr/copy_103.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "BDE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-83be359109e8d52d1187",
+        "answer": "BDE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 103,
+    "index": 93,
+    "question": "矛盾同一性在事物发展中的作用表现为()。",
+    "answer": "ABD",
+    "answerPage": 103,
+    "evidenceImage": "ocr/copy_103.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-b857d06318c3a9e4924c",
+        "answer": "ABD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 4,
+    "page": 103,
+    "index": 94,
+    "question": "从上世纪70年代至今,商务印书馆先后出版了多个版本的《新华字典》、删除了一些旧的词条,增加了一些新的词条,并对若干词条的词义做了修改。例如1971年版对科举这个词的解释是:“从隋唐到清代的封建王朝为了维护其反动统治而设立分科考生文武官吏后备人员的制度\",1992年版删去“反动”二字,1998版又删去”为了维护其统治而设立\",直到2008年版删去了这句话。一本小字典记载着词语的发展变化,也记录了时代前进的印证,字典词条释义的变化表明人们的意识()。",
+    "answer": "ACD",
+    "answerPage": 103,
+    "evidenceImage": "ocr/copy_103.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ACD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-c4eb7ecfcbc36715389a",
+        "answer": "ACD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 5,
+    "page": 103,
+    "index": 95,
+    "question": "据媒体报道,美国哥伦比亚大学的社会学家利用互联网技术做了一次实验,证明只要通过“电子邮件的6次信息接力”,一个人就可以联系上世界上任何一个陌生人。这表明()。",
+    "answer": "ACE",
+    "answerPage": 103,
+    "evidenceImage": "ocr/copy_103.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ACE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-122f9e03b69799619619",
+        "answer": "ACE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 109,
+    "index": 128,
+    "question": "一种认识是不是真理,要看它()。",
+    "answer": "D",
+    "answerPage": 110,
+    "evidenceImage": "ocr/copy_110.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "D",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-68c9329719d610fb4b75",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 110,
+    "index": 129,
+    "question": "法国科学家路易·巴斯德说:”在观察事物之际,机遇偏爱有准备的头脑。”这句话强调()o",
+    "answer": "B",
+    "answerPage": 110,
+    "evidenceImage": "ocr/copy_110.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "B",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-0dd4d178f34e982e2881",
+        "answer": "B",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 110,
+    "index": 130,
+    "question": "未来学家尼葛洛庞帝说:\"预测未来的最好办法,就是把它创造出来。”从认识与实践的关系看,这句话对我们的启示是()",
+    "answer": "C",
+    "answerPage": 110,
+    "evidenceImage": "ocr/copy_110.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "C",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-bc51dc40d17c6fd5be4b",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 113,
+    "index": 165,
+    "question": "同一棵大树今在木匠的眼中是木材,画家看到的是色彩和色涸,植物学家看到的是它的形态特征,这是巾于(),",
+    "answer": "ABD",
+    "answerPage": 113,
+    "evidenceImage": "ocr/copy_113.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "AB",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-2496669b7a2dd0125797",
+        "answer": "ABD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 113,
+    "index": 166,
+    "question": "1971年,迪斯尼乐园的路径设计获得了“世界最佳设计”奖,设计师格罗培斯却说.“其实那不是我的设计\"。原因是在迪斯尼乐园主体丁程完T.后,格罗培斯暂停修筑乐园里的道路.并在空地上撒上草种五个月后甸乐园里绿草茵茵,草地上被游客踏出了不少宽窄不一的小路。格罗培斯根据这些行人踏出来的小路铺设了人行道.成了“优雅自然简捷便利、个性突出”的优秀设计。格罗培斯的设计智慧对我们的认识和实践活动的启示是()c",
+    "answer": "AB",
+    "answerPage": 113,
+    "evidenceImage": "ocr/copy_113.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "AB",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-8aa3a07f228fbfb37195",
+        "answer": "AB",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 113,
+    "index": 167,
+    "question": "19世纪英国作家惠兹里特说:\"一个除了书本以外一无所知的纯粹学者,必然对书本也是无知的/'与这句话在内涵上相一致的名言还有()。",
+    "answer": "ABD",
+    "answerPage": 114,
+    "evidenceImage": "ocr/copy_114.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-f338e5c553e366a6e91e",
+        "answer": "ABD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 119,
+    "index": 189,
+    "question": "大众心理影响经济走势,能正确解释这一现象的观点是()。",
+    "answer": "D",
+    "answerPage": 119,
+    "evidenceImage": "ocr/copy_119.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-5e3c0bcd8c257226f0ff",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 119,
+    "index": 190,
+    "question": "\"手推磨产生的是封建主为首的社会,蒸汽机产生的是工业资本家为首的社会”,这旬话揭示了()。",
+    "answer": "D",
+    "answerPage": 119,
+    "evidenceImage": "ocr/copy_119.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-86f42f6162c17bbcc571",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 119,
+    "index": 191,
+    "question": "社会存在是指社会的物质生活条件,它有多方面的内容,其中最能集中体现人类社会物质性的是()。",
+    "answer": "D",
+    "answerPage": 119,
+    "evidenceImage": "ocr/copy_119.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-fc37a139083bfa744016",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 4,
+    "page": 120,
+    "index": 192,
+    "question": "党的十一届三中全会以来,我党制定的一系列正确的路线、方针、政策促进了我国经济的迅速发展,这说明",
+    "answer": "A",
+    "answerPage": 120,
+    "evidenceImage": "ocr/copy_120.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-9b69411b810ee32c80ad",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 5,
+    "page": 120,
+    "index": 193,
+    "question": "卢梭在《论人类不平等的起源和基础》中说道:“我认为,在人类的一切知识中,最有用但也最不完善的知识就是关于人的知识。“马克思的唯物史观破解了人是什么这一“斯芬克斯之谜\",马克思在《关千费尔巴哈的提纲》中指出,人的本质在其现实性上是()。",
+    "answer": "C",
+    "answerPage": 120,
+    "evidenceImage": "ocr/copy_120.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "",
+    "parsedDiffers": true,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-525f41663081876db81e",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 124,
+    "index": 234,
+    "question": "科学技术是生产力,应理解为()。",
+    "answer": "ADE",
+    "answerPage": 124,
+    "evidenceImage": "ocr/copy_124.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ADE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-9dbda162e83cd2b3b15a",
+        "answer": "ADE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 124,
+    "index": 235,
+    "question": "1989年,时任美国国务院顾问的弗朗西斯·福山抛出了所谓的“历史终结论”,认为西方实行的自由民主制度是“人类社会形态进步的终点”和“人类最后一种的统治形式”。然而,20多年的历史告诉我们,终结的不是历史.而是西方的优越感己就在柏林墙倒塌20年后的2009年11月9日,BBC公布了一份对27国民众的调查。结果半数以上的受访者不满资本主义制度,此次调查的主办方之一的“全球扫描“公司主席米勒对媒体表示,这说明随着1989年柏林墙的倒塌资本主义并没有取得看上去的压倒性胜利,这一点在这次金融危机中表现得尤其明显,“历史终结论”的破产说明:",
+    "answer": "BCD",
+    "answerPage": 124,
+    "evidenceImage": "ocr/copy_124.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "BCD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-dc3fa0591b31b699cbf2",
+        "answer": "BCD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 125,
+    "index": 236,
+    "question": "社会发展的根本动力是()。",
+    "answer": "BE",
+    "answerPage": 125,
+    "evidenceImage": "ocr/copy_125.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "BE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-2a91a73155b3d2b62fd6",
+        "answer": "BE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 129,
+    "index": 256,
+    "question": "马克思通过对资本主义生产中价值增殖过程的分析,把雇佣工人的劳动时间分为()。",
+    "answer": "D",
+    "answerPage": 129,
+    "evidenceImage": "ocr/copy_129.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "D",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-972cee53f959189ccbc8",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 130,
+    "index": 257,
+    "question": "货币的本质是()。",
+    "answer": "B",
+    "answerPage": 130,
+    "evidenceImage": "ocr/copy_130.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "B",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-93136344ac7ee05f07a4",
+        "answer": "B",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 130,
+    "index": 258,
+    "question": "资本主义再生产过程的实质是()。",
+    "answer": "C",
+    "answerPage": 130,
+    "evidenceImage": "ocr/copy_130.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "C",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-241744cde7b9e1c9a9de",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 4,
+    "page": 130,
+    "index": 259,
+    "question": "劳动力成为商品是货币转化为资本的前提条件,这是因为()。",
+    "answer": "C",
+    "answerPage": 130,
+    "evidenceImage": "ocr/copy_130.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "C",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-e2791b74e40435baf98d",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 5,
+    "page": 130,
+    "index": 260,
+    "question": "马克思把商品转换成货币称为“商品的惊险的跳跃\",\"这个跳跃如果不成熟,摔坏的不是商品,但一定是商品占有者”。这是因为只有商品变为货币()。",
+    "answer": "D",
+    "answerPage": 130,
+    "evidenceImage": "ocr/copy_130.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "D",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-f677863097da9f7e333d",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 6,
+    "page": 131,
+    "index": 261,
+    "question": "资本家普遍获得相对剩余价值是()。",
+    "answer": "D",
+    "answerPage": 131,
+    "evidenceImage": "ocr/copy_131.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "D",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-1547db52e8234c8f5d56",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 7,
+    "page": 131,
+    "index": 262,
+    "question": "资本主义经济危机呈现出周期性的原因在于()。",
+    "answer": "B",
+    "answerPage": 131,
+    "evidenceImage": "ocr/copy_131.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "B",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-17e78c805e029d309668",
+        "answer": "B",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 135,
+    "index": 312,
+    "question": "一般来说,阳光和空气不是商品,但在一些国家,新鲜空气也可以装在特制容器中出售。空气之所以成为商品,根本原因是()。",
+    "answer": "BCD",
+    "answerPage": 135,
+    "evidenceImage": "ocr/copy_135.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "BCD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-89d6ebfa3296379d16d3",
+        "answer": "BCD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 136,
+    "index": 313,
+    "question": "劳动力是任何社会生产的基本要素,在特定的社会发展阶段和特定的历史条件下,劳动力作为一种特殊商品,其价值构成包括()。",
+    "answer": "ACD",
+    "answerPage": 136,
+    "evidenceImage": "ocr/copy_136.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ACD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-97ca308580d5b939803a",
+        "answer": "ACD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 136,
+    "index": 314,
+    "question": "在资本积累过程中.实现个别资本增大的形式是()。",
+    "answer": "BD",
+    "answerPage": 136,
+    "evidenceImage": "ocr/copy_136.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "BD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-3aeb0c8cf37ea4a348d8",
+        "answer": "BD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 4,
+    "page": 136,
+    "index": 315,
+    "question": "资本家经营牧场中的种牛,属于()。",
+    "answer": "ACE",
+    "answerPage": 136,
+    "evidenceImage": "ocr/copy_136.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ACE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-5038052d0774c225e0f2",
+        "answer": "ACE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 5,
+    "page": 136,
+    "index": 316,
+    "question": "2008年由美国次贷危机引发了全球性的经济危机.很多西方人感叹这一经济危机从根本上仍未超出一百多年前马克思在《资本论》中对资本主义经济危机的精辟分析。马克思对资本主义经济危机科学分析的原创性主要是()。",
+    "answer": "AB",
+    "answerPage": 136,
+    "evidenceImage": "ocr/copy_136.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "AB",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-4779dfc96726e6bbb8ba",
+        "answer": "AB",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 6,
+    "page": 137,
+    "index": 317,
+    "question": "有一则寓言讲到:狐狸把鱼汤盛在平底的盘子里,请仙鹤来和它一起“平等“地喝鱼汤,结果仙鹤一点也没喝到,全被狐狸喝了。这个寓言给人们的启示是,尽管资产阶级宣布“法律面前人人平等\",但是()。",
+    "answer": "ABCD",
+    "answerPage": 137,
+    "evidenceImage": "ocr/copy_137.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABCD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-08b99127430eaa8580cf",
+        "answer": "ABCD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 142,
+    "index": 344,
+    "question": "国家垄断资本主义的产生和发展,从根本上说是()。",
+    "answer": "D",
+    "answerPage": 142,
+    "evidenceImage": "ocr/copy_142.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "D",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-cbf7b3874c9a4e011d2c",
+        "answer": "D",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 142,
+    "index": 345,
+    "question": "国家垄断资本主义条件下,政府对经济生活进行干预和调节的实质是()。",
+    "answer": "A",
+    "answerPage": 142,
+    "evidenceImage": "ocr/copy_142.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-b266c1c0f9a59c0862a4",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 144,
+    "index": 371,
+    "question": "在资本主义社会里,银行垄断资本和工业垄断资本密切地融合在一起,产生了一种新型的垄断资本,即金融资本。在金融资本形成的基础上,产生了金融寡头。金融寡头操纵、控制社会的主要方式有()。",
+    "answer": "ABCD",
+    "answerPage": 144,
+    "evidenceImage": "ocr/copy_144.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABCD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-ae6b1f9f75dbe0f1eaf3",
+        "answer": "ABCD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 145,
+    "index": 372,
+    "question": "第二次世界大战后.垄断发展的新现象有()。",
+    "answer": "ABCE",
+    "answerPage": 145,
+    "evidenceImage": "ocr/copy_145.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABCE",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-94b5af1e6d5379ba7be4",
+        "answer": "ABCE",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 3,
+    "page": 145,
+    "index": 373,
+    "question": "垄断资本主义的基本经济特征包括()。",
+    "answer": "ABC",
+    "answerPage": 145,
+    "evidenceImage": "ocr/copy_145.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABC",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-6923bd0de5162e999e95",
+        "answer": "ABC",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 149,
+    "index": 395,
+    "question": "邓小平指出:“社会主义究竟是个什么样子,苏联搞了很多年,也没有完全搞清楚。可能列宁的思路比较好,搞了个新经济政策,但是后来苏联的模式僵化了。”列宁新经济政策关于社会主义的思维之所以“比较好”是因为()C",
+    "answer": "B",
+    "answerPage": 149,
+    "evidenceImage": "ocr/copy_149.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "B",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-dea8afdb12c1870937f4",
+        "answer": "B",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 149,
+    "index": 396,
+    "question": "社会和谐是中国特色社会主义的()C",
+    "answer": "C",
+    "answerPage": 149,
+    "evidenceImage": "ocr/copy_149.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "C",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-415bed11bb958283866d",
+        "answer": "C",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 152,
+    "index": 421,
+    "question": "19世纪中叶,马克思和恩格斯把社会主义由空想变为科学,奠定这一飞跃的理论基石是()。",
+    "answer": "CD",
+    "answerPage": 152,
+    "evidenceImage": "ocr/copy_152.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "CD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-aa7ec825f547fcb25358",
+        "answer": "CD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 2,
+    "page": 152,
+    "index": 422,
+    "question": "以人为本是科学发展观的本质和核心。以人为本中的“人”是指()。",
+    "answer": "ABD",
+    "answerPage": 152,
+    "evidenceImage": "ocr/copy_152.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "ABD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-a41d41f5ec95c06e5378",
+        "answer": "ABD",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "单选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 157,
+    "index": 447,
+    "question": "1894年1月38,意大利人卡内帕给恩格斯写信,请求他为即将在H内瓦出版的《新纪元》周刊的创刊号题词,而且要求尽量用简短的字句来表述未来的社会主义纪元的基本思想,以区别于伟大诗人但丁的对旧纪元所作的“一些人统治,另一些人受苦难”的界定。恩格斯的回答是:”代替那存在着阶级和阶级对立的资产阶级旧社会的,将是这样一个联合体,在那里,每个人的自由发展是一切人的自由发展的条件户“这段话表明,马克思主义追求的根本价值目标是()。",
+    "answer": "A",
+    "answerPage": 157,
+    "evidenceImage": "ocr/copy_157.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "A",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-f2d297955d1585ee428c",
+        "answer": "A",
+        "differs": false
+      }
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "type": "多选题",
+    "mode": "典型例题",
+    "number": 1,
+    "page": 158,
+    "index": 465,
+    "question": "社会生产力高度发展是共产主义社会的()。",
+    "answer": "AD",
+    "answerPage": 158,
+    "evidenceImage": "ocr/copy_158.jpg",
+    "basis": "人工逐图核对题后印刷[答案]，不按知识推断",
+    "parsedAnswer": "AD",
+    "parsedDiffers": false,
+    "liveMatches": [
+      {
+        "id": "marxism-blue-v2-9f4b7c7b29aad9235ac9",
+        "answer": "AD",
+        "differs": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "objectiveBlocks": 481,
+  "assessment": 429,
+  "typical": 52,
+  "structured": 481,
+  "pending": 9,
+  "missingPrintedQuestion": {
+    "chapter": "第五章",
+    "type": "单选题",
+    "number": 26,
+    "note": "原答案表有26.C，正文题号止于25；不是遗漏题目"
+  }
+}

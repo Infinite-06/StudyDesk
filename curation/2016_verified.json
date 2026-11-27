@@ -1,0 +1,782 @@
+[
+  {
+    "id": "marxism-2016-单选题-1",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "单选题",
+    "question": "马克思恩格斯进一步发展和完善了英国古典经济学理论是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "辩证法"
+      },
+      {
+        "key": "B",
+        "text": "历史观"
+      },
+      {
+        "key": "C",
+        "text": "劳动价值论"
+      },
+      {
+        "key": "D",
+        "text": "剩余价值论"
+      }
+    ],
+    "answer": "C",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "1",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-2",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "单选题",
+    "question": "物质的唯一特性是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "实物性"
+      },
+      {
+        "key": "B",
+        "text": "客观的规律性"
+      },
+      {
+        "key": "C",
+        "text": "内部的矛盾性"
+      },
+      {
+        "key": "D",
+        "text": "客观实在性"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "2",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-3",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "单选题",
+    "question": "唯物辩证法的总特征是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "联系的观点和发展的观点"
+      },
+      {
+        "key": "B",
+        "text": "矛盾的对立面又统一又斗争的观点"
+      },
+      {
+        "key": "C",
+        "text": "唯物辩证法的范畴体系"
+      },
+      {
+        "key": "D",
+        "text": "运动和静止辩证统一的观点"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "3",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-4",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "单选题",
+    "question": "唯物辩证法的否定之否定规律揭示了事物发展的（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "方向和道路"
+      },
+      {
+        "key": "B",
+        "text": "形式和状态"
+      },
+      {
+        "key": "C",
+        "text": "结构和功能"
+      },
+      {
+        "key": "D",
+        "text": "源泉和动力"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "4",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-5",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "单选题",
+    "question": "教条主义者违背了感性认识和理性认识的辩证关系原理，犯了（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "类似经验论的错误"
+      },
+      {
+        "key": "B",
+        "text": "类似诡辩论的错误"
+      },
+      {
+        "key": "C",
+        "text": "类似相对主义的错误"
+      },
+      {
+        "key": "D",
+        "text": "类似唯理论的错误"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "5",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-6",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 6,
+    "type": "单选题",
+    "question": "实践作为检验认识真理性的标准，其主要依据是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "它具有客观实在性"
+      },
+      {
+        "key": "B",
+        "text": "它具有直接现实性"
+      },
+      {
+        "key": "C",
+        "text": "它具有形式的多样性"
+      },
+      {
+        "key": "D",
+        "text": "它具有社会历史性"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "6",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-7",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 7,
+    "type": "单选题",
+    "question": "社会存在是指社会的物质生活条件，它有多方面的内容，其中最能集中体现人类社会性质的是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "社会形态"
+      },
+      {
+        "key": "B",
+        "text": "地理环境"
+      },
+      {
+        "key": "C",
+        "text": "人口因素"
+      },
+      {
+        "key": "D",
+        "text": "生产方式"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "7",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-8",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 8,
+    "type": "单选题",
+    "question": "价值规律是商品经济的基本规律，它的作用是通过（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "生产者之间的竞争实现的"
+      },
+      {
+        "key": "B",
+        "text": "消费者之间的竞争实现的"
+      },
+      {
+        "key": "C",
+        "text": "生产者和消费者之间的竞争实现的"
+      },
+      {
+        "key": "D",
+        "text": "价格机制、竞争机制实现的"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "8",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-9",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 9,
+    "type": "单选题",
+    "question": "古人说：“白马非马”这种说法的错误在于割裂了（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "矛盾的斗争性和同一性的关系"
+      },
+      {
+        "key": "B",
+        "text": "矛盾的普遍性和特殊性的关系"
+      },
+      {
+        "key": "C",
+        "text": "主要矛盾和次要矛盾的关系"
+      },
+      {
+        "key": "D",
+        "text": "矛盾的主要方面和次要方面的关系"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 1,
+        "number": "9",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第1页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-10",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 10,
+    "type": "单选题",
+    "question": "人的本质在于（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "人有智慧、有文化"
+      },
+      {
+        "key": "B",
+        "text": "它是社会关系的总和"
+      },
+      {
+        "key": "C",
+        "text": "它能自觉地创造历史"
+      },
+      {
+        "key": "D",
+        "text": "它在任何社会都具有阶级性"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "10",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-11",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 11,
+    "type": "单选题",
+    "question": "劳动力商品是价值与使用价值的统一体，劳动力商品使用价值的特性是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "能够转移自身价值"
+      },
+      {
+        "key": "B",
+        "text": "能够创造比自身价值更大的价值"
+      },
+      {
+        "key": "C",
+        "text": "随使用价值消失，价值也消失"
+      },
+      {
+        "key": "D",
+        "text": "只是生产商品的使用价值"
+      }
+    ],
+    "answer": "B",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "11",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-12",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 12,
+    "type": "单选题",
+    "question": "对资本主义扩大再生产的分析，可以看出资本积累的实质是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "资本家靠自己的劳动所得发家致富"
+      },
+      {
+        "key": "B",
+        "text": "资本家靠节衣缩食发家致富"
+      },
+      {
+        "key": "C",
+        "text": "资本家靠辛勤劳动发家致富"
+      },
+      {
+        "key": "D",
+        "text": "资本家靠把无偿占有的剩余价值转化为资本再榨取更多的剩余价值而发家致富"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "12",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-13",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 13,
+    "type": "单选题",
+    "question": "商品的价值量由生产商品的社会必要劳动时间决定，它在（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "同类商品的生产者之间的竞争中实现"
+      },
+      {
+        "key": "B",
+        "text": "不同商品的生产者之间的竞争中实现"
+      },
+      {
+        "key": "C",
+        "text": "商品生产者和消费者之间的竞争中实现"
+      },
+      {
+        "key": "D",
+        "text": "商品生产者和销售者之间的竞争中实现"
+      }
+    ],
+    "answer": "A",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "13",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-14",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 14,
+    "type": "单选题",
+    "question": "经济全球化的实质决定了它的发展必然是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "有利于所有国家"
+      },
+      {
+        "key": "B",
+        "text": "有利于社会主义国家"
+      },
+      {
+        "key": "C",
+        "text": "有利于发展中国家"
+      },
+      {
+        "key": "D",
+        "text": "有利于发达资本主义国家"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "14",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-单选题-15",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 15,
+    "type": "单选题",
+    "question": "人类社会的基本矛盾是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "社会存在和社会意识之间的矛盾"
+      },
+      {
+        "key": "B",
+        "text": "社会物质生产和社会精神生产之间的矛盾"
+      },
+      {
+        "key": "C",
+        "text": "生产和消费之间的矛盾"
+      },
+      {
+        "key": "D",
+        "text": "生产力和生产关系、经济基础和上层建筑的矛盾"
+      }
+    ],
+    "answer": "D",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "15",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-多选题-1",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 1,
+    "type": "多选题",
+    "question": "马克思恩格斯最重要的理论贡献是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "辩证法"
+      },
+      {
+        "key": "B",
+        "text": "劳动价值论"
+      },
+      {
+        "key": "C",
+        "text": "唯物史观"
+      },
+      {
+        "key": "D",
+        "text": "剩余价值学说"
+      },
+      {
+        "key": "E",
+        "text": "唯心史观"
+      }
+    ],
+    "answer": "CD",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "1",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-多选题-2",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 2,
+    "type": "多选题",
+    "question": "在资本主义社会，生产剩余价值的方法主要包括（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "绝对剩余价值生产"
+      },
+      {
+        "key": "B",
+        "text": "一般剩余价值生产"
+      },
+      {
+        "key": "C",
+        "text": "相对剩余价值生产"
+      },
+      {
+        "key": "D",
+        "text": "劳动力价值的生产"
+      },
+      {
+        "key": "E",
+        "text": "超额剩余价值生产"
+      }
+    ],
+    "answer": "ACE",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "2",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-多选题-3",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 3,
+    "type": "多选题",
+    "question": "马克思主义的否定观是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "扬弃"
+      },
+      {
+        "key": "B",
+        "text": "事物的发展环节和联系环节的统一"
+      },
+      {
+        "key": "C",
+        "text": "主观任意的否定"
+      },
+      {
+        "key": "D",
+        "text": "事物的外在否定"
+      },
+      {
+        "key": "E",
+        "text": "对旧事物的全盘否定"
+      }
+    ],
+    "answer": "AB",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "3",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-多选题-4",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 4,
+    "type": "多选题",
+    "question": "马克思的劳动价值论（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "是对古典政治经济学劳动价值论的批判、继承和发展"
+      },
+      {
+        "key": "B",
+        "text": "是剩余价值理论的基础"
+      },
+      {
+        "key": "C",
+        "text": "是研究价值分配的理论"
+      },
+      {
+        "key": "D",
+        "text": "为揭示资本主义生产方式的本质奠定了理论基础"
+      },
+      {
+        "key": "E",
+        "text": "是随着时代和实践的发展而不断发展的科学理论"
+      }
+    ],
+    "answer": "ABDE",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 2,
+        "number": "4",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第2页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  },
+  {
+    "id": "marxism-2016-多选题-5",
+    "course": "马克思主义基本原理",
+    "chapter": "综合套卷",
+    "number": 5,
+    "type": "多选题",
+    "question": "19世纪中叶，马克思恩格斯把社会主义由空想变为科学，奠定这一飞跃的理论基石是（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "阶级斗争说"
+      },
+      {
+        "key": "B",
+        "text": "劳动价值论"
+      },
+      {
+        "key": "C",
+        "text": "唯物史观"
+      },
+      {
+        "key": "D",
+        "text": "剩余价值论"
+      },
+      {
+        "key": "E",
+        "text": "阶级论"
+      }
+    ],
+    "answer": "CD",
+    "sources": [
+      {
+        "file": "马原题\\马原试卷2016.pdf",
+        "page": 3,
+        "number": "5",
+        "answerPage": 6
+      }
+    ],
+    "source": "马原题\\马原试卷2016.pdf · 第3页",
+    "needsReview": false,
+    "reviewStatus": "原卷图像逐题核对，答案见第6页"
+  }
+]
