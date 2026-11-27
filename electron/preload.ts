@@ -15,4 +15,5 @@ contextBridge.exposeInMainWorld("desktop", {
   openSource: (relativePath: string, page: number) =>
     call("open-source", relativePath, page),
   getInfo: () => call("info"),
+  openStudyResource: (resource: string) => call("open-study-resource", resource),
 });

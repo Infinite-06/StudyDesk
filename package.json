@@ -1,6 +1,6 @@
 {
   "name": "studydesk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "离线课程学习与刷题桌面应用",
   "author": "StudyDesk",
@@ -17,7 +17,9 @@
     "test:packaged": "node scripts/check-packaged.cjs",
     "test:ai": "node scripts/check-ai.cjs",
     "bank:build": "node scripts/build-marxism.mjs",
-    "delivery": "node scripts/prepare-delivery.mjs"
+    "delivery": "node scripts/prepare-delivery.mjs",
+    "knowledge:build": "node scripts/build-knowledge.mjs",
+    "test:knowledge": "node scripts/check-knowledge.cjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
@@ -64,6 +66,14 @@
       {
         "from": "assets/icon.png",
         "to": "icon.png"
+      },
+      {
+        "from": "study-plan",
+        "to": "study-plan",
+        "filter": [
+          "*.pdf",
+          "*.md"
+        ]
       }
     ],
     "win": {

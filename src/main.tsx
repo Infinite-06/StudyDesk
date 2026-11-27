@@ -97,7 +97,9 @@ function App() {
       </main>
     );
   const courses = state.bank.courses || [],
-    chapters = courses.find((c: any) => c.name === course)?.chapters || [];
+    chapters = (view === "知识学习"
+      ? (outlines.courses || []).find((c: any) => c.name === course)?.chapters
+      : courses.find((c: any) => c.name === course)?.chapters) || [];
   const filtered = all.filter(
     (q) =>
       (!course || q.course === course) &&
@@ -262,7 +264,10 @@ function App() {
               <button
                 className={view === v ? "active" : ""}
                 key={v}
-                onClick={() => setView(v)}
+                onClick={() => {
+                  setView(v);
+                  if (v === "知识学习" && !(outlines.courses || []).find((c: any) => c.name === course)?.chapters.some((ch: any) => ch.name === chapter)) setChapter("");
+                }}
               >
                 {React.createElement(({练习: PenLine, 错题集: ListChecks, 收藏: Bookmark, 知识学习: Library, 题库管理: Database, 设置: Settings} as any)[v], {size: 18, strokeWidth: 1.7})}<span>{v}</span>
               </button>
@@ -315,7 +320,7 @@ function App() {
                 <option key={c.name}>{c.name}</option>
               ))}
             </select>
-            <select
+            {view !== "知识学习" && <><select
               aria-label="题型"
               value={type}
               onChange={(e) => setType(e.target.value)}
@@ -333,7 +338,7 @@ function App() {
               {["可判分", "全部", "待核对"].map((x) => (
                 <option key={x}>{x}</option>
               ))}
-            </select>
+            </select></>}
             <input
               placeholder="搜索题目或知识点"
               value={search}

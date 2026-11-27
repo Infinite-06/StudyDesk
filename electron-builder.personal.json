@@ -29,6 +29,14 @@
     {
       "from": "assets/icon.png",
       "to": "icon.png"
+    },
+    {
+      "from": "study-plan",
+      "to": "study-plan",
+      "filter": [
+        "*.pdf",
+        "*.md"
+      ]
     }
   ],
   "win": {

@@ -120,10 +120,15 @@ app.whenReady().then(() => {
     const loaded = await store().load();
     const recovered = loaded.recovered;
     const state = mergeBundledContent(loaded.state, bank);
+    const outlines = await read(path.join(seed(), "knowledge_outlines.json"), { courses: [] });
+    const addedOutlines = await read(path.join(data(), "marxism-knowledge.json"), { courses: [] });
+    for (const course of addedOutlines.courses || []) {
+      if (!outlines.courses.some((existing: any) => existing.name === course.name)) outlines.courses.push(course);
+    }
     return {
       catalog: await read(path.join(data(), "source-catalog.json"), []),
       bank,
-      outlines: await read(path.join(seed(), "knowledge_outlines.json"), {}),
+      outlines,
       ...legacy,
       settings: {},
       favorites: [],
@@ -206,6 +211,15 @@ app.whenReady().then(() => {
     )
       throw Error("资料路径无效");
     await fs.access(target);
+    const error = await shell.openPath(target);
+    if (error) throw Error(error);
+    return true;
+  });
+  handle("open-study-resource", async (_event, resource: string) => {
+    if (resource !== "marxism-outline") throw Error("学习资料无效");
+    const target = app.isPackaged
+      ? path.join(process.resourcesPath, "study-plan", "《马原》划重点 (2).pdf")
+      : path.resolve(__dirname, "../study-plan/《马原》划重点 (2).pdf");
     const error = await shell.openPath(target);
     if (error) throw Error(error);
     return true;

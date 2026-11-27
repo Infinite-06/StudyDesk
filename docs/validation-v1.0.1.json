@@ -1,0 +1,20 @@
+{
+  "version": "1.0.1",
+  "platform": "Windows x64",
+  "change": "补齐马原知识学习空白；导论及七章共36主题，搜索、速记与原PDF入口。",
+  "checksPassed": [
+    "npm test: typecheck, storage, migration, 11 grading regressions, original and Marxism question/source checks, study chapters/pages/PDF",
+    "npm run build",
+    "Actual development desktop knowledge flow",
+    "Personal packaged desktop knowledge flow with bundled PDF",
+    "Personal packaged desktop: 994 notes, 153 wrong records, 28-question unfinished progress, restart restore",
+    "Clean packaged desktop knowledge flow with bundled PDF",
+    "Clean packaged desktop: clean seed, restart restore"
+  ],
+  "limits": [
+    "1.0.1 installers built; installed/uninstalled flow was previously verified for 1.0.0",
+    "No macOS/Linux executable tested",
+    "Installers unsigned"
+  ],
+  "dataCompatibility": "学习数据格式未变；原有D盘记录继续使用。"
+}

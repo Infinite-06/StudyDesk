@@ -2,6 +2,8 @@
 
 本地课程练习桌面软件。使用 TypeScript、React 和 Electron；最终用户无需安装 Python 或 Node.js。
 
+1.0.1 补齐马原“知识学习”：导论及七章共36个主题，支持章节筛选、搜索、速记与原始PDF入口。内容依据工程内的《马原》划重点整理，原文及分组生成规则分别在 `curation/marxism-outline-source.txt`、`scripts/build-knowledge.mjs`；修改后执行 `npm run knowledge:build`。原提纲的概念笔误在页面中逐项标注订正。`npm run test:knowledge` 通过隔离用户目录运行桌面验收。
+
 ## 运行和维护
 
 本目录就是完整、独立的工程根目录，克隆后不需要同级的旧程序、提取文件夹或其他复习资料目录。开发环境使用 Node.js 24，先执行 `npm ci` 安装锁定依赖。安装依赖后运行 `npm run dev` 可启动界面开发服务；桌面完整运行使用 `npm run build`、`npm start`。所有正式依赖版本由 package-lock.json 固定。

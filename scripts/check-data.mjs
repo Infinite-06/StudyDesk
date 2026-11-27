@@ -32,3 +32,14 @@ for (const q of questions) {
 }
 console.log(JSON.stringify({originalQuestions: originalQuestions.length, marxismQuestions: questions.length, problems}, null, 2));
 assert.equal(problems.length, 0, '题库结构检查失败');
+const knowledge=read(path.join(root,'data/marxism-knowledge.json'));
+const studyChapters=knowledge.courses.find(c=>c.name==='马克思主义基本原理')?.chapters;
+assert.equal(studyChapters?.length,8,'马原讲义必须包含导论和七章');
+const studyItems=studyChapters.flatMap(ch=>ch.sections.flatMap(s=>s.items));
+assert.equal(studyItems.length,36);
+for(const item of studyItems){
+  assert.ok(item.title && item.body && item.remember.length,'讲义内容缺失');
+  assert.ok(item.source_pages.length && item.source_pages.every(p=>p>=1&&p<=7),'讲义来源页码无效');
+}
+assert.ok(fs.existsSync(path.join(root,knowledge.source)),'讲义原始PDF缺失');
+console.log('Marxism study outline: 8 chapters, 36 topics, source pages and PDF passed.');

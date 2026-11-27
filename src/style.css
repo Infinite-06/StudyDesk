@@ -586,3 +586,26 @@ button,input,select { padding:9px 12px; }
 .question h3 { font-size:17px; }
 .options label { font-size:15px; }
 .question .muted { font-size:12px; }
+
+/* Continuous study reader */
+.knowledge-tools {display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px;font-size:13px}
+.knowledge-tools label {display:flex;align-items:center;gap:8px;white-space:nowrap}
+.knowledge-paper {background:#fff;border-top:2px solid #2b61bb;padding:28px 36px;margin-bottom:24px}
+.knowledge-heading {display:flex;align-items:center;justify-content:space-between;gap:20px}
+.knowledge-heading h2 {margin:0 0 10px}
+.knowledge-heading p {margin:0}
+.knowledge-intro {font-size:13px;line-height:1.85;color:#65758c;border-bottom:1px solid #e6ebf2;padding:18px 0}
+.knowledge-intro p {margin:4px 0}
+.knowledge-toc {position:static;display:flex;flex-direction:row;flex-wrap:wrap;gap:18px;margin:0;padding:18px 0;border-bottom:1px solid #e6ebf2}
+.knowledge-toc a {font-size:13px;color:#245cb8;text-decoration:none}
+.knowledge-chapter {scroll-margin-top:20px;padding-top:22px}
+.knowledge-chapter-title {font-size:19px;color:#244575;margin-bottom:10px}
+.knowledge-topic {padding:20px 0;border-bottom:1px solid #e6ebf2;max-width:1050px}
+.knowledge-topic h4 {font-size:16px;line-height:1.8;margin:0 0 14px}
+.knowledge-body {white-space:pre-line;line-height:2;font-size:15px;margin:0 0 16px}
+.knowledge-recall {display:flex;gap:14px;align-items:baseline;line-height:1.9;font-size:14px;color:#244575}
+.knowledge-recall strong {flex-shrink:0;font-size:12px}
+.knowledge-recall ul {margin:0;padding-left:18px}
+.knowledge-editorial {font-size:12px;line-height:1.8;color:#7b633b}
+.knowledge-source {font-size:12px;margin-bottom:0}
+@media(max-width:900px){.knowledge-paper{padding:24px}.knowledge-heading{align-items:flex-start;flex-direction:column}.knowledge-tools{align-items:flex-start;flex-direction:column}}
