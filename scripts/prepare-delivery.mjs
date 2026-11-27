@@ -8,7 +8,7 @@ const bank = read(path.resolve(app, 'seed/questions.json'));
 const marxism = read(path.join(app, 'data/marxism.json'));
 bank.courses.push(...marxism.courses);
 fs.mkdirSync(out, { recursive: true });
-fs.copyFileSync(path.join(app, 'docs/validation-v${manifest.version}.json'), path.join(out, '软件验收记录.json'));
+fs.copyFileSync(path.join(app, 'docs/validation-v'+read(path.join(app,'package.json')).version+'.json'), path.join(out, '软件验收记录.json'));
 fs.writeFileSync(path.join(out, '整合题库.json'), JSON.stringify(bank, null, 2));
 fs.copyFileSync(path.join(app, 'data/marxism.json'), path.join(out, '马原客观题库.json'));
 for (const name of ['marxism-quality.json', 'source-coverage.json', 'source-catalog.json', 'marxism-manifest.json']) {
