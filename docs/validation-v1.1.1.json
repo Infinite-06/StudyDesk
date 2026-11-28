@@ -1,0 +1,33 @@
+{
+  "version": "1.1.1",
+  "platform": "Windows x64",
+  "courses": 5,
+  "questions": 5480,
+  "xigai": {
+    "questions": 442,
+    "scorable": 441,
+    "pending": 1,
+    "sourceOccurrences": 694,
+    "knowledgeChapters": 18,
+    "knowledgeItems": 204
+  },
+  "military": {
+    "removedChapters": 7,
+    "removedQuestions": 205,
+    "retainedQuestions": 448
+  },
+  "checksPassed": [
+    "npm test: typecheck, storage, bundled migrations, 11 grading cases, original/Marxism/Xigai data, chapter deletion and progress handling",
+    "Production build",
+    "Personal packaged xigai practice/knowledge/search/PDF allowlist",
+    "Personal packaged migration using a COPY of current D drive learning data: notes/wrongs/favorites/history preserved; progress adjusted only for retired question IDs; restart persistence",
+    "Clean packaged xigai practice/knowledge/search/PDF allowlist and restart persistence"
+  ],
+  "limits": [
+    "Original PDFs sampled visually and all extracted question blocks reconciled; no claim all answers independently academically verified",
+    "1.1.1 installers built; install/uninstall lifecycle last tested for 1.0.0",
+    "No macOS/Linux executable tested",
+    "Unsigned binaries"
+  ],
+  "dataProtection": "Original D drive state was not modified by tests; pre-deletion backup saved in D:\\知习数据\\备份."
+}

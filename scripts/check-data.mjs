@@ -7,7 +7,7 @@ const read = file => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/,
 const original = read(path.join(root, 'seed/questions.json'));
 const flatten = bank => bank.courses.flatMap(course => course.chapters.flatMap(chapter => chapter.questions));
 const originalQuestions = flatten(original);
-assert.equal(originalQuestions.length, 2729);
+assert.equal(originalQuestions.length, 2524);
 assert.equal(new Set(originalQuestions.map(q => q.id)).size, originalQuestions.length);
 const marxism = read(path.join(root, 'data/marxism.json'));
 const questions = flatten(marxism);

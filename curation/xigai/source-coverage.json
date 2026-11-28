@@ -1,0 +1,40 @@
+{
+  "stats": {
+    "questions": 442,
+    "sourceOccurrences": 694,
+    "needsReview": 1,
+    "scorable": 441,
+    "answerConflictGroups": 0,
+    "types": {
+      "单选题": 216,
+      "多选题": 96,
+      "判断题": 130
+    }
+  },
+  "sources": [
+    {
+      "file": "1习思想题库2023.pdf",
+      "objectiveOccurrences": 289,
+      "coveredOccurrences": 289,
+      "independentQuestions": 289,
+      "unresolvedQuestions": 1,
+      "missingOccurrences": 0
+    },
+    {
+      "file": "习概2022机考题库.pdf",
+      "objectiveOccurrences": 257,
+      "coveredOccurrences": 257,
+      "independentQuestions": 253,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0
+    },
+    {
+      "file": "习概选择题.pdf",
+      "objectiveOccurrences": 148,
+      "coveredOccurrences": 148,
+      "independentQuestions": 145,
+      "unresolvedQuestions": 0,
+      "missingOccurrences": 0
+    }
+  ]
+}

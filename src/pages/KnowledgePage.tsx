@@ -173,7 +173,7 @@ export function KnowledgePage({
                         )}
                         {!!item.source_pages?.length && (
                           <p className="muted knowledge-source">
-                            来源：《马原》划重点 · PDF 第{" "}
+                            来源：{c.source_title || (c.source_pdf === 'marxism-outline' ? '《马原》划重点' : '课程知识要点')} · PDF 第{" "}
                             {item.source_pages.join("、")} 页
                           </p>
                         )}

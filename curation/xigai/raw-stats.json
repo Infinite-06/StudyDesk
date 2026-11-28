@@ -1,0 +1,43 @@
+[
+  {
+    "file": "1习思想题库2023.pdf",
+    "pages": 51,
+    "questionStarts": 289,
+    "answerMarkers": 287,
+    "parsed": 289,
+    "bad": 0,
+    "types": {
+      "单选题": 144,
+      "多选题": 50,
+      "判断题": 95
+    },
+    "issues": []
+  },
+  {
+    "file": "习概2022机考题库.pdf",
+    "pages": 43,
+    "questionStarts": 257,
+    "answerMarkers": 257,
+    "parsed": 257,
+    "bad": 0,
+    "types": {
+      "单选题": 131,
+      "多选题": 65,
+      "判断题": 61
+    },
+    "issues": []
+  },
+  {
+    "file": "习概选择题.pdf",
+    "pages": 36,
+    "questionStarts": 148,
+    "answerMarkers": 148,
+    "parsed": 148,
+    "bad": 0,
+    "types": {
+      "单选题": 131,
+      "多选题": 17
+    },
+    "issues": []
+  }
+]

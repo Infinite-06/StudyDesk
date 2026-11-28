@@ -1,0 +1,167 @@
+{
+  "sourceSha256": "3fbdbfcb0c4af00c1a380717d83677928a7ddd229dbf985b6bb849e579d8f280",
+  "physicalPages": 27,
+  "chapterCount": 18,
+  "itemCount": 204,
+  "chapters": [
+    {
+      "name": "导论",
+      "title": "习近平新时代中国特色社会主义思想的科学体系",
+      "items": 10,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "name": "第一章",
+      "title": "新时代坚持和发展中国特色社会主义",
+      "items": 10,
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "第二章",
+      "title": "以中国式现代化全面推进中华民族伟大复兴",
+      "items": 12,
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "name": "第三章",
+      "title": "坚持党的全面领导",
+      "items": 10,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "name": "第四章",
+      "title": "坚持以人民为中心",
+      "items": 10,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "name": "第五章",
+      "title": "全面深化改革开放",
+      "items": 11,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "name": "第六章",
+      "title": "推动高质量发展",
+      "items": 12,
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "name": "第七章",
+      "title": "社会主义现代化建设的教育、科技、人才战略",
+      "items": 12,
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "name": "第八章",
+      "title": "发展全过程人民民主",
+      "items": 12,
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "name": "第九章",
+      "title": "全面依法治国",
+      "items": 10,
+      "pages": [
+        16
+      ]
+    },
+    {
+      "name": "第十章",
+      "title": "建设社会主义文化强国",
+      "items": 16,
+      "pages": [
+        17,
+        18
+      ]
+    },
+    {
+      "name": "第十一章",
+      "title": "以保障和改善民生为重点加强社会建设",
+      "items": 16,
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "name": "第十二章",
+      "title": "建设社会主义生态文明",
+      "items": 12,
+      "pages": [
+        21
+      ]
+    },
+    {
+      "name": "第十三章",
+      "title": "维护和塑造国家安全",
+      "items": 12,
+      "pages": [
+        22,
+        23
+      ]
+    },
+    {
+      "name": "第十四章",
+      "title": "建设巩固国防和强大人民军队",
+      "items": 9,
+      "pages": [
+        24
+      ]
+    },
+    {
+      "name": "第十五章",
+      "title": "坚持“一国两制”和推进祖国完全统一",
+      "items": 9,
+      "pages": [
+        25
+      ]
+    },
+    {
+      "name": "第十六章",
+      "title": "中国特色大国外交和推动构建人类命运共同体",
+      "items": 12,
+      "pages": [
+        26
+      ]
+    },
+    {
+      "name": "第十七章",
+      "title": "全面从严治党",
+      "items": 9,
+      "pages": [
+        27
+      ]
+    }
+  ],
+  "visualSamples": [
+    2,
+    15,
+    27
+  ],
+  "extraction": "pdftotext -raw; layout baseline retained separately",
+  "sourceNumbersContinuous": true
+}

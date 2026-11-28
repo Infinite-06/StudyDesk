@@ -2,6 +2,7 @@ import { app, BrowserWindow, ipcMain, dialog, shell } from "electron";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { mergeBundledContent } from "./migrations";
+import { retireMilitaryChapters } from "./retire-military";
 import { explain, cancelAI } from "./ai";
 import { StateStore, sanitize, validateState } from "./storage";
 
@@ -95,38 +96,63 @@ app.whenReady().then(() => {
       sandbox: true,
     },
   });
-  window.webContents.session.setPermissionRequestHandler((_contents, _permission, callback) => callback(false));
+  window.webContents.session.setPermissionRequestHandler(
+    (_contents, _permission, callback) => callback(false),
+  );
   window.webContents.session.setPermissionCheckHandler(() => false);
   window.webContents.setWindowOpenHandler(() => ({ action: "deny" }));
   window.webContents.on("will-navigate", (event) => event.preventDefault());
   handle("load", async () => {
-    const bank = await read(path.join(seed(), "questions.json"), {
-      courses: [],
-    });
-    const extra = await read(path.join(data(), "marxism.json"), null);
-    if (extra) {
+    const bank = retireMilitaryChapters({
+      bank: await read(path.join(seed(), "questions.json"), { courses: [] }),
+    }).bank;
+    for (const filename of ["marxism.json", "xigai.json"]) {
+      const extra = await read(path.join(data(), filename), { courses: [] });
       const courses = extra.courses || (extra.chapters ? [extra] : []);
       bank.courses.push(
         ...courses.filter(
-          (c: any) => !bank.courses.some((b: any) => b.name === c.name),
+          (course: any) =>
+            !bank.courses.some(
+              (existing: any) => existing.name === course.name,
+            ),
         ),
       );
     }
-    const legacy = {
+    const legacy = retireMilitaryChapters({
       notes: await read(path.join(seed(), "question_notes.json"), {}),
       wrong: await read(path.join(seed(), "wrong_records.json"), {}),
       progress: await read(path.join(seed(), "test_progress.json"), null),
-    };
+    });
     const loaded = await store().load();
     const recovered = loaded.recovered;
-    const state = mergeBundledContent(loaded.state, bank);
-    const outlines = await read(path.join(seed(), "knowledge_outlines.json"), { courses: [] });
-    const addedOutlines = await read(path.join(data(), "marxism-knowledge.json"), { courses: [] });
-    for (const course of addedOutlines.courses || []) {
-      if (!outlines.courses.some((existing: any) => existing.name === course.name)) outlines.courses.push(course);
+    const state = retireMilitaryChapters(
+      mergeBundledContent(loaded.state, bank),
+    );
+    const outlines = await read(path.join(seed(), "knowledge_outlines.json"), {
+      courses: [],
+    });
+    for (const filename of ["marxism-knowledge.json", "xigai-knowledge.json"]) {
+      const addedOutlines = await read(path.join(data(), filename), {
+        courses: [],
+      });
+      for (const course of addedOutlines.courses || []) {
+        if (
+          !outlines.courses.some(
+            (existing: any) => existing.name === course.name,
+          )
+        )
+          outlines.courses.push(course);
+      }
+    }
+    const catalog = [];
+    for (const filename of ["source-catalog.json", "xigai-catalog.json"]) {
+      const contents = await read(path.join(data(), filename), []);
+      catalog.push(
+        ...(Array.isArray(contents) ? contents : contents.sources || []),
+      );
     }
     return {
-      catalog: await read(path.join(data(), "source-catalog.json"), []),
+      catalog,
       bank,
       outlines,
       ...legacy,
@@ -163,7 +189,7 @@ app.whenReady().then(() => {
       filters: [{ name: "JSON", extensions: ["json"] }],
     });
     if (result.canceled) return null;
-    const state = await read(result.filePaths[0]);
+    const state = retireMilitaryChapters(await read(result.filePaths[0]));
     validateState(state);
     writing = writing.catch(() => {}).then(() => store().save(state));
     await writing;
@@ -216,10 +242,15 @@ app.whenReady().then(() => {
     return true;
   });
   handle("open-study-resource", async (_event, resource: string) => {
-    if (resource !== "marxism-outline") throw Error("学习资料无效");
+    const resources: Record<string, string> = {
+      "marxism-outline": "《马原》划重点 (2).pdf",
+      "xigai-outline": "xigai-2026.pdf",
+    };
+    if (typeof resource !== "string" || !Object.hasOwn(resources, resource))
+      throw Error("学习资料无效");
     const target = app.isPackaged
-      ? path.join(process.resourcesPath, "study-plan", "《马原》划重点 (2).pdf")
-      : path.resolve(__dirname, "../study-plan/《马原》划重点 (2).pdf");
+      ? path.join(process.resourcesPath, "study-plan", resources[resource])
+      : path.resolve(__dirname, "../study-plan", resources[resource]);
     const error = await shell.openPath(target);
     if (error) throw Error(error);
     return true;

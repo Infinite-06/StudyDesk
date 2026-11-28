@@ -42,7 +42,7 @@ export function SettingsPage({
           onChange={(e) => setApiKey(e.target.value)}
         />
       </label>
-      <h2>马原原卷核对</h2>
+      <h2>课程原卷核对</h2>
       <p>点击打开本地原卷，按题目旁标注的 PDF 页码定位。</p>
       <div className="source-list">
         {catalog.map((source: any) => (

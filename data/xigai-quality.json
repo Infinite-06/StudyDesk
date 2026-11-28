@@ -1,0 +1,12 @@
+{
+  "questions": 442,
+  "sourceOccurrences": 694,
+  "needsReview": 1,
+  "scorable": 441,
+  "answerConflictGroups": 0,
+  "types": {
+    "单选题": 216,
+    "多选题": 96,
+    "判断题": 130
+  }
+}

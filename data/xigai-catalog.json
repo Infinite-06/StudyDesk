@@ -1,0 +1,41 @@
+[
+  {
+    "file": "1习思想题库2023.pdf",
+    "objectiveOccurrences": 289,
+    "coveredOccurrences": 289,
+    "independentQuestions": 289,
+    "unresolvedQuestions": 1,
+    "missingOccurrences": 0,
+    "id": "xigai-2023",
+    "relativePath": "data/sources/xigai-2023.pdf",
+    "pages": 51,
+    "status": "正文全部客观题核销完成；答案照录原资料",
+    "version": "2023"
+  },
+  {
+    "file": "习概2022机考题库.pdf",
+    "objectiveOccurrences": 257,
+    "coveredOccurrences": 257,
+    "independentQuestions": 253,
+    "unresolvedQuestions": 0,
+    "missingOccurrences": 0,
+    "id": "xigai-2022",
+    "relativePath": "data/sources/xigai-2022.pdf",
+    "pages": 43,
+    "status": "正文全部客观题核销完成；答案照录原资料",
+    "version": "2022"
+  },
+  {
+    "file": "习概选择题.pdf",
+    "objectiveOccurrences": 148,
+    "coveredOccurrences": 148,
+    "independentQuestions": 145,
+    "unresolvedQuestions": 0,
+    "missingOccurrences": 0,
+    "id": "xigai-choice",
+    "relativePath": "data/sources/xigai-choice.pdf",
+    "pages": 36,
+    "status": "正文全部客观题核销完成；答案照录原资料",
+    "version": "choice"
+  }
+]
