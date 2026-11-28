@@ -80,15 +80,32 @@ assert.equal(
 assert.deepEqual(retireMilitaryChapters(result), result);
 assert.equal(
   archive.chapters.reduce((n, c) => n + c.questions.length, 0),
-  205,
+  387,
 );
 const seed = require("../seed/questions.json");
 assert.equal(
   seed.courses
     .find((c) => c.name === "军事理论")
     .chapters.reduce((n, c) => n + c.questions.length, 0),
-  448,
+  266,
 );
 console.log(
-  "Military retirement passed: seven exact chapters, 205 archived, 448 retained, other course preserved, partial/empty/unchanged progress, notes/wrong/history retained, idempotent.",
+  "Military retirement passed: fourteen exact chapters, 387 archived, 266 retained, other course preserved, partial/empty/unchanged progress, notes/wrong/history retained, idempotent.",
+);
+
+// Legacy progress can exist without its original bank after an upgrade.
+const allRetiredIds = archive.chapters.flatMap((c) =>
+  c.questions.map(
+    (q) => q.id || ["军事理论", c.name, q.type, q.number].join("|"),
+  ),
+);
+assert.equal(
+  retireMilitaryChapters({ progress: { question_ids: allRetiredIds } })
+    .progress,
+  null,
+);
+assert.equal(retiredMilitaryChapters.length, 14);
+assert.equal(
+  seed.courses.find((c) => c.name === "军事理论").chapters.length,
+  8,
 );

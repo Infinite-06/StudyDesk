@@ -88,32 +88,13 @@ const fs = require("fs/promises"),
         .isVisible(),
     );
     await page.getByLabel("课程", { exact: true }).selectOption("军事理论");
-    const militaryChapters =
-      require("../seed/knowledge_outlines.json").courses.find(
-        (c) => c.name === "军事理论",
-      ).chapters;
+    assert.equal(await page.locator(".knowledge-topic").count(), 0);
     assert.equal(
-      await page.getByLabel("章节", { exact: true }).locator("option").count(),
-      8,
+      await page.getByRole("button", { name: "下载完整 DOCX 提纲" }).count(),
+      0,
     );
-    const chapterLabels = await page
-      .getByLabel("章节", { exact: true })
-      .locator("option")
-      .allTextContents();
-    for (const retired of require("../dist-electron/retire-military")
-      .retiredMilitaryChapters)
-      assert(!chapterLabels.some((label) => label.includes(retired)));
-    for (const chapter of militaryChapters) {
-      await page.getByLabel("章节", { exact: true }).selectOption(chapter.name);
-      assert((await page.locator(".knowledge-topic").count()) > 0);
-    }
-    const downloaded = path.resolve(profile, "military-outline.docx");
-    await app.evaluate(({ dialog }, filePath) => {
-      dialog.showSaveDialog = async () => ({ canceled: false, filePath });
-    }, downloaded);
-    assert.equal(await page.evaluate(() => window.desktop.exportOutline("军事理论_知识学习全覆盖版.docx")), true);
-    assert.deepEqual(await fs.readFile(downloaded), await fs.readFile("seed/outlines/军事理论_知识学习.docx"));
-    await page.screenshot({ path: "qa/military-knowledge-v1.1.2.png" });
+    await page.getByText("此课程尚未添加知识讲义").waitFor();
+    await page.screenshot({ path: "qa/military-knowledge-v1.1.3.png" });
     assert.deepEqual(errors, []);
     console.log(
       "PASS actual desktop knowledge: 8 chapters, 36 topics, filters, search/empty, quick, bundled PDF and rejected invalid path, original course retained.",
