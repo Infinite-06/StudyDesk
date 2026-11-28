@@ -74,7 +74,9 @@ const fs = require("fs/promises"),
       ),
       true,
     );
-    await fs.access(await app.evaluate(({ shell }) => shell.studyResourceTestPath));
+    await fs.access(
+      await app.evaluate(({ shell }) => shell.studyResourceTestPath),
+    );
     await assert.rejects(() =>
       page.evaluate(() => window.desktop.openStudyResource("../private")),
     );
@@ -85,6 +87,27 @@ const fs = require("fs/promises"),
         .getByRole("button", { name: "下载完整 DOCX 提纲" })
         .isVisible(),
     );
+    await page.getByLabel("课程", { exact: true }).selectOption("军事理论");
+    const militaryChapters =
+      require("../seed/knowledge_outlines.json").courses.find(
+        (c) => c.name === "军事理论",
+      ).chapters;
+    assert.equal(
+      await page.getByLabel("章节", { exact: true }).locator("option").count(),
+      8,
+    );
+    const chapterLabels = await page
+      .getByLabel("章节", { exact: true })
+      .locator("option")
+      .allTextContents();
+    for (const retired of require("../dist-electron/retire-military")
+      .retiredMilitaryChapters)
+      assert(!chapterLabels.some((label) => label.includes(retired)));
+    for (const chapter of militaryChapters) {
+      await page.getByLabel("章节", { exact: true }).selectOption(chapter.name);
+      assert((await page.locator(".knowledge-topic").count()) > 0);
+    }
+    await page.screenshot({ path: "qa/military-knowledge-v1.1.2.png" });
     assert.deepEqual(errors, []);
     console.log(
       "PASS actual desktop knowledge: 8 chapters, 36 topics, filters, search/empty, quick, bundled PDF and rejected invalid path, original course retained.",

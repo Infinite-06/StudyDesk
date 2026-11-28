@@ -2,7 +2,10 @@ import { app, BrowserWindow, ipcMain, dialog, shell } from "electron";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { mergeBundledContent } from "./migrations";
-import { retireMilitaryChapters } from "./retire-military";
+import {
+  retireMilitaryChapters,
+  retiredMilitaryChapters,
+} from "./retire-military";
 import { explain, cancelAI } from "./ai";
 import { StateStore, sanitize, validateState } from "./storage";
 
@@ -143,6 +146,12 @@ app.whenReady().then(() => {
         )
           outlines.courses.push(course);
       }
+    }
+    for (const course of outlines.courses) {
+      if (course.name === "军事理论")
+        course.chapters = course.chapters.filter(
+          (chapter: any) => !retiredMilitaryChapters.includes(chapter.name),
+        );
     }
     const catalog = [];
     for (const filename of ["source-catalog.json", "xigai-catalog.json"]) {

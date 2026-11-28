@@ -1,6 +1,6 @@
 {
   "name": "studydesk",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "description": "离线课程学习与刷题桌面应用",
   "author": "StudyDesk",
@@ -12,7 +12,7 @@
     "dist": "npm run build && electron-builder --win nsis portable",
     "dist:personal": "node scripts/check-personal-seed.mjs && npm run build && electron-builder --config electron-builder.personal.json --win nsis portable",
     "typecheck": "tsc -p tsconfig.electron.json && tsc --noEmit --strict --jsx react-jsx --esModuleInterop --moduleResolution bundler --module esnext --target es2022 --skipLibCheck src/main.tsx",
-    "test": "npm run typecheck && node scripts/check-storage.cjs && node scripts/check-migrations.cjs && node scripts/check-grading.mjs && node scripts/check-data.mjs && node scripts/check-xigai-data.mjs && node scripts/check-retire-military.cjs",
+    "test": "npm run typecheck && node scripts/check-storage.cjs && node scripts/check-migrations.cjs && node scripts/check-grading.mjs && node scripts/check-data.mjs && node scripts/check-xigai-data.mjs && node scripts/check-retire-military.cjs && node scripts/check-military-knowledge.cjs",
     "test:electron": "npm run build && node scripts/check-electron.cjs",
     "test:packaged": "node scripts/check-packaged.cjs",
     "test:ai": "node scripts/check-ai.cjs",
