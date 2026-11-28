@@ -1,0 +1,26 @@
+{
+  "version": "1.1.2",
+  "platform": "Windows x64",
+  "questions": 5480,
+  "military": {
+    "practiceChapters": 15,
+    "questions": 448,
+    "knowledgeChapters": 7,
+    "knowledgeCoveredQuestions": 182,
+    "wordPages": 63
+  },
+  "checksPassed": [
+    "npm test: storage, migrations, grading, all course data, retired questions and military knowledge/DOCX matching",
+    "Production build",
+    "Full Word PDF overview with first/middle/last detail review",
+    "Personal packaged: knowledge chapter filtering, all 7 retained military chapters, downloaded DOCX byte-for-byte matches cleaned seed",
+    "Personal packaged migration on COPY of D drive learning state; restart persistence",
+    "Clean packaged: military knowledge and actual DOCX export; restart persistence"
+  ],
+  "limits": [
+    "Windows x64 only",
+    "Unsigned installers",
+    "Latest installers built; install/uninstall lifecycle previously tested for1.0.0"
+  ],
+  "copyright": "Original code rights reserved; third-party content and platform permissions remain separate."
+}
